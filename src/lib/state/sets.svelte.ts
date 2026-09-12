@@ -1,7 +1,7 @@
 import { loadBundledSets } from '$lib/data/bundled';
 import { validateImportedSet } from '$lib/domain/import-validation';
 import { uid } from '$lib/domain/utils';
-import { normalizeSetCategory, type FlashCardSet, type SetCategory } from '$lib/types';
+import { normalizeSetCategory, type CategoryFilter, type FlashCardSet } from '$lib/types';
 import { ui } from './ui.svelte';
 
 const STORAGE_KEY = 'flashcardSets';
@@ -30,8 +30,9 @@ class SetsStore {
     return this.sets.find((s) => s.id === id);
   }
 
-  forCategory(category: SetCategory): FlashCardSet[] {
-    return this.sets.filter((s) => normalizeSetCategory(s.category) === category);
+  forCategory(filter: CategoryFilter): FlashCardSet[] {
+    if (filter === 'all') return this.sets;
+    return this.sets.filter((s) => normalizeSetCategory(s.category) === filter);
   }
 
   #readUserSets(): FlashCardSet[] {

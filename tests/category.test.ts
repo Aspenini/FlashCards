@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'bun:test';
-import { DEFAULT_SET_CATEGORY, normalizeSetCategory } from '../src/lib/types';
+import {
+  DEFAULT_CATEGORY_FILTER,
+  DEFAULT_SET_CATEGORY,
+  normalizeCategoryFilter,
+  normalizeSetCategory,
+} from '../src/lib/types';
 
 describe('normalizeSetCategory', () => {
   it('keeps valid categories', () => {
@@ -14,5 +19,22 @@ describe('normalizeSetCategory', () => {
     expect(normalizeSetCategory('')).toBe('academics');
     expect(normalizeSetCategory('history')).toBe('academics');
     expect(normalizeSetCategory('Academics')).toBe('academics');
+    expect(normalizeSetCategory('all')).toBe('academics');
+  });
+});
+
+describe('normalizeCategoryFilter', () => {
+  it('keeps all, academics, and literature', () => {
+    expect(normalizeCategoryFilter('all')).toBe('all');
+    expect(normalizeCategoryFilter('academics')).toBe('academics');
+    expect(normalizeCategoryFilter('literature')).toBe('literature');
+  });
+
+  it('defaults missing or invalid values to all', () => {
+    expect(DEFAULT_CATEGORY_FILTER).toBe('all');
+    expect(normalizeCategoryFilter(undefined)).toBe('all');
+    expect(normalizeCategoryFilter(null)).toBe('all');
+    expect(normalizeCategoryFilter('')).toBe('all');
+    expect(normalizeCategoryFilter('history')).toBe('all');
   });
 });

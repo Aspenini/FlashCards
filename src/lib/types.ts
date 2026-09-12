@@ -25,8 +25,22 @@ export const SET_CATEGORY_LABELS: Record<SetCategory, string> = {
   literature: 'Literature',
 };
 
+export const CATEGORY_FILTERS = ['all', 'academics', 'literature'] as const;
+export type CategoryFilter = (typeof CATEGORY_FILTERS)[number];
+export const DEFAULT_CATEGORY_FILTER: CategoryFilter = 'all';
+export const CATEGORY_FILTER_LABELS: Record<CategoryFilter, string> = {
+  all: 'All',
+  ...SET_CATEGORY_LABELS,
+};
+
 export function normalizeSetCategory(value: unknown): SetCategory {
   return value === 'literature' || value === 'academics' ? value : DEFAULT_SET_CATEGORY;
+}
+
+export function normalizeCategoryFilter(value: unknown): CategoryFilter {
+  return value === 'all' || value === 'literature' || value === 'academics'
+    ? value
+    : DEFAULT_CATEGORY_FILTER;
 }
 
 export interface FlashCardSet {

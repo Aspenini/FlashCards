@@ -70,7 +70,7 @@
     year = '';
     creator = '';
     subject = '';
-    category = ui.category;
+    category = normalizeSetCategory(ui.category);
     color = '#6b7280';
     colorText = '';
     roundsEnabled = false;
@@ -278,10 +278,11 @@
       name: trimmed,
       cards: savedCards,
     };
+    const savedCategory = normalizeSetCategory(category);
     if (parsedYear) setData.year = parsedYear;
     if (creator.trim()) setData.creator = creator.trim();
     if (subject.trim()) setData.subject = subject.trim();
-    setData.category = normalizeSetCategory(category);
+    setData.category = savedCategory;
     if (resolvedColor && resolvedColor !== '#6b7280') setData.color = resolvedColor;
     if (roundsEnabled && rounds.length) setData.rounds = [...rounds];
 

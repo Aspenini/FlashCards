@@ -3,7 +3,7 @@
   import { formatYearDisplay } from '$lib/domain/utils';
   import { setsStore } from '$lib/state/sets.svelte';
   import { ui } from '$lib/state/ui.svelte';
-  import type { FlashCardSet } from '$lib/types';
+  import { SET_CATEGORY_LABELS, normalizeSetCategory, type FlashCardSet } from '$lib/types';
 
   interface Props {
     set: FlashCardSet;
@@ -13,6 +13,7 @@
   const meta = $derived.by(() => {
     const parts: string[] = [];
     parts.push(`${set.cards.length} card${set.cards.length !== 1 ? 's' : ''}`);
+    parts.push(SET_CATEGORY_LABELS[normalizeSetCategory(set.category)]);
     if (set.rounds?.length) parts.push(`${set.rounds.length} round${set.rounds.length !== 1 ? 's' : ''}`);
     const yr = formatYearDisplay(set.year);
     if (yr) parts.push(yr);

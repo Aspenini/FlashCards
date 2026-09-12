@@ -1,8 +1,8 @@
 import {
-  DEFAULT_SET_CATEGORY,
-  normalizeSetCategory,
+  DEFAULT_CATEGORY_FILTER,
+  normalizeCategoryFilter,
   THEME_META_COLORS,
-  type SetCategory,
+  type CategoryFilter,
   type ThemeName,
 } from '$lib/types';
 
@@ -20,7 +20,7 @@ class UiStore {
   confirmMessage = $state('');
   printOpen = $state(false);
   theme = $state<ThemeName>('dark');
-  category = $state<SetCategory>(DEFAULT_SET_CATEGORY);
+  category = $state<CategoryFilter>(DEFAULT_CATEGORY_FILTER);
   standalone = $state(false);
 
   #toastSeq = 0;
@@ -46,11 +46,11 @@ class UiStore {
 
   applyCategory(): void {
     if (typeof localStorage === 'undefined') return;
-    this.category = normalizeSetCategory(localStorage.getItem('setCategory'));
+    this.category = normalizeCategoryFilter(localStorage.getItem('setCategory'));
   }
 
-  setCategory(category: SetCategory): void {
-    this.category = normalizeSetCategory(category);
+  setCategory(category: CategoryFilter): void {
+    this.category = normalizeCategoryFilter(category);
     localStorage.setItem('setCategory', this.category);
   }
 

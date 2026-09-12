@@ -1,0 +1,497 @@
+{
+  "name": "Jane Eyre",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "Who wrote the novel Jane Eyre?",
+          "order": 1
+        }
+      ],
+      "answer": "Charlotte Brontë"
+    },
+    {
+      "questions": [
+        {
+          "text": "Jane Eyre was first published in 1847 under what male pseudonym used by Charlotte Brontë?",
+          "order": 1
+        }
+      ],
+      "answer": "Currer Bell"
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is both the protagonist and first-person narrator of Jane Eyre?",
+          "order": 1
+        }
+      ],
+      "answer": "Jane Eyre"
+    },
+    {
+      "questions": [
+        {
+          "text": "At the beginning of the novel, at what home does the orphaned Jane live with the Reed family?",
+          "order": 1
+        }
+      ],
+      "answer": "Gateshead Hall"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the name of Jane's cruel aunt who raises her at Gateshead?",
+          "order": 1
+        }
+      ],
+      "answer": "Mrs. Sarah Reed"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which Reed cousin bullies Jane and throws a book at her early in the novel?",
+          "order": 1
+        }
+      ],
+      "answer": "John Reed"
+    },
+    {
+      "questions": [
+        {
+          "text": "What frightening room is Jane locked in as punishment at Gateshead?",
+          "order": 1
+        }
+      ],
+      "answer": "the Red-Room"
+    },
+    {
+      "questions": [
+        {
+          "text": "The Red-Room at Gateshead is associated with the death of which relative of Jane?",
+          "order": 1
+        }
+      ],
+      "answer": "Mr. Reed"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which servant at Gateshead sometimes shows Jane kindness and later visits her before Jane leaves for Lowood?",
+          "order": 1
+        }
+      ],
+      "answer": "Bessie Lee"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which apothecary speaks with Jane after her collapse and suggests that she might be happier away at school?",
+          "order": 1
+        }
+      ],
+      "answer": "Mr. Lloyd"
+    },
+    {
+      "questions": [
+        {
+          "text": "To what charity school is Jane sent after leaving Gateshead?",
+          "order": 1
+        }
+      ],
+      "answer": "Lowood Institution"
+    },
+    {
+      "questions": [
+        {
+          "text": "What clergyman manages Lowood and publicly labels Jane a liar?",
+          "order": 1
+        }
+      ],
+      "answer": "Mr. Brocklehurst"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which kind and intelligent student becomes Jane's closest friend at Lowood?",
+          "order": 1
+        }
+      ],
+      "answer": "Helen Burns"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which compassionate superintendent and teacher becomes an important role model for Jane at Lowood?",
+          "order": 1
+        }
+      ],
+      "answer": "Miss Temple"
+    },
+    {
+      "questions": [
+        {
+          "text": "Helen Burns dies from what illness?",
+          "order": 1
+        }
+      ],
+      "answer": "consumption (tuberculosis)"
+    },
+    {
+      "questions": [
+        {
+          "text": "What epidemic exposes the unhealthy conditions at Lowood and leads to reforms at the school?",
+          "order": 1
+        }
+      ],
+      "answer": "typhus"
+    },
+    {
+      "questions": [
+        {
+          "text": "How many years does Jane spend as a student at Lowood before becoming a teacher there?",
+          "order": 1
+        }
+      ],
+      "answer": "six years"
+    },
+    {
+      "questions": [
+        {
+          "text": "After Miss Temple leaves Lowood, Jane seeks a new life by advertising for what kind of position?",
+          "order": 1
+        }
+      ],
+      "answer": "a governess position"
+    },
+    {
+      "questions": [
+        {
+          "text": "At what estate does Jane become a governess?",
+          "order": 1
+        }
+      ],
+      "answer": "Thornfield Hall"
+    },
+    {
+      "questions": [
+        {
+          "text": "Whom is Jane hired to teach at Thornfield Hall?",
+          "order": 1
+        }
+      ],
+      "answer": "Adèle Varens"
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is the master of Thornfield Hall and Jane's eventual love interest?",
+          "order": 1
+        }
+      ],
+      "answer": "Edward Rochester"
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is the elderly housekeeper at Thornfield who first welcomes Jane?",
+          "order": 1
+        }
+      ],
+      "answer": "Mrs. Fairfax"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the name of Rochester's large dog, which Jane encounters before formally meeting him?",
+          "order": 1
+        }
+      ],
+      "answer": "Pilot"
+    },
+    {
+      "questions": [
+        {
+          "text": "Jane first meets Rochester on the road near Thornfield after what happens to him?",
+          "order": 1
+        }
+      ],
+      "answer": "his horse slips and he falls"
+    },
+    {
+      "questions": [
+        {
+          "text": "Whose strange laugh does Jane repeatedly hear at Thornfield?",
+          "order": 1
+        }
+      ],
+      "answer": "Bertha Mason's"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which servant does Jane initially believe is responsible for the strange laughter and violence at Thornfield?",
+          "order": 1
+        }
+      ],
+      "answer": "Grace Poole"
+    },
+    {
+      "questions": [
+        {
+          "text": "Who secretly sets fire to Rochester's bed while he is sleeping?",
+          "order": 1
+        }
+      ],
+      "answer": "Bertha Mason"
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is attacked and injured in a hidden room at Thornfield?",
+          "order": 1
+        }
+      ],
+      "answer": "Richard Mason"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which beautiful upper-class woman appears to be Rochester's intended bride?",
+          "order": 1
+        }
+      ],
+      "answer": "Blanche Ingram"
+    },
+    {
+      "questions": [
+        {
+          "text": "Rochester disguises himself as what type of fortune-teller to question his guests and Jane?",
+          "order": 1
+        }
+      ],
+      "answer": "a gypsy fortune-teller"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is Jane and Rochester's wedding stopped?",
+          "order": 1
+        }
+      ],
+      "answer": "Rochester is already married"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the name of Rochester's living wife, whom he has kept hidden at Thornfield?",
+          "order": 1
+        }
+      ],
+      "answer": "Bertha Mason"
+    },
+    {
+      "questions": [
+        {
+          "text": "After learning of Rochester's marriage, what does Jane do?",
+          "order": 1
+        }
+      ],
+      "answer": "she leaves Thornfield"
+    },
+    {
+      "questions": [
+        {
+          "text": "After fleeing Thornfield and becoming destitute, Jane is taken in by what family?",
+          "order": 1
+        }
+      ],
+      "answer": "the Rivers family"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the name of the clergyman who shelters Jane and later asks her to marry him?",
+          "order": 1
+        }
+      ],
+      "answer": "St. John Rivers"
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the names of St. John Rivers's two sisters?",
+          "order": 1
+        }
+      ],
+      "answer": "Diana and Mary Rivers"
+    },
+    {
+      "questions": [
+        {
+          "text": "Under what name does Jane initially conceal her identity while living near the Rivers family?",
+          "order": 1
+        }
+      ],
+      "answer": "Jane Elliott"
+    },
+    {
+      "questions": [
+        {
+          "text": "What occupation does St. John arrange for Jane in the village of Morton?",
+          "order": 1
+        }
+      ],
+      "answer": "schoolteacher"
+    },
+    {
+      "questions": [
+        {
+          "text": "Jane learns that she has inherited a fortune from which relative?",
+          "order": 1
+        }
+      ],
+      "answer": "her uncle John Eyre"
+    },
+    {
+      "questions": [
+        {
+          "text": "Approximately how much money does Jane inherit from her uncle?",
+          "order": 1
+        }
+      ],
+      "answer": "£20,000"
+    },
+    {
+      "questions": [
+        {
+          "text": "What relationship does Jane discover she has to St. John, Diana, and Mary Rivers?",
+          "order": 1
+        }
+      ],
+      "answer": "they are her cousins"
+    },
+    {
+      "questions": [
+        {
+          "text": "What does Jane do with her inheritance after discovering the Rivers siblings are her cousins?",
+          "order": 1
+        }
+      ],
+      "answer": "she divides it equally among the four of them"
+    },
+    {
+      "questions": [
+        {
+          "text": "St. John asks Jane to marry him and accompany him as a missionary to what country?",
+          "order": 1
+        }
+      ],
+      "answer": "India"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does Jane refuse St. John's marriage proposal?",
+          "order": 1
+        }
+      ],
+      "answer": "she does not love him and will not enter a loveless marriage"
+    },
+    {
+      "questions": [
+        {
+          "text": "What mysterious experience causes Jane to believe Rochester is calling for her?",
+          "order": 1
+        }
+      ],
+      "answer": "she hears Rochester's voice calling her name"
+    },
+    {
+      "questions": [
+        {
+          "text": "What does Jane discover when she returns to Thornfield Hall?",
+          "order": 1
+        }
+      ],
+      "answer": "it has burned down"
+    },
+    {
+      "questions": [
+        {
+          "text": "Who started the fire that destroyed Thornfield Hall?",
+          "order": 1
+        }
+      ],
+      "answer": "Bertha Mason"
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to Bertha Mason during the fire at Thornfield?",
+          "order": 1
+        }
+      ],
+      "answer": "she dies after jumping from the roof"
+    },
+    {
+      "questions": [
+        {
+          "text": "Where is Rochester living when Jane reunites with him after the destruction of Thornfield?",
+          "order": 1
+        }
+      ],
+      "answer": "Ferndean"
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to Jane and Rochester at the end of the novel?",
+          "order": 1
+        }
+      ],
+      "answer": "they marry"
+    },
+    {
+      "questions": [
+        {
+          "text": "What major literary form describes Jane Eyre as a novel that follows Jane's growth from childhood into adulthood?",
+          "order": 1
+        }
+      ],
+      "answer": "bildungsroman (coming-of-age novel)"
+    },
+    {
+      "questions": [
+        {
+          "text": "Jane's insistence on making her own choices and supporting herself most strongly develops what major theme?",
+          "order": 1
+        }
+      ],
+      "answer": "independence"
+    },
+    {
+      "questions": [
+        {
+          "text": "Jane repeatedly argues that people should be valued for character rather than wealth or rank. What major theme does this develop?",
+          "order": 1
+        }
+      ],
+      "answer": "social equality"
+    },
+    {
+      "questions": [
+        {
+          "text": "Jane Eyre combines realistic social concerns with mysterious settings, secrets, strange sounds, and a hidden woman. What literary tradition do these elements reflect?",
+          "order": 1
+        }
+      ],
+      "answer": "Gothic fiction"
+    }
+  ],
+  "exportedAt": "2026-09-12T22:59:18.310Z",
+  "year": 2026,
+  "creator": "Aspenini",
+  "subject": "Literature",
+  "category": "literature",
+  "color": "#7a263a"
+}

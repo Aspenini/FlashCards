@@ -47,6 +47,7 @@
       <CategorySelect
         id="categorySelectSetup"
         class="select-input category-select"
+        allowAll
         bind:value={ui.category}
         onchange={() => ui.setCategory(ui.category)}
       />
