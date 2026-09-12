@@ -1,4 +1,5 @@
 <script lang="ts">
+  import CategorySelect from '$lib/components/CategorySelect.svelte';
   import { generatePrintPdf } from '$lib/domain/print';
   import { setsStore } from '$lib/state/sets.svelte';
   import { ui } from '$lib/state/ui.svelte';
@@ -7,12 +8,14 @@
   let roundId = $state('');
   let generating = $state(false);
 
+  const categorySets = $derived(setsStore.forCategory(ui.category));
   const selected = $derived(setsStore.byId(setId));
   const rounds = $derived(selected?.rounds?.length ? [...selected.rounds].sort((a, b) => a.number - b.number) : []);
 
   $effect(() => {
-    if (ui.printOpen) {
-      setId = setsStore.sets[0]?.id ?? '';
+    if (!ui.printOpen) return;
+    if (!categorySets.some((s) => s.id === setId)) {
+      setId = categorySets[0]?.id ?? '';
       roundId = '';
     }
   });
@@ -52,10 +55,19 @@
       </div>
       <div class="modal-body">
         <div class="form-group">
+          <label for="printCategorySelect">Category</label>
+          <CategorySelect
+            id="printCategorySelect"
+            class="select-input category-select"
+            bind:value={ui.category}
+            onchange={() => ui.setCategory(ui.category)}
+          />
+        </div>
+        <div class="form-group">
           <label for="printSetSelect">Set</label>
           <select id="printSetSelect" class="select-input" bind:value={setId}>
             <option value="">Select a set...</option>
-            {#each setsStore.sets as set}
+            {#each categorySets as set}
               <option value={set.id}>{set.name} ({set.cards.length} cards)</option>
             {/each}
           </select>

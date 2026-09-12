@@ -1,5 +1,6 @@
 <script lang="ts">
   import { goto } from '$app/navigation';
+  import CategorySelect from '$lib/components/CategorySelect.svelte';
   import { setsStore } from '$lib/state/sets.svelte';
   import { study } from '$lib/state/study.svelte';
   import { ui } from '$lib/state/ui.svelte';
@@ -9,16 +10,19 @@
   let progressive = $state(study.lastSetup.progressive);
   let moderator = $state(study.lastSetup.moderator);
 
+  const categorySets = $derived(setsStore.forCategory(ui.category));
   const selected = $derived(setsStore.byId(setId));
   const rounds = $derived(selected?.rounds?.length ? [...selected.rounds].sort((a, b) => a.number - b.number) : []);
 
   $effect(() => {
-    if (setId && !setsStore.byId(setId) && setsStore.loaded) {
-      setId = setsStore.sets[0]?.id ?? '';
-    } else if (!setId && setsStore.sets.length) {
-      setId = study.lastSetup.setId && setsStore.byId(study.lastSetup.setId)
+    const inCategory = categorySets.some((s) => s.id === setId);
+    if (setId && !inCategory) {
+      setId = categorySets[0]?.id ?? '';
+      roundId = '';
+    } else if (!setId && categorySets.length) {
+      setId = study.lastSetup.setId && categorySets.some((s) => s.id === study.lastSetup.setId)
         ? study.lastSetup.setId
-        : setsStore.sets[0].id;
+        : categorySets[0].id;
     }
   });
 
@@ -39,10 +43,19 @@
   </div>
   <div class="setup-content">
     <div class="form-group">
+      <label for="categorySelectSetup">Category</label>
+      <CategorySelect
+        id="categorySelectSetup"
+        class="select-input category-select"
+        bind:value={ui.category}
+        onchange={() => ui.setCategory(ui.category)}
+      />
+    </div>
+    <div class="form-group">
       <label for="selectedSet">Select Set</label>
       <select id="selectedSet" class="select-input" bind:value={setId} onchange={() => (roundId = '')}>
         <option value="">Select a set...</option>
-        {#each setsStore.sets as set}
+        {#each categorySets as set}
           <option value={set.id}>{set.name} ({set.cards.length} cards)</option>
         {/each}
       </select>

@@ -1,5 +1,10 @@
-import type { ThemeName } from '$lib/types';
-import { THEME_META_COLORS } from '$lib/types';
+import {
+  DEFAULT_SET_CATEGORY,
+  normalizeSetCategory,
+  THEME_META_COLORS,
+  type SetCategory,
+  type ThemeName,
+} from '$lib/types';
 
 export type ToastType = 'success' | 'error' | 'warning' | 'info';
 
@@ -15,6 +20,7 @@ class UiStore {
   confirmMessage = $state('');
   printOpen = $state(false);
   theme = $state<ThemeName>('dark');
+  category = $state<SetCategory>(DEFAULT_SET_CATEGORY);
   standalone = $state(false);
 
   #toastSeq = 0;
@@ -36,6 +42,16 @@ class UiStore {
   setTheme(theme: ThemeName): void {
     localStorage.setItem('appTheme', theme);
     this.applyTheme(theme);
+  }
+
+  applyCategory(): void {
+    if (typeof localStorage === 'undefined') return;
+    this.category = normalizeSetCategory(localStorage.getItem('setCategory'));
+  }
+
+  setCategory(category: SetCategory): void {
+    this.category = normalizeSetCategory(category);
+    localStorage.setItem('setCategory', this.category);
   }
 
   showToast(message: string, type: ToastType = 'info', duration = 3500): void {

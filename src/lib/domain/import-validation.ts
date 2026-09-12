@@ -1,4 +1,4 @@
-import type { FlashCard, FlashCardRound, FlashCardSet } from '../types';
+import { normalizeSetCategory, type FlashCard, type FlashCardRound, type FlashCardSet } from '../types';
 import { uid } from './utils';
 
 export type ValidationResult =
@@ -84,6 +84,7 @@ export function validateImportedSet(raw: unknown): ValidationResult {
   if (typeof obj.subject === 'string' && obj.subject.trim()) {
     setData.subject = obj.subject.trim();
   }
+  setData.category = normalizeSetCategory(obj.category);
   if (typeof obj.color === 'string' && /^#[0-9A-Fa-f]{6}$/.test(obj.color)) {
     setData.color = obj.color;
   }

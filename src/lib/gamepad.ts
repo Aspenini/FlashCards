@@ -144,10 +144,10 @@ export function updateGamepadNavigation(): void {
   const view = currentView();
   switch (view) {
     case 'main':
-      ['createSetBtn', 'studyBtn', 'importSetBtn', 'printBtn'].forEach(push);
+      ['createSetBtn', 'studyBtn', 'importSetBtn', 'printBtn', 'categorySelectMain'].forEach(push);
       break;
     case 'setup':
-      ['backToMainFromSetupBtn', 'selectedSet', 'selectedRound', 'progressiveMode', 'startStudyBtn'].forEach(push);
+      ['backToMainFromSetupBtn', 'categorySelectSetup', 'selectedSet', 'selectedRound', 'progressiveMode', 'startStudyBtn'].forEach(push);
       break;
     case 'results':
       ['studyAgainBtn', 'backToMainFromResultsBtn'].forEach(push);

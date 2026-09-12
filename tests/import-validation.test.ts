@@ -81,6 +81,7 @@ describe('validateImportedSet', () => {
       year: 2024,
       creator: 'Alice',
       subject: 'Math',
+      category: 'literature',
       color: '#ff0000',
       rounds: [{ id: 'r1', number: 1 }],
     });
@@ -89,9 +90,20 @@ describe('validateImportedSet', () => {
       expect(result.data.year).toBe(2024);
       expect(result.data.creator).toBe('Alice');
       expect(result.data.subject).toBe('Math');
+      expect(result.data.category).toBe('literature');
       expect(result.data.color).toBe('#ff0000');
       expect(result.data.rounds).toHaveLength(1);
     }
+  });
+
+  it('defaults missing or invalid category to academics', () => {
+    const missing = validateImportedSet(validSet);
+    expect(missing.valid).toBe(true);
+    if (missing.valid) expect(missing.data.category).toBe('academics');
+
+    const invalid = validateImportedSet({ ...validSet, category: 'history' });
+    expect(invalid.valid).toBe(true);
+    if (invalid.valid) expect(invalid.data.category).toBe('academics');
   });
 
   it('ignores invalid color format', () => {

@@ -17,6 +17,18 @@ export interface FlashCardRound {
   number: number;
 }
 
+export const SET_CATEGORIES = ['academics', 'literature'] as const;
+export type SetCategory = (typeof SET_CATEGORIES)[number];
+export const DEFAULT_SET_CATEGORY: SetCategory = 'academics';
+export const SET_CATEGORY_LABELS: Record<SetCategory, string> = {
+  academics: 'Academics',
+  literature: 'Literature',
+};
+
+export function normalizeSetCategory(value: unknown): SetCategory {
+  return value === 'literature' || value === 'academics' ? value : DEFAULT_SET_CATEGORY;
+}
+
 export interface FlashCardSet {
   id: string;
   name: string;
@@ -24,6 +36,7 @@ export interface FlashCardSet {
   year?: number | string | null;
   creator?: string | null;
   subject?: string | null;
+  category?: SetCategory;
   color?: string | null;
   rounds?: FlashCardRound[];
   bundled?: boolean;

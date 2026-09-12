@@ -4,7 +4,16 @@
   import { parseYearInput, uid } from '$lib/domain/utils';
   import { setsStore } from '$lib/state/sets.svelte';
   import { ui } from '$lib/state/ui.svelte';
-  import type { FlashCard, FlashCardQuestion, FlashCardRound, FlashCardSet } from '$lib/types';
+  import CategorySelect from '$lib/components/CategorySelect.svelte';
+  import {
+    DEFAULT_SET_CATEGORY,
+    normalizeSetCategory,
+    type FlashCard,
+    type FlashCardQuestion,
+    type FlashCardRound,
+    type FlashCardSet,
+    type SetCategory,
+  } from '$lib/types';
 
   interface EditorQuestion {
     id: string;
@@ -30,6 +39,7 @@
   let year = $state('');
   let creator = $state('');
   let subject = $state('');
+  let category = $state<SetCategory>(DEFAULT_SET_CATEGORY);
   let color = $state('#6b7280');
   let colorText = $state('');
   let roundsEnabled = $state(false);
@@ -60,6 +70,7 @@
     year = '';
     creator = '';
     subject = '';
+    category = ui.category;
     color = '#6b7280';
     colorText = '';
     roundsEnabled = false;
@@ -72,6 +83,7 @@
     year = set.year != null && set.year !== '' ? String(set.year) : '';
     creator = set.creator || '';
     subject = set.subject || '';
+    category = normalizeSetCategory(set.category);
     const c = set.color && /^#[0-9A-Fa-f]{6}$/.test(String(set.color)) ? String(set.color) : '#6b7280';
     color = c;
     colorText = c;
@@ -269,6 +281,7 @@
     if (parsedYear) setData.year = parsedYear;
     if (creator.trim()) setData.creator = creator.trim();
     if (subject.trim()) setData.subject = subject.trim();
+    setData.category = normalizeSetCategory(category);
     if (resolvedColor && resolvedColor !== '#6b7280') setData.color = resolvedColor;
     if (roundsEnabled && rounds.length) setData.rounds = [...rounds];
 
@@ -306,6 +319,10 @@
     <div class="form-group">
       <label for="setName">Set Name</label>
       <input type="text" id="setName" placeholder="Enter set name" maxlength="50" bind:value={name} />
+    </div>
+    <div class="form-group">
+      <label for="setCategory">Category</label>
+      <CategorySelect id="setCategory" class="select-input category-select" bind:value={category} />
     </div>
     <div class="form-group">
       <label for="setYear">Year (optional)</label>

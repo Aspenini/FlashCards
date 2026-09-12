@@ -1,14 +1,17 @@
 import { loadBundledSets } from '$lib/data/bundled';
 import { validateImportedSet } from '$lib/domain/import-validation';
 import { uid } from '$lib/domain/utils';
-import type { FlashCardSet } from '$lib/types';
+import { normalizeSetCategory, type FlashCardSet, type SetCategory } from '$lib/types';
 import { ui } from './ui.svelte';
 
 const STORAGE_KEY = 'flashcardSets';
 
-function ensureId(set: FlashCardSet, fallback?: string): FlashCardSet {
-  if (set.id) return set;
-  return { ...set, id: fallback ?? uid('set') };
+function ensureSet(set: FlashCardSet, fallback?: string): FlashCardSet {
+  return {
+    ...set,
+    id: set.id || fallback || uid('set'),
+    category: normalizeSetCategory(set.category),
+  };
 }
 
 class SetsStore {
@@ -27,13 +30,17 @@ class SetsStore {
     return this.sets.find((s) => s.id === id);
   }
 
+  forCategory(category: SetCategory): FlashCardSet[] {
+    return this.sets.filter((s) => normalizeSetCategory(s.category) === category);
+  }
+
   #readUserSets(): FlashCardSet[] {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (!saved) return [];
     try {
       return (JSON.parse(saved) as FlashCardSet[])
         .filter((s) => !s.bundled)
-        .map((s, i) => ensureId(s, `user_${i}_${s.name}`));
+        .map((s, i) => ensureSet(s, `user_${i}_${s.name}`));
     } catch (e) {
       console.warn('Failed to parse saved sets:', e);
       return [];
@@ -57,12 +64,16 @@ class SetsStore {
   }
 
   add(set: FlashCardSet): void {
-    this.sets = [...this.sets, ensureId(set)];
+    this.sets = [...this.sets, ensureSet(set)];
     this.persist();
   }
 
   update(id: string, set: FlashCardSet): void {
-    this.sets = this.sets.map((s) => (s.id === id ? { ...set, id, bundled: s.bundled, bundledFileName: s.bundledFileName } : s));
+    this.sets = this.sets.map((s) =>
+      s.id === id
+        ? ensureSet({ ...set, id, bundled: s.bundled, bundledFileName: s.bundledFileName })
+        : s,
+    );
     this.persist();
   }
 
@@ -85,6 +96,7 @@ class SetsStore {
     if (set.year != null && set.year !== '') data.year = set.year;
     if (set.creator) data.creator = set.creator;
     if (set.subject) data.subject = set.subject;
+    data.category = normalizeSetCategory(set.category);
     if (set.color) data.color = set.color;
     if (set.rounds?.length) data.rounds = set.rounds;
 

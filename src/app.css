@@ -724,6 +724,7 @@ button {
 .hints-section > label,
 .card-round-select-wrapper label,
 .theme-select-row label,
+.category-select-row label,
 .questions-header > span {
     display: block;
     margin-bottom: 7px;
@@ -782,6 +783,7 @@ textarea {
 select,
 .select-input,
 .theme-select,
+.category-select,
 .card-round-select,
 .read-voice-select {
     appearance: none;
@@ -900,18 +902,21 @@ input[type='file']::file-selector-button:hover {
     background: var(--btn-secondary-hover);
 }
 
-.theme-select-row {
+.theme-select-row,
+.category-select-row {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.theme-select-row label {
+.theme-select-row label,
+.category-select-row label {
     margin-bottom: 0;
     white-space: nowrap;
 }
 
-.theme-select {
+.theme-select,
+.library-toolbar .category-select {
     width: auto;
     min-width: 130px;
     padding: 9px 36px 9px 13px;
@@ -922,7 +927,8 @@ input[type='file']::file-selector-button:hover {
     color: var(--btn-secondary-text);
 }
 
-.theme-select:hover {
+.theme-select:hover,
+.library-toolbar .category-select:hover {
     background-color: var(--btn-secondary-hover);
 }
 
@@ -970,6 +976,19 @@ input[type='file']::file-selector-button:hover {
 
 .site-logo-fallback.visible {
     display: block;
+}
+
+.library-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 24px;
+    margin-bottom: 28px;
+}
+
+.library-toolbar .search-row {
+    margin-bottom: 0;
+    flex: 1 1 220px;
 }
 
 .search-row {

@@ -17,6 +17,7 @@
     cleanReloadQueryFromUrl();
     ui.standalone = isStandalone();
     ui.applyTheme();
+    ui.applyCategory();
     setsStore.load().catch(() => {});
     const stop = setupGamepadSupport();
 

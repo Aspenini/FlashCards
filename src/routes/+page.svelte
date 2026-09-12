@@ -1,21 +1,21 @@
 <script lang="ts">
+  import CategorySelect from '$lib/components/CategorySelect.svelte';
   import SetCard from '$lib/components/SetCard.svelte';
   import ThemeSelect from '$lib/components/ThemeSelect.svelte';
   import { setsStore } from '$lib/state/sets.svelte';
   import { ui } from '$lib/state/ui.svelte';
-  import { APP_VERSION } from '$lib/types';
+  import { APP_VERSION, SET_CATEGORY_LABELS } from '$lib/types';
 
   let query = $state('');
   let importInput: HTMLInputElement | undefined = $state();
   let logoFailed = $state(false);
 
   const q = $derived(query.trim().toLowerCase());
-  const bundled = $derived(
-    setsStore.sets.filter((s) => s.bundled && (!q || s.name.toLowerCase().includes(q) || (s.subject ?? '').toLowerCase().includes(q))),
-  );
-  const user = $derived(
-    setsStore.sets.filter((s) => !s.bundled && (!q || s.name.toLowerCase().includes(q) || (s.subject ?? '').toLowerCase().includes(q))),
-  );
+  const inCategory = $derived(setsStore.forCategory(ui.category));
+  const matchesQuery = (name: string, subject: string | null | undefined) =>
+    !q || name.toLowerCase().includes(q) || (subject ?? '').toLowerCase().includes(q);
+  const bundled = $derived(inCategory.filter((s) => s.bundled && matchesQuery(s.name, s.subject)));
+  const user = $derived(inCategory.filter((s) => !s.bundled && matchesQuery(s.name, s.subject)));
 </script>
 
 <div id="mainView" class="view active page-enter" role="region" aria-label="Home">
@@ -38,7 +38,7 @@
     </div>
     <div class="button-group">
       <a href="/create" id="createSetBtn" class="btn btn-primary">Create New Set</a>
-      <a href="/study" id="studyBtn" class="btn btn-primary" class:disabled={setsStore.sets.length === 0} aria-disabled={setsStore.sets.length === 0}>Study</a>
+      <a href="/study" id="studyBtn" class="btn btn-primary" class:disabled={inCategory.length === 0} aria-disabled={inCategory.length === 0}>Study</a>
       <button id="importSetBtn" class="btn btn-secondary" type="button" onclick={() => importInput?.click()}>Import Set</button>
       <button id="printBtn" class="btn btn-secondary" type="button" onclick={() => (ui.printOpen = true)}>Print</button>
     </div>
@@ -56,11 +56,21 @@
     }}
   />
 
-  {#if setsStore.sets.length > 4}
-    <div class="search-row">
-      <input type="search" placeholder="Search sets…" bind:value={query} aria-label="Search sets" />
+  <div class="library-toolbar">
+    <div class="category-select-row">
+      <label for="categorySelectMain">Category</label>
+      <CategorySelect
+        id="categorySelectMain"
+        bind:value={ui.category}
+        onchange={() => ui.setCategory(ui.category)}
+      />
     </div>
-  {/if}
+    {#if inCategory.length > 4}
+      <div class="search-row">
+        <input type="search" placeholder="Search sets…" bind:value={query} aria-label="Search sets" />
+      </div>
+    {/if}
+  </div>
 
   <div class="sets-container">
     {#if bundled.length}
@@ -82,7 +92,7 @@
           {:else if q}
             No matching sets.
           {:else}
-            No sets yet. Create your first set to get started!
+            No {SET_CATEGORY_LABELS[ui.category]} sets yet. Create your first set to get started!
           {/if}
         </p>
       {:else}

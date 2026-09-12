@@ -1,4 +1,4 @@
-import type { FlashCardSet } from '../types';
+import { normalizeSetCategory, type FlashCardSet } from '../types';
 
 /**
  * Bundled sets are ~830 KB of JSON. Loading them lazily keeps them out of the
@@ -17,6 +17,7 @@ function toSet(path: string, data: Omit<FlashCardSet, 'id' | 'bundled'>): FlashC
     id: `bundled:${fileName}`,
     bundled: true,
     bundledFileName: fileName,
+    category: normalizeSetCategory(data.category),
   } satisfies FlashCardSet;
 }
 
