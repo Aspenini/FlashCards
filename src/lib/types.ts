@@ -107,7 +107,7 @@ export const THEME_META_COLORS: Record<ThemeName, string> = {
   sunset: '#170e1e',
 };
 
-export const APP_VERSION = 'v1.0.0';
+export const APP_VERSION = 'v2.1.0';
 
 declare global {
   interface Window {
