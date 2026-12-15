@@ -1,0 +1,632 @@
+{
+  "name": "Macromolecules",
+  "category": "biology",
+  "grade": "9th",
+  "subject": "Honors",
+  "color": "#8975ee",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "What is a biological macromolecule?",
+          "order": 1
+        }
+      ],
+      "answer": "A large carbon-based molecule found in living things."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the four major groups of biological macromolecules?",
+          "order": 1
+        }
+      ],
+      "answer": "Carbohydrates, lipids, proteins and nucleic acids."
+    },
+    {
+      "questions": [
+        {
+          "text": "If a polymer is a brick wall, what does each brick represent?",
+          "order": 1
+        }
+      ],
+      "answer": "A monomer, the repeating building block."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a polymer?",
+          "order": 1
+        }
+      ],
+      "answer": "A large molecule made of linked monomers."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which reaction joins monomers by removing water?",
+          "order": 1
+        }
+      ],
+      "answer": "Dehydration synthesis."
+    },
+    {
+      "questions": [
+        {
+          "text": "What forms when one monomer loses H and another loses OH as they join?",
+          "order": 1
+        }
+      ],
+      "answer": "One water molecule, H2O."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many water molecules are released when six monomers form one linear chain?",
+          "order": 1
+        }
+      ],
+      "answer": "Five, one per new bond."
+    },
+    {
+      "questions": [
+        {
+          "text": "What storage molecule forms when animals link excess glucose units?",
+          "order": 1
+        }
+      ],
+      "answer": "Glycogen."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which reaction uses water to break a polymer into smaller units?",
+          "order": 1
+        }
+      ],
+      "answer": "Hydrolysis."
+    },
+    {
+      "questions": [
+        {
+          "text": "During starch digestion, what does hydrolysis produce?",
+          "order": 1
+        }
+      ],
+      "answer": "Smaller sugars."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which reaction does this diagram show? What reverses it?",
+          "order": 1
+        }
+      ],
+      "answer": "Dehydration synthesis. Hydrolysis reverses it.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Two separate units with OH and H become linked as H2O leaves\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><ellipse cx=\"113\" cy=\"55\" rx=\"61\" ry=\"32\" fill=\"#fce1af\" stroke=\"#ad5414\" stroke-width=\"3\"/><ellipse cx=\"284\" cy=\"55\" rx=\"61\" ry=\"32\" fill=\"#c4e8ea\" stroke=\"#14777d\" stroke-width=\"3\"/><text x=\"114\" y=\"62\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">1–OH</text><text x=\"284\" y=\"62\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">H–2</text><text x=\"199\" y=\"63\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">+</text><path d=\"M200 96v44l-9 -10m9 10 9 -10\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"253\" y=\"124\" font-family=\"Arial,sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#15709c\">H2O</text><path d=\"M135 188h125\" stroke=\"#183451\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"136\" cy=\"188\" rx=\"44\" ry=\"30\" fill=\"#fce1af\" stroke=\"#ad5414\" stroke-width=\"3\"/><ellipse cx=\"264\" cy=\"188\" rx=\"44\" ry=\"30\" fill=\"#c4e8ea\" stroke=\"#14777d\" stroke-width=\"3\"/><text x=\"136\" y=\"196\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">1</text><text x=\"264\" y=\"196\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">2</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which three elements make up carbohydrates?",
+          "order": 1
+        }
+      ],
+      "answer": "Carbon, hydrogen and oxygen."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the main energy role of carbohydrates?",
+          "order": 1
+        }
+      ],
+      "answer": "Quick fuel and short-term energy storage."
+    },
+    {
+      "questions": [
+        {
+          "text": "Besides fuel, what jobs can carbohydrates perform?",
+          "order": 1
+        }
+      ],
+      "answer": "Structural support, sugar transport and cell recognition."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the single sugar units of carbohydrates called?",
+          "order": 1
+        }
+      ],
+      "answer": "Monosaccharides."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which monosaccharide is a major cellular fuel?",
+          "order": 1
+        }
+      ],
+      "answer": "Glucose."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which simple sugar occurs in fruit, and which is part of milk sugar?",
+          "order": 1
+        }
+      ],
+      "answer": "Fructose in fruit, galactose in lactose."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a polysaccharide?",
+          "order": 1
+        }
+      ],
+      "answer": "A chain of many sugar units."
+    },
+    {
+      "questions": [
+        {
+          "text": "Compare the storage polysaccharides of plants and animals.",
+          "order": 1
+        }
+      ],
+      "answer": "Plants store starch. Animals store glycogen."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which glucose polymer gives plant cell walls strength?",
+          "order": 1
+        }
+      ],
+      "answer": "Cellulose."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do starch and cellulose have different functions despite both containing glucose?",
+          "order": 1
+        }
+      ],
+      "answer": "Their glucose units are linked differently."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many dietary Calories does digestible carbohydrate provide per gram?",
+          "order": 1
+        }
+      ],
+      "answer": "4 Calories per gram."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which macromolecule group stores energy long term?",
+          "order": 1
+        }
+      ],
+      "answer": "Lipids."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name four types of lipids.",
+          "order": 1
+        }
+      ],
+      "answer": "Fats, oils, phospholipids and steroids."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which elements make up most fats and oils?",
+          "order": 1
+        }
+      ],
+      "answer": "Carbon, hydrogen and oxygen."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does stored body fat help besides providing energy?",
+          "order": 1
+        }
+      ],
+      "answer": "It insulates the body and cushions organs."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which lipids build membranes, and which can act as hormones?",
+          "order": 1
+        }
+      ],
+      "answer": "Phospholipids build membranes. Some steroids act as hormones."
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes up a triglyceride?",
+          "order": 1
+        }
+      ],
+      "answer": "One glycerol and three fatty acids."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why isn't a triglyceride a true polymer?",
+          "order": 1
+        }
+      ],
+      "answer": "It lacks a chain of repeating monomers."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many dietary Calories does fat provide per gram?",
+          "order": 1
+        }
+      ],
+      "answer": "9 Calories per gram."
+    },
+    {
+      "questions": [
+        {
+          "text": "Compare the energy in 2 g of fat and 2 g of digestible carbohydrate.",
+          "order": 1
+        }
+      ],
+      "answer": "18 Calories from fat versus 8 from carbohydrate."
+    },
+    {
+      "questions": [
+        {
+          "text": "What replaces one fatty acid in a typical phospholipid compared with a triglyceride?",
+          "order": 1
+        }
+      ],
+      "answer": "A phosphate-containing head, leaving two fatty acid tails."
+    },
+    {
+      "questions": [
+        {
+          "text": "In this bilayer, what do A and B mark?",
+          "order": 1
+        }
+      ],
+      "answer": "A marks a hydrophilic head. B marks hydrophobic tails.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Two rows of phospholipids. A marks an outer sphere. B marks the paired chains inside\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M63 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"68\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M96 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"101\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M129 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"134\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M162 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"167\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M195 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M228 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"233\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M261 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"266\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M294 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"299\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M327 67v21l-4 18m14 -39v38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"332\" cy=\"62\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M63 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"68\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M96 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"101\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M129 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"134\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M162 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"167\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M195 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M228 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"233\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M261 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"266\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M294 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"299\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M327 173v-21l-4 -18m14 39v-38\" stroke=\"#b85625\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"332\" cy=\"178\" r=\"13\" fill=\"#168c94\" stroke=\"#11696b\" stroke-width=\"2\"/><path d=\"M35 26L68 62\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"68\" cy=\"62\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"26\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"35\" y=\"33\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">A</text><path d=\"M368 118L304 99\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"304\" cy=\"99\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"368\" cy=\"118\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"368\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">B</text><text x=\"200\" y=\"33\" font-family=\"Arial,sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Water</text><text x=\"200\" y=\"221\" font-family=\"Arial,sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Water</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do phospholipids form two layers in water?",
+          "order": 1
+        }
+      ],
+      "answer": "Heads face water on both sides. Tails cluster inside."
+    },
+    {
+      "questions": [
+        {
+          "text": "What part of the membrane makes direct ion passage difficult?",
+          "order": 1
+        }
+      ],
+      "answer": "The hydrophobic interior of the phospholipid bilayer."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the monomers of proteins?",
+          "order": 1
+        }
+      ],
+      "answer": "Amino acids."
+    },
+    {
+      "questions": [
+        {
+          "text": "What bonds connect amino acids into a polypeptide?",
+          "order": 1
+        }
+      ],
+      "answer": "Peptide bonds."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which elements occur in all standard amino acids?",
+          "order": 1
+        }
+      ],
+      "answer": "Carbon, hydrogen, oxygen and nitrogen."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where can sulfur and phosphorus occur in proteins?",
+          "order": 1
+        }
+      ],
+      "answer": "Sulfur in some amino acids, phosphorus in attached phosphates."
+    },
+    {
+      "questions": [
+        {
+          "text": "What do enzymes do to reaction rates?",
+          "order": 1
+        }
+      ],
+      "answer": "They speed reactions by lowering activation energy."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which protein hormone helps lower blood glucose?",
+          "order": 1
+        }
+      ],
+      "answer": "Insulin."
+    },
+    {
+      "questions": [
+        {
+          "text": "What kind of protein binds an incoming signal and triggers a response?",
+          "order": 1
+        }
+      ],
+      "answer": "A receptor."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which structural protein supports bone and other connective tissues?",
+          "order": 1
+        }
+      ],
+      "answer": "Collagen."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which protein carries oxygen in red blood cells?",
+          "order": 1
+        }
+      ],
+      "answer": "Hemoglobin."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which proteins recognize foreign targets in immune defense?",
+          "order": 1
+        }
+      ],
+      "answer": "Antibodies."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which proteins produce movement such as muscle shortening?",
+          "order": 1
+        }
+      ],
+      "answer": "Contractile proteins."
+    },
+    {
+      "questions": [
+        {
+          "text": "What do membrane transport proteins do?",
+          "order": 1
+        }
+      ],
+      "answer": "Move specific substances across cell membranes."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which milk protein is an example of dietary protein?",
+          "order": 1
+        }
+      ],
+      "answer": "Casein."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name three dietary protein sources.",
+          "order": 1
+        }
+      ],
+      "answer": "Meat, nuts and dairy products."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many dietary Calories does protein supply per gram?",
+          "order": 1
+        }
+      ],
+      "answer": "4 Calories per gram."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is protein usually considered a backup fuel?",
+          "order": 1
+        }
+      ],
+      "answer": "Cells need amino acids for structure, repair and enzymes."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can proteins perform so many different jobs?",
+          "order": 1
+        }
+      ],
+      "answer": "Different amino acid sequences fold into different shapes."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a protein's primary structure?",
+          "order": 1
+        }
+      ],
+      "answer": "Its amino acid sequence."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which protein structure level includes alpha helices and beta sheets?",
+          "order": 1
+        }
+      ],
+      "answer": "Secondary structure."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a protein's tertiary structure?",
+          "order": 1
+        }
+      ],
+      "answer": "The overall three-dimensional fold of one polypeptide."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is required for quaternary structure?",
+          "order": 1
+        }
+      ],
+      "answer": "Two or more polypeptide chains assembled together."
+    },
+    {
+      "questions": [
+        {
+          "text": "How could one amino acid change stop an enzyme from working?",
+          "order": 1
+        }
+      ],
+      "answer": "It could change the shape of the binding site."
+    },
+    {
+      "questions": [
+        {
+          "text": "What do DNA and RNA do with genetic information?",
+          "order": 1
+        }
+      ],
+      "answer": "DNA stores it. RNA helps express it."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where does your inherited DNA sequence come from?",
+          "order": 1
+        }
+      ],
+      "answer": "Your biological parents."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to nucleic acids in food?",
+          "order": 1
+        }
+      ],
+      "answer": "Digestion breaks them down into smaller components."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which elements make up nucleic acids?",
+          "order": 1
+        }
+      ],
+      "answer": "Carbon, hydrogen, oxygen, nitrogen and phosphorus."
+    },
+    {
+      "questions": [
+        {
+          "text": "What monomers join to form DNA or RNA?",
+          "order": 1
+        }
+      ],
+      "answer": "Nucleotides."
+    },
+    {
+      "questions": [
+        {
+          "text": "What three parts make up a nucleotide?",
+          "order": 1
+        }
+      ],
+      "answer": "Five-carbon sugar, phosphate group and nitrogenous base."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which sugars distinguish DNA from RNA?",
+          "order": 1
+        }
+      ],
+      "answer": "Deoxyribose in DNA, ribose in RNA."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which three bases do DNA and RNA share?",
+          "order": 1
+        }
+      ],
+      "answer": "Adenine, guanine and cytosine."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which base does RNA normally use in place of DNA's thymine?",
+          "order": 1
+        }
+      ],
+      "answer": "Uracil."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is adenine alone not a nucleotide?",
+          "order": 1
+        }
+      ],
+      "answer": "It lacks the sugar and phosphate."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does the class chart list nucleic acids at 0 Calories per gram?",
+          "order": 1
+        }
+      ],
+      "answer": "They're classified as information molecules, not dietary fuel."
+    },
+    {
+      "questions": [
+        {
+          "text": "Match each to a macromolecule group: DNA, enzymes, glucose and membrane fats.",
+          "order": 1
+        }
+      ],
+      "answer": "Nucleic acids, proteins, carbohydrates and lipids."
+    }
+  ]
+}

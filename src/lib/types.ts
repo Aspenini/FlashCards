@@ -22,13 +22,13 @@ export function roundLabel(round: FlashCardRound): string {
   return 'Round ' + round.number + (round.title ? ' – ' + round.title : '');
 }
 
-export const SET_CATEGORIES = ['academics', 'literature', 'high-school'] as const;
+export const SET_CATEGORIES = ['academics', 'literature', 'biology'] as const;
 export type SetCategory = (typeof SET_CATEGORIES)[number];
 export const DEFAULT_SET_CATEGORY: SetCategory = 'academics';
 export const SET_CATEGORY_LABELS: Record<SetCategory, string> = {
   academics: 'Academics',
   literature: 'Literature',
-  'high-school': 'High School',
+  biology: 'Biology',
 };
 
 export const CATEGORY_FILTERS = ['all', ...SET_CATEGORIES] as const;
@@ -44,6 +44,7 @@ export function normalizeSetCategory(value: unknown): SetCategory {
 }
 
 export function normalizeCategoryFilter(value: unknown): CategoryFilter {
+  if (value === 'high-school') return 'biology';
   return CATEGORY_FILTERS.find((category) => category === value) ?? DEFAULT_CATEGORY_FILTER;
 }
 

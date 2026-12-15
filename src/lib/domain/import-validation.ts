@@ -84,7 +84,10 @@ export function validateImportedSet(raw: unknown): ValidationResult {
   if (typeof obj.subject === 'string' && obj.subject.trim()) {
     setData.subject = obj.subject.trim();
   }
-  setData.category = normalizeSetCategory(obj.category);
+  // Keep saved copies of the original two biology decks under their renamed category.
+  setData.category = obj.category === 'high-school' && setData.subject === 'Honors Biology'
+    ? 'biology'
+    : normalizeSetCategory(obj.category);
   if (typeof obj.grade === 'string' && obj.grade.trim()) setData.grade = obj.grade.trim();
   if (typeof obj.color === 'string' && /^#[0-9A-Fa-f]{6}$/.test(obj.color)) {
     setData.color = obj.color;

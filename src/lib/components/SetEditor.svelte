@@ -120,7 +120,7 @@
     if (creator.trim()) setData.creator = creator.trim();
     if (subject.trim()) setData.subject = subject.trim();
     setData.category = savedCategory;
-    if (savedCategory === 'high-school' && draft.grade?.trim()) setData.grade = draft.grade.trim();
+    if (draft.grade?.trim()) setData.grade = draft.grade.trim();
     if (resolvedColor && resolvedColor !== '#6b7280') setData.color = resolvedColor;
     if (roundsEnabled && rounds.length) setData.rounds = [...rounds];
 

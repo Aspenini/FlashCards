@@ -1,0 +1,614 @@
+{
+  "name": "Nature of Science",
+  "category": "biology",
+  "grade": "9th",
+  "subject": "Honors",
+  "color": "#8975ee",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "What makes a claim scientifically testable?",
+          "order": 1
+        }
+      ],
+      "answer": "Observations or experiments could support or challenge it."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is empirical evidence?",
+          "order": 1
+        }
+      ],
+      "answer": "Data gathered through observation or measurement."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why must other scientists be able to check an explanation?",
+          "order": 1
+        }
+      ],
+      "answer": "Independent checks help detect errors and bias."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can scientific explanations change over time?",
+          "order": 1
+        }
+      ],
+      "answer": "New evidence can reveal flaws in earlier explanations."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a scientific fact?",
+          "order": 1
+        }
+      ],
+      "answer": "An objective, verifiable observation."
+    },
+    {
+      "questions": [
+        {
+          "text": "At standard atmospheric pressure, what is pure water's boiling point?",
+          "order": 1
+        }
+      ],
+      "answer": "100°C."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a scientific principle?",
+          "order": 1
+        }
+      ],
+      "answer": "A general statement supported by repeated observations."
+    },
+    {
+      "questions": [
+        {
+          "text": "What principle explains how certain gases warm Earth's surface?",
+          "order": 1
+        }
+      ],
+      "answer": "The greenhouse effect."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does a scientific law describe?",
+          "order": 1
+        }
+      ],
+      "answer": "A consistent pattern in nature."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does a scientific theory explain?",
+          "order": 1
+        }
+      ],
+      "answer": "How or why observed patterns occur."
+    },
+    {
+      "questions": [
+        {
+          "text": "Can a theory become a law as evidence accumulates?",
+          "order": 1
+        }
+      ],
+      "answer": "No. Theories explain patterns. Laws describe them."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which describes motion, Newton's laws or evolutionary theory?",
+          "order": 1
+        }
+      ],
+      "answer": "Newton's laws. Evolutionary theory explains biological change."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which law explains constant total mass in a closed chemical reaction?",
+          "order": 1
+        }
+      ],
+      "answer": "Conservation of mass."
+    },
+    {
+      "questions": [
+        {
+          "text": "At constant temperature, what happens to gas pressure if volume halves?",
+          "order": 1
+        }
+      ],
+      "answer": "It doubles, according to Boyle's law."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a common sequence for a scientific investigation?",
+          "order": 1
+        }
+      ],
+      "answer": "Question, research, hypothesis, test, analysis, conclusion and communication."
+    },
+    {
+      "questions": [
+        {
+          "text": "Must every scientific investigation follow exactly the same steps?",
+          "order": 1
+        }
+      ],
+      "answer": "No. Methods depend on the question and evidence."
+    },
+    {
+      "questions": [
+        {
+          "text": "What distinguishes an objective observation from an opinion?",
+          "order": 1
+        }
+      ],
+      "answer": "It reports detectable features without personal judgment."
+    },
+    {
+      "questions": [
+        {
+          "text": "The ground is wet. Is “it rained” an observation or an inference?",
+          "order": 1
+        }
+      ],
+      "answer": "An inference. A sprinkler could also explain it."
+    },
+    {
+      "questions": [
+        {
+          "text": "A photo shows five people together. What can you observe versus infer?",
+          "order": 1
+        }
+      ],
+      "answer": "Their number is observable. Family relationships are inferred."
+    },
+    {
+      "questions": [
+        {
+          "text": "A child has chocolate on their face. Did you observe them eating it?",
+          "order": 1
+        }
+      ],
+      "answer": "No. Eating chocolate is one possible inference."
+    },
+    {
+      "questions": [
+        {
+          "text": "What type of observation describes color, texture, taste or smell?",
+          "order": 1
+        }
+      ],
+      "answer": "Qualitative."
+    },
+    {
+      "questions": [
+        {
+          "text": "What type of observation uses counts or measurements like 7.2 g?",
+          "order": 1
+        }
+      ],
+      "answer": "Quantitative."
+    },
+    {
+      "questions": [
+        {
+          "text": "How could you make “a large hole” quantitative?",
+          "order": 1
+        }
+      ],
+      "answer": "Measure its diameter and record the units."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is accuracy?",
+          "order": 1
+        }
+      ],
+      "answer": "Closeness to the accepted value."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is precision?",
+          "order": 1
+        }
+      ],
+      "answer": "Closeness of repeated measurements to each other."
+    },
+    {
+      "questions": [
+        {
+          "text": "A 10.0 g standard reads 8.1, 8.1 and 8.2 g. Classify the readings.",
+          "order": 1
+        }
+      ],
+      "answer": "Precise but inaccurate."
+    },
+    {
+      "questions": [
+        {
+          "text": "A 10 g standard reads 8, 10 and 12 g. What does this show?",
+          "order": 1
+        }
+      ],
+      "answer": "An accurate mean but low precision."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which target is precise but inaccurate? Which is the reverse?",
+          "order": 1
+        }
+      ],
+      "answer": "B, then C. A has both. D has neither.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Four targets. A clustered at center, B clustered away, C spread around center, D scattered away\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><text x=\"30\" y=\"69\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">A</text><circle cx=\"99\" cy=\"62\" r=\"49\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"99\" cy=\"62\" r=\"33\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"99\" cy=\"62\" r=\"17\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"99\" cy=\"62\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"92\" cy=\"66\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"99\" cy=\"54\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"66\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"213\" y=\"69\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">B</text><circle cx=\"282\" cy=\"62\" r=\"49\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"282\" cy=\"62\" r=\"33\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"282\" cy=\"62\" r=\"17\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"305\" cy=\"77\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"298\" cy=\"82\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"297\" cy=\"73\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"304\" cy=\"85\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"30\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">C</text><circle cx=\"99\" cy=\"177\" r=\"49\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"99\" cy=\"177\" r=\"33\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"99\" cy=\"177\" r=\"17\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"77\" cy=\"159\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"121\" cy=\"195\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"119\" cy=\"157\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"197\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"213\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">D</text><circle cx=\"282\" cy=\"177\" r=\"49\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"282\" cy=\"177\" r=\"33\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"282\" cy=\"177\" r=\"17\" fill=\"#ffffff\" stroke=\"#c74c3c\" stroke-width=\"4\"/><circle cx=\"302\" cy=\"145\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"312\" cy=\"197\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"294\" cy=\"212\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"269\" cy=\"198\" r=\"4.5\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "A cylinder is marked every 1 mL. To what place should you estimate?",
+          "order": 1
+        }
+      ],
+      "answer": "Tenths of a milliliter, one digit beyond the markings."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why conduct background research?",
+          "order": 1
+        }
+      ],
+      "answer": "To learn what's known and narrow the question."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does an investigation's purpose statement identify?",
+          "order": 1
+        }
+      ],
+      "answer": "The question the investigation aims to answer."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a hypothesis?",
+          "order": 1
+        }
+      ],
+      "answer": "A testable prediction based on observations or research."
+    },
+    {
+      "questions": [
+        {
+          "text": "What goes in the “if” and “then” parts of a hypothesis?",
+          "order": 1
+        }
+      ],
+      "answer": "If the IV changes, then the DV should respond."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which variable does the experimenter deliberately change?",
+          "order": 1
+        }
+      ],
+      "answer": "The independent variable, or IV."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which variable measures the response to that change?",
+          "order": 1
+        }
+      ],
+      "answer": "The dependent variable, or DV."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which axes normally show the IV and DV?",
+          "order": 1
+        }
+      ],
+      "answer": "IV on the x-axis. DV on the y-axis."
+    },
+    {
+      "questions": [
+        {
+          "text": "Does drink type affect race time? Identify the IV and DV.",
+          "order": 1
+        }
+      ],
+      "answer": "IV is drink type. DV is finishing time."
+    },
+    {
+      "questions": [
+        {
+          "text": "Give a testable prediction about sports drinks and race time.",
+          "order": 1
+        }
+      ],
+      "answer": "If runners switch from water to sports drinks, times decrease."
+    },
+    {
+      "questions": [
+        {
+          "text": "Water is the baseline for a sports drink test. Which group is the control?",
+          "order": 1
+        }
+      ],
+      "answer": "Runners receiving water."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which runners form the experimental groups in a drink comparison?",
+          "order": 1
+        }
+      ],
+      "answer": "Runners receiving each test drink."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are experimental constants?",
+          "order": 1
+        }
+      ],
+      "answer": "Conditions kept the same across groups."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name three constants for a fair pre-race drink comparison.",
+          "order": 1
+        }
+      ],
+      "answer": "Distance, drink volume and time before running."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why compare runners of similar age, training and experience?",
+          "order": 1
+        }
+      ],
+      "answer": "To keep other factors from influencing race times."
+    },
+    {
+      "questions": [
+        {
+          "text": "Only experienced runners receive the test drink. What confounds the result?",
+          "order": 1
+        }
+      ],
+      "answer": "Training level varies along with drink type."
+    },
+    {
+      "questions": [
+        {
+          "text": "What details belong in a materials list?",
+          "order": 1
+        }
+      ],
+      "answer": "Bulleted items, exact amounts and relevant brands or models."
+    },
+    {
+      "questions": [
+        {
+          "text": "How should procedures be written so others can repeat the experiment?",
+          "order": 1
+        }
+      ],
+      "answer": "Number every step. Use action verbs and precise details."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why repeat experimental trials?",
+          "order": 1
+        }
+      ],
+      "answer": "To assess precision and reduce the influence of chance."
+    },
+    {
+      "questions": [
+        {
+          "text": "What error can persist even after many trials?",
+          "order": 1
+        }
+      ],
+      "answer": "Systematic bias, such as a miscalibrated scale."
+    },
+    {
+      "questions": [
+        {
+          "text": "How should raw measurements be organized?",
+          "order": 1
+        }
+      ],
+      "answer": "In a table with labeled columns and units."
+    },
+    {
+      "questions": [
+        {
+          "text": "When should you choose bars versus a line graph?",
+          "order": 1
+        }
+      ],
+      "answer": "Bars compare groups. Lines show continuous trends."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the mean of race times of 62, 60 and 61 seconds?",
+          "order": 1
+        }
+      ],
+      "answer": "61 seconds."
+    },
+    {
+      "questions": [
+        {
+          "text": "What belongs in a data analysis?",
+          "order": 1
+        }
+      ],
+      "answer": "Evidence-based trends, unusual results and possible errors."
+    },
+    {
+      "questions": [
+        {
+          "text": "At 10 seconds, rank the four curves from highest to lowest.",
+          "order": 1
+        }
+      ],
+      "answer": "Coenzyme, baseline, denatured enzyme, competitive inhibitor.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Enzyme model. At ten seconds about 1780 reacted with coenzyme, 940 at baseline, 680 with denatured enzyme and 570 with inhibitor\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><text x=\"205\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Substrates reacted</text><path d=\"M56 190H276\" stroke=\"#ccd8e6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"28\" y=\"195\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">0</text><path d=\"M56 151H276\" stroke=\"#ccd8e6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"28\" y=\"156\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">500</text><path d=\"M56 112H276\" stroke=\"#ccd8e6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"28\" y=\"117\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">1000</text><path d=\"M56 73H276\" stroke=\"#ccd8e6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"28\" y=\"78\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">1500</text><path d=\"M56 34H276\" stroke=\"#ccd8e6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"28\" y=\"39\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">2000</text><path d=\"M56 34V190H276\" stroke=\"#183451\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"56\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">0</text><text x=\"100\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">2</text><text x=\"144\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">4</text><text x=\"188\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">6</text><text x=\"232\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">8</text><text x=\"276\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">10</text><text x=\"174\" y=\"229\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Time in seconds</text><path d=\"M56 190L100 183L144 163L188 133L232 95L276 51L288 49\" stroke=\"#09644d\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"100\" cy=\"183\" r=\"3.3\" fill=\"#09644d\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"163\" r=\"3.3\" fill=\"#09644d\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"133\" r=\"3.3\" fill=\"#09644d\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"95\" r=\"3.3\" fill=\"#09644d\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"276\" cy=\"51\" r=\"3.3\" fill=\"#09644d\" stroke=\"none\" stroke-width=\"2\"/><text x=\"341\" y=\"54\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#09644d\">Coenzyme</text><path d=\"M56 190L100 187L144 178L188 163L232 143L276 117L288 105\" stroke=\"#2049b7\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"100\" cy=\"187\" r=\"3.3\" fill=\"#2049b7\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"178\" r=\"3.3\" fill=\"#2049b7\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"163\" r=\"3.3\" fill=\"#2049b7\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"143\" r=\"3.3\" fill=\"#2049b7\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"276\" cy=\"117\" r=\"3.3\" fill=\"#2049b7\" stroke=\"none\" stroke-width=\"2\"/><text x=\"341\" y=\"110\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2049b7\">Baseline</text><path d=\"M56 190L100 188L144 183L188 172L232 156L276 137L288 132\" stroke=\"#ad2e62\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"100\" cy=\"188\" r=\"3.3\" fill=\"#ad2e62\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"183\" r=\"3.3\" fill=\"#ad2e62\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"172\" r=\"3.3\" fill=\"#ad2e62\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"156\" r=\"3.3\" fill=\"#ad2e62\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"276\" cy=\"137\" r=\"3.3\" fill=\"#ad2e62\" stroke=\"none\" stroke-width=\"2\"/><text x=\"341\" y=\"137\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ad2e62\">Denatured</text><path d=\"M56 190L100 189L144 183L188 173L232 161L276 146L288 160\" stroke=\"#a24a02\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"100\" cy=\"189\" r=\"3.3\" fill=\"#a24a02\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"183\" r=\"3.3\" fill=\"#a24a02\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"173\" r=\"3.3\" fill=\"#a24a02\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"161\" r=\"3.3\" fill=\"#a24a02\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"276\" cy=\"146\" r=\"3.3\" fill=\"#a24a02\" stroke=\"none\" stroke-width=\"2\"/><text x=\"341\" y=\"165\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#a24a02\">Inhibitor</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "How much higher is 1,780 substrates reacted than the baseline of 940?",
+          "order": 1
+        }
+      ],
+      "answer": "840 substrates."
+    },
+    {
+      "questions": [
+        {
+          "text": "You predicted a faster race with drink B. Water averaged 60 s and B averaged 63 s. Verdict?",
+          "order": 1
+        }
+      ],
+      "answer": "Unsupported. Drink B was 3 seconds slower."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why say the data support a hypothesis instead of proving it?",
+          "order": 1
+        }
+      ],
+      "answer": "The test covers limited conditions and evidence."
+    },
+    {
+      "questions": [
+        {
+          "text": "What should a conclusion communicate beyond the verdict?",
+          "order": 1
+        }
+      ],
+      "answer": "Supporting data, limitations and real-world applications."
+    },
+    {
+      "questions": [
+        {
+          "text": "A chart compares cleaning products by percentage of visible marks removed. What's the DV?",
+          "order": 1
+        }
+      ],
+      "answer": "Percentage of marks removed."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do science and technology differ in purpose?",
+          "order": 1
+        }
+      ],
+      "answer": "Science explains observations. Technology meets human needs."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does engineering apply to solve practical problems?",
+          "order": 1
+        }
+      ],
+      "answer": "Scientific and mathematical principles."
+    },
+    {
+      "questions": [
+        {
+          "text": "What four stages make up technological design?",
+          "order": 1
+        }
+      ],
+      "answer": "Identify the problem, design, implement and evaluate."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens during solution design?",
+          "order": 1
+        }
+      ],
+      "answer": "Research, brainstorm, sketch and compare possible solutions."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name constraints on a water tower design.",
+          "order": 1
+        }
+      ],
+      "answer": "Cost, time, materials, durability and environmental impact."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens during design implementation?",
+          "order": 1
+        }
+      ],
+      "answer": "Build, test and improve the prototype."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do you evaluate a water tower prototype?",
+          "order": 1
+        }
+      ],
+      "answer": "Compare performance with the goal and constraints."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why might engineers choose a smaller water tower that meets demand?",
+          "order": 1
+        }
+      ],
+      "answer": "Lower costs or risks may outweigh extra capacity."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who investigates water quality? Who designs treatment systems?",
+          "order": 1
+        }
+      ],
+      "answer": "A scientist investigates. An engineer designs."
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "name": "Cell Transport",
+  "category": "biology",
+  "grade": "9th",
+  "subject": "Honors",
+  "color": "#0eb59c",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "What is homeostasis?",
+          "order": 1
+        }
+      ],
+      "answer": "Maintaining stable internal conditions."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is homeostasis called a dynamic equilibrium?",
+          "order": 1
+        }
+      ],
+      "answer": "Conditions fluctuate within a controlled range."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name three internal conditions the body regulates.",
+          "order": 1
+        }
+      ],
+      "answer": "Temperature, blood glucose and pH."
+    },
+    {
+      "questions": [
+        {
+          "text": "A hot runner sweats. Identify the stimulus and response.",
+          "order": 1
+        }
+      ],
+      "answer": "Rising body temperature triggers sweating."
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes a system a feedback loop?",
+          "order": 1
+        }
+      ],
+      "answer": "Its output influences its next input."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which feedback type amplifies the original change?",
+          "order": 1
+        }
+      ],
+      "answer": "Positive feedback."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which feedback type counteracts change and restores a set point?",
+          "order": 1
+        }
+      ],
+      "answer": "Negative feedback."
+    },
+    {
+      "questions": [
+        {
+          "text": "During childbirth, how do contractions trigger stronger contractions?",
+          "order": 1
+        }
+      ],
+      "answer": "Pressure triggers more oxytocin, strengthening contractions."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can one ripe fruit speed up ripening nearby?",
+          "order": 1
+        }
+      ],
+      "answer": "Ethylene triggers ripening and further ethylene release."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why are shivering and sweating both negative feedback?",
+          "order": 1
+        }
+      ],
+      "answer": "Both reverse a change in body temperature."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does thermoregulation control?",
+          "order": 1
+        }
+      ],
+      "answer": "Body temperature."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does osmoregulation balance?",
+          "order": 1
+        }
+      ],
+      "answer": "Water and dissolved substances."
+    },
+    {
+      "questions": [
+        {
+          "text": "Blood glucose rises, then insulin lowers it. Which feedback type is this?",
+          "order": 1
+        }
+      ],
+      "answer": "Negative feedback."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does selective permeability help a cell maintain homeostasis?",
+          "order": 1
+        }
+      ],
+      "answer": "It controls which substances enter and leave."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which molecules cross the lipid bilayer most easily?",
+          "order": 1
+        }
+      ],
+      "answer": "Small nonpolar molecules like O2 and CO2."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do ions and glucose usually need membrane proteins?",
+          "order": 1
+        }
+      ],
+      "answer": "The hydrophobic core blocks large or charged particles."
+    },
+    {
+      "questions": [
+        {
+          "text": "How can water cross a cell membrane quickly?",
+          "order": 1
+        }
+      ],
+      "answer": "Through water channels called aquaporins."
+    },
+    {
+      "questions": [
+        {
+          "text": "In lemonade, identify the solute, solvent and solution.",
+          "order": 1
+        }
+      ],
+      "answer": "Powder, water and lemonade, respectively."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does [glucose] mean?",
+          "order": 1
+        }
+      ],
+      "answer": "Glucose concentration, or amount per unit volume."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a concentration gradient?",
+          "order": 1
+        }
+      ],
+      "answer": "A difference in concentration between locations."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which is more concentrated, 4 g in 100 mL or 6 g in 300 mL?",
+          "order": 1
+        }
+      ],
+      "answer": "The first. The second contains 2 g per 100 mL."
+    },
+    {
+      "questions": [
+        {
+          "text": "What direction do particles move overall in passive transport?",
+          "order": 1
+        }
+      ],
+      "answer": "Down their gradient, from high to low concentration."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which three transport processes require no extra cellular energy?",
+          "order": 1
+        }
+      ],
+      "answer": "Simple diffusion, facilitated diffusion and osmosis."
+    },
+    {
+      "questions": [
+        {
+          "text": "Oxygen enters directly through the lipid bilayer. Which process is this?",
+          "order": 1
+        }
+      ],
+      "answer": "Simple diffusion."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does carbon dioxide diffuse out of a respiring cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Respiration raises the CO2 concentration inside."
+    },
+    {
+      "questions": [
+        {
+          "text": "Do molecules stop moving at diffusion equilibrium?",
+          "order": 1
+        }
+      ],
+      "answer": "No. Equal crossing rates mean no net movement."
+    },
+    {
+      "questions": [
+        {
+          "text": "Glucose enters through a protein from high to low concentration. How?",
+          "order": 1
+        }
+      ],
+      "answer": "Facilitated diffusion."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a channel differ from a carrier protein?",
+          "order": 1
+        }
+      ],
+      "answer": "Channels form passages. Carriers bind cargo and change shape."
+    },
+    {
+      "questions": [
+        {
+          "text": "Calcium flows downhill through a channel. Why is this passive?",
+          "order": 1
+        }
+      ],
+      "answer": "The gradient drives movement without ATP."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is osmosis?",
+          "order": 1
+        }
+      ],
+      "answer": "Net water movement across a selectively permeable membrane."
+    },
+    {
+      "questions": [
+        {
+          "text": "At equal pressure, which way does water move if salt cannot cross?",
+          "order": 1
+        }
+      ],
+      "answer": "Toward the side with more salt."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does adding solute change the proportion of water in a solution?",
+          "order": 1
+        }
+      ],
+      "answer": "More solute means a lower proportion of water."
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes a solution hypertonic relative to a cell?",
+          "order": 1
+        }
+      ],
+      "answer": "More nonpenetrating solute outside than inside."
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes a solution hypotonic relative to a cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Less nonpenetrating solute outside than inside."
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes a solution isotonic relative to a cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Equal effective solute concentrations inside and outside."
+    },
+    {
+      "questions": [
+        {
+          "text": "Only water crosses. Salt is 20% inside and 10% outside. Predict the result.",
+          "order": 1
+        }
+      ],
+      "answer": "Hypotonic outside. Water enters and the cell swells."
+    },
+    {
+      "questions": [
+        {
+          "text": "Only water crosses. Salt is 5% inside and 15% outside. Predict the result.",
+          "order": 1
+        }
+      ],
+      "answer": "Hypertonic outside. Water leaves and the cell shrivels."
+    },
+    {
+      "questions": [
+        {
+          "text": "Salt is 10% on both sides. What happens to cell volume?",
+          "order": 1
+        }
+      ],
+      "answer": "Isotonic solution. No net water flow or volume change."
+    },
+    {
+      "questions": [
+        {
+          "text": "What can happen to an animal cell in an extremely hypotonic solution?",
+          "order": 1
+        }
+      ],
+      "answer": "It may swell and burst."
+    },
+    {
+      "questions": [
+        {
+          "text": "Only water crosses the dashed membrane. Which way is net flow?",
+          "order": 1
+        }
+      ],
+      "answer": "Right, toward the higher solute concentration.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Equal volumes separated by a water-permeable membrane with three solute particles on the left and nine on the right\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><rect x=\"26\" y=\"45\" width=\"348\" height=\"160\" fill=\"#c8effc\" stroke=\"#15789e\" stroke-width=\"4\"/><path d=\"M200 38V213\" stroke=\"#183451\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><circle cx=\"69\" cy=\"98\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"159\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"151\" cy=\"82\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"247\" cy=\"81\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"121\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"339\" cy=\"171\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"350\" cy=\"87\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"235\" cy=\"139\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"161\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"291\" cy=\"76\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"338\" cy=\"123\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"251\" cy=\"179\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can osmosis affect blood pressure?",
+          "order": 1
+        }
+      ],
+      "answer": "Water shifts change blood volume."
+    },
+    {
+      "questions": [
+        {
+          "text": "What distinguishes active transport from passive transport?",
+          "order": 1
+        }
+      ],
+      "answer": "Active transport requires cellular energy."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a molecular pump move particles against their gradient?",
+          "order": 1
+        }
+      ],
+      "answer": "Energy, often from ATP, changes the pump's shape."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why spend energy on transport pumps?",
+          "order": 1
+        }
+      ],
+      "answer": "Collect nutrients, remove wastes and maintain ion gradients."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name four ions involved in nerve signals or muscle activity.",
+          "order": 1
+        }
+      ],
+      "answer": "Sodium, potassium, calcium and chloride."
+    },
+    {
+      "questions": [
+        {
+          "text": "Sodium moves uphill, then returns downhill through a channel. Name both processes.",
+          "order": 1
+        }
+      ],
+      "answer": "Active pumping, then facilitated diffusion."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does endocytosis move cargo into a cell?",
+          "order": 1
+        }
+      ],
+      "answer": "The membrane folds inward and pinches off a vesicle."
+    },
+    {
+      "questions": [
+        {
+          "text": "A white blood cell engulfs a bacterium. Which form of endocytosis occurs?",
+          "order": 1
+        }
+      ],
+      "answer": "Phagocytosis, or cell eating."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which form of endocytosis takes in fluid droplets?",
+          "order": 1
+        }
+      ],
+      "answer": "Pinocytosis, or cell drinking."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a nerve cell release neurotransmitters from vesicles?",
+          "order": 1
+        }
+      ],
+      "answer": "Exocytosis. Vesicles fuse with the plasma membrane."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is vesicle transport active even when cargo moves downhill?",
+          "order": 1
+        }
+      ],
+      "answer": "Forming, moving and fusing vesicles requires energy."
+    }
+  ]
+}

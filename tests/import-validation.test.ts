@@ -96,9 +96,9 @@ describe('validateImportedSet', () => {
     }
   });
 
-  it('preserves grade and named rounds in high school sets', () => {
+  it('preserves grade and named rounds in biology sets', () => {
     const rounds = [{ id: 'transport', number: 2, title: 'Cell Transport' }];
-    const metadata = { category: 'high-school', grade: '9th', rounds };
+    const metadata = { category: 'biology', grade: '9th', rounds };
     const result = validateImportedSet({ ...validSet, ...metadata });
     expect(result.valid).toBe(true);
     if (result.valid) expect(result.data).toMatchObject(metadata);

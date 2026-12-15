@@ -1,5 +1,7 @@
+import { readdirSync } from 'node:fs';
 import { test, expect, type Page } from '@playwright/test';
 
+const bundledCount = readdirSync('bundled').filter((name) => name.endsWith('.json') && name !== 'index.json').length;
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true });
 const deck = {
   id: 'sample', name: 'Practice',
@@ -12,7 +14,7 @@ const deck = {
 
 async function importDeck(page: Page, set = deck) {
   await page.goto('/');
-  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(10);
+  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(bundledCount);
   await page.locator('#importFileInput').setInputFiles({
     name: 'practice.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(set)),
   });
@@ -29,9 +31,9 @@ test('home opens the personal library without a storage warning', async ({ page 
     if (msg.type() === 'warning' || msg.type() === 'error') warnings.push(msg.text());
   });
   await page.goto('/');
-  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(10);
+  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(bundledCount);
   await expect(page.getByRole('alert'), warnings.join('\n')).toHaveCount(0);
-  await button(page, 'Copy').first().click();
+  await page.locator('.bundled-set').filter({ hasText: 'Elementary Practice Set' }).getByText('Copy').click();
   await expect(page.locator('#setsList')).toContainText('Elementary Practice Set (1)');
   await page.reload();
   await expect(page.locator('#setsList')).toContainText('Elementary Practice Set (1)');
@@ -176,7 +178,7 @@ async function expectPrintedCards(page: Page, count: number) {
 
 test('changing the selected set clears a hidden print round and generates the PDF', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(10);
+  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(bundledCount);
   await button(page, 'Print').click();
   await page.locator('#printSetSelect').selectOption({label:'Quick Recall Practice Set Middle Grades (92 cards)'});
   await page.locator('#printRoundSelect').selectOption({label:'Round 9'});
@@ -190,7 +192,7 @@ test('a first visit caches all bundled sets and unvisited pages for offline stud
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, undefined, { timeout: 8000 });
   await context.setOffline(true);
   await page.goto('/study/');
-  await expect(page.locator('#selectedSet option')).toHaveCount(12);
+  await expect(page.locator('#selectedSet option')).toHaveCount(bundledCount + 2);
   const id = await page.locator('#selectedSet option').filter({ hasText: 'Practice (4 cards)' }).getAttribute('value');
   await button(page, 'Start Studying').click();
   await button(page, 'Flip Card').click();
@@ -201,47 +203,51 @@ test('a first visit caches all bundled sets and unvisited pages for offline stud
   await expect(page.locator('#setName')).toHaveValue('Practice');
 });
 
-test('High School filters both ninth-grade sets and supports study by lesson', async ({ page }) => {
+test('Biology offers six standalone ninth-grade sets, searchable by slideshow title', async ({ page }) => {
   await page.goto('/');
-  await page.locator('#categorySelectMain').selectOption({ label: 'High School' });
+  await page.locator('#categorySelectMain').selectOption({ label: 'Biology' });
   const sets = page.locator('#bundledSetsList .set-item');
-  await expect(sets).toHaveCount(2);
-  await expect(sets.locator('.set-meta')).toHaveText([/High School.*9th Grade.*Honors Biology/, /High School.*9th Grade.*Honors Biology/]);
+  const titles = [
+    'Nature of Science', 'Chemistry of Life', 'Macromolecules',
+    'Cell Theory and Organelles', 'Cell Transport', 'Cell Cycle and Cancer',
+  ];
+  await expect(sets.locator('.set-name')).toHaveText(titles);
+  await expect(sets.locator('.set-meta')).toHaveText(titles.map(() => /Biology.*9th Grade/));
   await page.getByLabel('Search sets').fill('macromolecules');
   await expect(sets).toHaveCount(1);
-  await expect(sets).toContainText('Foundations of Biology');
+  await expect(sets).toContainText('Macromolecules');
   await page.reload();
-  await expect(page.locator('#categorySelectMain')).toHaveValue('high-school');
+  await expect(page.locator('#categorySelectMain')).toHaveValue('biology');
   await page.locator('#studyBtn').click();
-  await expect(page.locator('#selectedSet option')).toHaveCount(3);
-  await page.locator('#selectedSet').selectOption({ label: 'Cells: Structure, Transport and Division (145 cards)' });
-  await page.locator('#selectedRound').selectOption({ label: 'Round 2 – Cell Transport' });
+  await expect(page.locator('#selectedSet option')).toHaveCount(titles.length + 1);
+  await page.locator('#selectedSet').selectOption({ label: 'Cell Transport (51 cards)' });
+  await expect(page.locator('#selectedRound')).toHaveCount(0);
   await button(page, 'Start Studying').click();
-  await expect(page.locator('#progressText')).toHaveText('Card 1 of 42');
+  await expect(page.locator('#progressText')).toHaveText('Card 1 of 51');
   await button(page, 'Flip Card').click();
   await expect(page.locator('#answerText')).not.toBeEmpty();
 });
 
-test('High School copies retain grade and named rounds for editing and printing', async ({ page }) => {
+test('Biology copies retain grade and print as individual sets', async ({ page }) => {
   await page.goto('/');
-  await page.locator('#categorySelectMain').selectOption('high-school');
-  await page.locator('#bundledSetsList .set-item').filter({ hasText: 'Foundations of Biology' }).getByText('Copy').click();
+  await page.locator('#categorySelectMain').selectOption('biology');
+  await page.locator('#bundledSetsList .set-item').filter({ hasText: 'Macromolecules' }).getByText('Copy').click();
   await button(page, 'Edit').click();
   await expect(page.locator('#setGrade')).toHaveValue('9th');
-  await expect(page.locator('#roundsList')).toContainText('Chemistry of Life');
+  await expect(page.locator('#roundsEnabled')).not.toBeChecked();
   await button(page, 'Save Set').click();
   await expect(page.locator('#setsList')).toContainText('9th Grade');
   await page.reload();
   await expect(page.locator('#setsList')).toContainText('9th Grade');
   await button(page, 'Print').click();
-  await page.locator('#printSetSelect').selectOption({ label: 'Foundations of Biology (1) (155 cards)' });
-  await page.locator('#printRoundSelect').selectOption({ label: 'Round 3 – Macromolecules' });
-  await expectPrintedCards(page, 49);
+  await page.locator('#printSetSelect').selectOption({ label: 'Macromolecules (1) (69 cards)' });
+  await expect(page.locator('#printRoundSelect')).toHaveCount(0);
+  await expectPrintedCards(page, 69);
 });
 
 test('theme and category preferences persist in IndexedDB across reloads and direct visits', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(10);
+  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(bundledCount);
   await page.locator('#themeSelectMain').selectOption('ocean');
   await page.locator('#categorySelectMain').selectOption('literature');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'ocean');
@@ -332,9 +338,9 @@ test('a different database on localhost does not prevent opening FlashCards', as
     req.onerror = () => reject(req.error);
   }));
   await page.goto('/');
-  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(10);
+  await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(bundledCount);
   await expect(page.getByRole('alert')).toHaveCount(0);
-  await button(page, 'Copy').first().click();
+  await page.locator('.bundled-set').filter({ hasText: 'Elementary Practice Set' }).getByText('Copy').click();
   await expect(page.locator('#setsList')).toContainText('Elementary Practice Set (1)');
   await page.reload();
   await expect(page.locator('#setsList')).toContainText('Elementary Practice Set (1)');
@@ -383,7 +389,7 @@ test('when IndexedDB is blocked, bundled sets work and unsaved changes are repor
   await page.goto('/');
   await expect(page.getByRole('alert')).toContainText('Saving sets is unavailable');
   await expect(page.getByText(/No sets yet/)).toHaveCount(0);
-  await button(page, 'Copy').first().click();
+  await page.locator('.bundled-set').filter({ hasText: 'Elementary Practice Set' }).getByText('Copy').click();
   await expect(page.getByText(/Changes were not saved/)).toBeVisible();
   await page.locator('#studyBtn').click();
   await button(page, 'Start Studying').click();

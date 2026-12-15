@@ -1,0 +1,722 @@
+{
+  "name": "Chemistry of Life",
+  "category": "biology",
+  "grade": "9th",
+  "subject": "Honors",
+  "color": "#8975ee",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "What is matter?",
+          "order": 1
+        }
+      ],
+      "answer": "Anything that has mass and occupies space."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the smallest unit retaining an element's chemical identity?",
+          "order": 1
+        }
+      ],
+      "answer": "An atom."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do atoms build up to a living cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Atoms form molecules, which build cell structures."
+    },
+    {
+      "questions": [
+        {
+          "text": "What elements does CHONPS stand for?",
+          "order": 1
+        }
+      ],
+      "answer": "Carbon, hydrogen, oxygen, nitrogen, phosphorus and sulfur."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a population of moose?",
+          "order": 1
+        }
+      ],
+      "answer": "All moose in the same area at a given time."
+    },
+    {
+      "questions": [
+        {
+          "text": "What distinguishes a community from an ecosystem?",
+          "order": 1
+        }
+      ],
+      "answer": "An ecosystem also includes nonliving surroundings."
+    },
+    {
+      "questions": [
+        {
+          "text": "What groups similar ecosystems by climate and characteristic life?",
+          "order": 1
+        }
+      ],
+      "answer": "A biome."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the biosphere?",
+          "order": 1
+        }
+      ],
+      "answer": "All regions of Earth where life exists."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the charges of protons, neutrons and electrons, respectively?",
+          "order": 1
+        }
+      ],
+      "answer": "Positive, neutral and negative."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where is nearly all of an atom's mass?",
+          "order": 1
+        }
+      ],
+      "answer": "In the nucleus, in protons and neutrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "What occupies most of an atom's volume?",
+          "order": 1
+        }
+      ],
+      "answer": "The electron cloud surrounding the nucleus."
+    },
+    {
+      "questions": [
+        {
+          "text": "What number identifies an element on the periodic table?",
+          "order": 1
+        }
+      ],
+      "answer": "Atomic number, the number of protons."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is an atom electrically neutral?",
+          "order": 1
+        }
+      ],
+      "answer": "It has equal numbers of protons and electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do you calculate mass number?",
+          "order": 1
+        }
+      ],
+      "answer": "Protons plus neutrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the decimal atomic mass on the periodic table?",
+          "order": 1
+        }
+      ],
+      "answer": "The weighted average of naturally occurring isotope masses."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do you calculate neutrons from mass number and atomic number?",
+          "order": 1
+        }
+      ],
+      "answer": "Mass number minus atomic number."
+    },
+    {
+      "questions": [
+        {
+          "text": "What distinguishes two isotopes of the same element?",
+          "order": 1
+        }
+      ],
+      "answer": "Same proton count, different neutron counts."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does the 14 in carbon-14 represent?",
+          "order": 1
+        }
+      ],
+      "answer": "The total number of protons and neutrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many neutrons are in hydrogen-1, hydrogen-2 and hydrogen-3?",
+          "order": 1
+        }
+      ],
+      "answer": "Zero, one and two, respectively."
+    },
+    {
+      "questions": [
+        {
+          "text": "Neutral sodium has atomic number 11. Count its protons and electrons.",
+          "order": 1
+        }
+      ],
+      "answer": "11 protons and 11 electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "Fluorine-19 has atomic number 9. Count its protons and neutrons.",
+          "order": 1
+        }
+      ],
+      "answer": "9 protons and 10 neutrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is oxygen's average atomic mass to two decimal places?",
+          "order": 1
+        }
+      ],
+      "answer": "16.00 atomic mass units."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many protons and neutrons are in oxygen-16?",
+          "order": 1
+        }
+      ],
+      "answer": "8 protons and 8 neutrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are electron shells?",
+          "order": 1
+        }
+      ],
+      "answer": "Energy levels occupied by electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the electron capacity of the first and second shells?",
+          "order": 1
+        }
+      ],
+      "answer": "2 and 8 electrons, respectively."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which electrons have the biggest role in chemical bonding?",
+          "order": 1
+        }
+      ],
+      "answer": "Valence electrons, in the outermost occupied shell."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does the octet rule predict for many main-group atoms?",
+          "order": 1
+        }
+      ],
+      "answer": "They tend to form bonds giving eight outer electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the vertical columns of the periodic table called?",
+          "order": 1
+        }
+      ],
+      "answer": "Groups."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does an element's period, or row, tell you?",
+          "order": 1
+        }
+      ],
+      "answer": "The number of occupied electron shells in its ground state."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many valence electrons do atoms in groups 1 and 2 have?",
+          "order": 1
+        }
+      ],
+      "answer": "One and two, respectively."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do you find valence electrons for groups 13 through 18?",
+          "order": 1
+        }
+      ],
+      "answer": "Subtract 10 from the group number. Helium has two."
+    },
+    {
+      "questions": [
+        {
+          "text": "Identify the neutral atom shown and count its valence electrons.",
+          "order": 1
+        }
+      ],
+      "answer": "Oxygen, with six valence electrons.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Neutral atom with two electrons in the first shell and six in the second\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><circle cx=\"200\" cy=\"120\" r=\"99\" fill=\"#eaf1fd\" stroke=\"#577599\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"120\" r=\"51\" fill=\"#deebfb\" stroke=\"#577599\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"120\" r=\"24\" fill=\"#dd6333\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"251\" cy=\"120\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"149\" cy=\"120\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"299\" cy=\"120\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"206\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"151\" cy=\"206\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"101\" cy=\"120\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"34\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"34\" r=\"10\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"28\" r=\"9\" fill=\"#184f9e\" stroke=\"none\" stroke-width=\"2\"/><text x=\"85\" y=\"33\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">electron</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Aluminum's electrons are arranged 2, 8, 3. Give its period and group.",
+          "order": 1
+        }
+      ],
+      "answer": "Period 3, group 13."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does lithium with electrons arranged 2, 1 usually form Li+?",
+          "order": 1
+        }
+      ],
+      "answer": "Losing one electron leaves a full first shell."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do atoms form chemical bonds?",
+          "order": 1
+        }
+      ],
+      "answer": "Bonding can lower energy and increase stability."
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes a substance a compound?",
+          "order": 1
+        }
+      ],
+      "answer": "Two or more different elements chemically combined."
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes a group of atoms a molecule?",
+          "order": 1
+        }
+      ],
+      "answer": "Covalent bonds joining atoms into a distinct unit."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is O2 a molecule but not a compound?",
+          "order": 1
+        }
+      ],
+      "answer": "Its two atoms belong to the same element."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why are H2O and CO2 both molecules and compounds?",
+          "order": 1
+        }
+      ],
+      "answer": "Different elements form distinct covalently bonded units."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is solid sodium chloride classified as an ionic compound?",
+          "order": 1
+        }
+      ],
+      "answer": "Na+ and Cl- form a lattice of oppositely charged ions."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to electrons in a covalent bond between nonmetals?",
+          "order": 1
+        }
+      ],
+      "answer": "The atoms share electron pairs."
+    },
+    {
+      "questions": [
+        {
+          "text": "What holds an ionic bond together after electron transfer?",
+          "order": 1
+        }
+      ],
+      "answer": "Attraction between oppositely charged ions."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which atom loses an electron when sodium bonds with chlorine?",
+          "order": 1
+        }
+      ],
+      "answer": "Sodium loses one. Chlorine gains it."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does losing an electron change a neutral atom?",
+          "order": 1
+        }
+      ],
+      "answer": "It becomes a positive ion, or cation."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does gaining an electron change a neutral atom?",
+          "order": 1
+        }
+      ],
+      "answer": "It becomes a negative ion, or anion."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do you calculate an ion's charge?",
+          "order": 1
+        }
+      ],
+      "answer": "Proton count minus electron count."
+    },
+    {
+      "questions": [
+        {
+          "text": "Neutral nitrogen-14 has atomic number 7. Count protons, neutrons and electrons.",
+          "order": 1
+        }
+      ],
+      "answer": "7 protons, 7 neutrons, 7 electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "The worksheet gives 56 protons, 81 neutrons and 53 electrons. Identify the ion.",
+          "order": 1
+        }
+      ],
+      "answer": "Barium-137 with charge +3. Barium usually forms +2."
+    },
+    {
+      "questions": [
+        {
+          "text": "Neutral sulfur has 16 protons and 16 neutrons. Find its mass number and electrons.",
+          "order": 1
+        }
+      ],
+      "answer": "Mass number 32 and 16 electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "An oxide ion has 8 protons, 8 neutrons and charge -2. Find mass number and electrons.",
+          "order": 1
+        }
+      ],
+      "answer": "Mass number 16 and 10 electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do the neutron counts of carbon-12 and carbon-14 compare?",
+          "order": 1
+        }
+      ],
+      "answer": "6 versus 8. Both have 6 protons."
+    },
+    {
+      "questions": [
+        {
+          "text": "Potassium-39 has atomic number 19. Count protons, neutrons and electrons in K+.",
+          "order": 1
+        }
+      ],
+      "answer": "19 protons, 20 neutrons, 18 electrons."
+    },
+    {
+      "questions": [
+        {
+          "text": "A neutral atom has 10 electrons and 10 neutrons. Identify the isotope.",
+          "order": 1
+        }
+      ],
+      "answer": "Neon-20."
+    },
+    {
+      "questions": [
+        {
+          "text": "How are the atoms connected in a water molecule?",
+          "order": 1
+        }
+      ],
+      "answer": "Two hydrogen atoms form polar covalent bonds with one oxygen."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does oxygen carry a partial negative charge in water?",
+          "order": 1
+        }
+      ],
+      "answer": "Oxygen attracts shared electrons more strongly than hydrogen."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does water's bent shape contribute to its polarity?",
+          "order": 1
+        }
+      ],
+      "answer": "The two bond pulls cannot cancel."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is CO2 nonpolar despite having polar bonds?",
+          "order": 1
+        }
+      ],
+      "answer": "Its linear shape lets opposite bond pulls cancel."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which three examples in the notes are nonpolar?",
+          "order": 1
+        }
+      ],
+      "answer": "Oxygen gas, carbon dioxide and oils."
+    },
+    {
+      "questions": [
+        {
+          "text": "What attracts the hydrogen of one water molecule to another molecule's oxygen?",
+          "order": 1
+        }
+      ],
+      "answer": "A hydrogen bond between opposite partial charges."
+    },
+    {
+      "questions": [
+        {
+          "text": "In these water molecules, which bonds are stronger, solid or dashed?",
+          "order": 1
+        }
+      ],
+      "answer": "Solid covalent bonds are stronger than dashed hydrogen bonds.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Two water molecules. Solid lines join H to O within each and a dashed line connects neighboring molecules\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M130 115H235\" stroke=\"#227b93\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"7 10\"/><path d=\"M128 115L57 115L39 181\" stroke=\"#223553\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"57\" cy=\"115\" r=\"29\" fill=\"#cc4a37\" stroke=\"none\" stroke-width=\"2\"/><text x=\"57\" y=\"123\" font-family=\"Arial,sans-serif\" font-size=\"25\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">O</text><circle cx=\"128\" cy=\"115\" r=\"20\" fill=\"#c9e5fa\" stroke=\"#215580\" stroke-width=\"2\"/><text x=\"128\" y=\"122\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">H</text><circle cx=\"39\" cy=\"181\" r=\"20\" fill=\"#c9e5fa\" stroke=\"#215580\" stroke-width=\"2\"/><text x=\"39\" y=\"188\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">H</text><path d=\"M284 58L240 115L284 172\" stroke=\"#223553\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"240\" cy=\"115\" r=\"29\" fill=\"#cc4a37\" stroke=\"none\" stroke-width=\"2\"/><text x=\"240\" y=\"123\" font-family=\"Arial,sans-serif\" font-size=\"25\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">O</text><circle cx=\"284\" cy=\"58\" r=\"20\" fill=\"#c9e5fa\" stroke=\"#215580\" stroke-width=\"2\"/><text x=\"284\" y=\"65\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">H</text><circle cx=\"284\" cy=\"172\" r=\"20\" fill=\"#c9e5fa\" stroke=\"#215580\" stroke-width=\"2\"/><text x=\"284\" y=\"179\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">H</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "What property makes water molecules stick to one another?",
+          "order": 1
+        }
+      ],
+      "answer": "Cohesion."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can a water strider stand on water?",
+          "order": 1
+        }
+      ],
+      "answer": "Cohesion creates high surface tension."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is surface tension?",
+          "order": 1
+        }
+      ],
+      "answer": "Resistance to stretching or breaking a liquid's surface."
+    },
+    {
+      "questions": [
+        {
+          "text": "What property makes water stick to glass, soil or cotton?",
+          "order": 1
+        }
+      ],
+      "answer": "Adhesion."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does a water meniscus curve upward near glass?",
+          "order": 1
+        }
+      ],
+      "answer": "Water adheres strongly to the glass."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where should you read a water meniscus in a graduated cylinder?",
+          "order": 1
+        }
+      ],
+      "answer": "At the bottom of the curve, at eye level."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do adhesion and cohesion move water up narrow plant tubes?",
+          "order": 1
+        }
+      ],
+      "answer": "Adhesion pulls at walls. Cohesion draws water along."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is water rising through narrow spaces called?",
+          "order": 1
+        }
+      ],
+      "answer": "Capillary action."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does water's temperature change slowly as it absorbs heat?",
+          "order": 1
+        }
+      ],
+      "answer": "Water has a high specific heat."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does water's high specific heat benefit cells, lakes and coastal regions?",
+          "order": 1
+        }
+      ],
+      "answer": "It buffers sudden temperature changes."
+    },
+    {
+      "questions": [
+        {
+          "text": "Equal masses absorb equal heat. Water warms 2°C, liquid B 8°C. Compare specific heats.",
+          "order": 1
+        }
+      ],
+      "answer": "Water's is four times that of B."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is ice less dense than liquid water?",
+          "order": 1
+        }
+      ],
+      "answer": "Hydrogen bonds hold frozen molecules farther apart."
+    },
+    {
+      "questions": [
+        {
+          "text": "How can fish survive under a frozen lake surface?",
+          "order": 1
+        }
+      ],
+      "answer": "Floating ice insulates the liquid water below."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can water dissolve salt?",
+          "order": 1
+        }
+      ],
+      "answer": "Its partial charges attract and separate the ions."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is water called a universal solvent?",
+          "order": 1
+        }
+      ],
+      "answer": "Its polarity helps dissolve many ionic and polar substances."
+    },
+    {
+      "questions": [
+        {
+          "text": "Identify the solute and solvent in sugar water.",
+          "order": 1
+        }
+      ],
+      "answer": "Sugar is the solute. Water is the solvent."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a solution?",
+          "order": 1
+        }
+      ],
+      "answer": "A uniform mixture of two or more substances."
+    },
+    {
+      "questions": [
+        {
+          "text": "What term describes substances like salt and sugar that interact well with water?",
+          "order": 1
+        }
+      ],
+      "answer": "Hydrophilic."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does oil separate from water?",
+          "order": 1
+        }
+      ],
+      "answer": "Oil is nonpolar and hydrophobic."
+    }
+  ]
+}

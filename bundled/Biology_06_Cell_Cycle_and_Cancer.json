@@ -1,0 +1,703 @@
+{
+  "name": "Cell Cycle and Cancer",
+  "category": "biology",
+  "grade": "9th",
+  "subject": "Honors",
+  "color": "#0eb59c",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "What is a fertilized egg called?",
+          "order": 1
+        }
+      ],
+      "answer": "A zygote."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many chromosomes does each human parent contribute at fertilization?",
+          "order": 1
+        }
+      ],
+      "answer": "23 each, giving the zygote 46."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is cleavage in early development?",
+          "order": 1
+        }
+      ],
+      "answer": "Rapid mitotic divisions with little overall growth."
+    },
+    {
+      "questions": [
+        {
+          "text": "What cell counts follow the one-cell zygote during early cleavage?",
+          "order": 1
+        }
+      ],
+      "answer": "2, 4, then 8 cells."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where does human fertilization usually occur?",
+          "order": 1
+        }
+      ],
+      "answer": "In a uterine tube."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the solid ball of cells seen around day 3?",
+          "order": 1
+        }
+      ],
+      "answer": "The morula."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which hollow structure forms after the morula and implants around day 6?",
+          "order": 1
+        }
+      ],
+      "answer": "The blastocyst."
+    },
+    {
+      "questions": [
+        {
+          "text": "What process gives cells specialized structures and functions?",
+          "order": 1
+        }
+      ],
+      "answer": "Differentiation."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can cells with the same DNA perform different jobs?",
+          "order": 1
+        }
+      ],
+      "answer": "They activate different genes and make different proteins."
+    },
+    {
+      "questions": [
+        {
+          "text": "What two abilities define a stem cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Self-renewal and differentiation."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which can produce more cell types, embryonic or adult stem cells?",
+          "order": 1
+        }
+      ],
+      "answer": "Embryonic stem cells."
+    },
+    {
+      "questions": [
+        {
+          "text": "What do blood-forming stem cells in bone marrow produce?",
+          "order": 1
+        }
+      ],
+      "answer": "New blood cells."
+    },
+    {
+      "questions": [
+        {
+          "text": "What can other marrow stem cells develop into?",
+          "order": 1
+        }
+      ],
+      "answer": "Bone, cartilage, fat and other connective tissues."
+    },
+    {
+      "questions": [
+        {
+          "text": "What process forms the three germ layers of a gastrula?",
+          "order": 1
+        }
+      ],
+      "answer": "Gastrulation."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which germ layer forms the epidermis and nervous tissue?",
+          "order": 1
+        }
+      ],
+      "answer": "Ectoderm."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which germ layer forms muscle, bone and blood?",
+          "order": 1
+        }
+      ],
+      "answer": "Mesoderm."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which germ layer forms much of the gut and airway linings?",
+          "order": 1
+        }
+      ],
+      "answer": "Endoderm."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is organogenesis?",
+          "order": 1
+        }
+      ],
+      "answer": "Formation of organs and organ systems after gastrulation."
+    },
+    {
+      "questions": [
+        {
+          "text": "What do similar cells working together form?",
+          "order": 1
+        }
+      ],
+      "answer": "A tissue, such as muscle tissue."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is the stomach an organ?",
+          "order": 1
+        }
+      ],
+      "answer": "Several tissues work together to perform digestion."
+    },
+    {
+      "questions": [
+        {
+          "text": "What level includes the stomach, intestines and other cooperating digestive organs?",
+          "order": 1
+        }
+      ],
+      "answer": "The digestive system, an organ system."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is one individual member of a species called?",
+          "order": 1
+        }
+      ],
+      "answer": "An organism."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do body cells divide?",
+          "order": 1
+        }
+      ],
+      "answer": "Growth, repair and replacement."
+    },
+    {
+      "questions": [
+        {
+          "text": "What three main stages make up the eukaryotic cell cycle?",
+          "order": 1
+        }
+      ],
+      "answer": "Interphase, mitosis and cytokinesis."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which stage occupies most of a typical dividing cell's cycle?",
+          "order": 1
+        }
+      ],
+      "answer": "Interphase."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the three parts of interphase in order?",
+          "order": 1
+        }
+      ],
+      "answer": "G1, S and G2."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens during G1, the first gap phase?",
+          "order": 1
+        }
+      ],
+      "answer": "Cell growth and protein synthesis."
+    },
+    {
+      "questions": [
+        {
+          "text": "During which phase does DNA replication occur?",
+          "order": 1
+        }
+      ],
+      "answer": "S phase, short for synthesis."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens during G2, the second gap phase?",
+          "order": 1
+        }
+      ],
+      "answer": "Further growth and preparation for mitosis."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a chromosome made of?",
+          "order": 1
+        }
+      ],
+      "answer": "A long DNA molecule packaged with proteins."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a gene?",
+          "order": 1
+        }
+      ],
+      "answer": "A DNA segment encoding a functional product, often a protein."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which chromosomes carry corresponding genes but may have different versions?",
+          "order": 1
+        }
+      ],
+      "answer": "Homologous chromosomes, usually one from each parent."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the two copies of a replicated chromosome called?",
+          "order": 1
+        }
+      ],
+      "answer": "Sister chromatids."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the pinched region joining sister chromatids?",
+          "order": 1
+        }
+      ],
+      "answer": "The centromere."
+    },
+    {
+      "questions": [
+        {
+          "text": "What protects the ends of linear chromosomes?",
+          "order": 1
+        }
+      ],
+      "answer": "Telomeres."
+    },
+    {
+      "questions": [
+        {
+          "text": "A human body cell has 46 chromosomes before S phase. How many afterward?",
+          "order": 1
+        }
+      ],
+      "answer": "46 chromosomes, now containing 92 chromatids."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why doesn't S phase double the chromosome count?",
+          "order": 1
+        }
+      ],
+      "answer": "Joined sister chromatids still count as one chromosome."
+    },
+    {
+      "questions": [
+        {
+          "text": "After replication, how many chromatids make up one homologous pair?",
+          "order": 1
+        }
+      ],
+      "answer": "Four, two per chromosome."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which process divides the nucleus? Which divides the cytoplasm?",
+          "order": 1
+        }
+      ],
+      "answer": "Mitosis divides the nucleus. Cytokinesis divides the cytoplasm."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does PMAT stand for in mitosis?",
+          "order": 1
+        }
+      ],
+      "answer": "Prophase, metaphase, anaphase, telophase."
+    },
+    {
+      "questions": [
+        {
+          "text": "Chromosomes condense, the spindle forms and the nuclear envelope breaks down. Which stage?",
+          "order": 1
+        }
+      ],
+      "answer": "Prophase."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where do spindle fibers attach to duplicated chromosomes?",
+          "order": 1
+        }
+      ],
+      "answer": "At kinetochores in the centromere region."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which stage of mitosis is shown? What is the visual clue?",
+          "order": 1
+        }
+      ],
+      "answer": "Metaphase. Chromosomes line up in the middle.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Spindle fibers from opposite poles attach to three X-shaped chromosomes lined up in the middle\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><ellipse cx=\"200\" cy=\"120\" rx=\"171\" ry=\"107\" fill=\"#e3eeff\" stroke=\"#30609c\" stroke-width=\"4\"/><path d=\"M53 120Q105 62 200 62Q295 62 347 120\" stroke=\"#4689ae\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M187 43l26 38m0 -38l-26 38\" stroke=\"#8341af\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"62\" r=\"5\" fill=\"#fbb345\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M53 120Q105 120 200 120Q295 120 347 120\" stroke=\"#4689ae\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M187 101l26 38m0 -38l-26 38\" stroke=\"#8341af\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"120\" r=\"5\" fill=\"#fbb345\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M53 120Q105 178 200 178Q295 178 347 120\" stroke=\"#4689ae\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M187 159l26 38m0 -38l-26 38\" stroke=\"#8341af\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"178\" r=\"5\" fill=\"#fbb345\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"53\" cy=\"120\" r=\"9\" fill=\"#c34945\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"347\" cy=\"120\" r=\"9\" fill=\"#c34945\" stroke=\"none\" stroke-width=\"2\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "What separates during anaphase, and where does it go?",
+          "order": 1
+        }
+      ],
+      "answer": "Sister chromatids move to opposite poles."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does each separated sister chromatid become?",
+          "order": 1
+        }
+      ],
+      "answer": "An individual chromosome."
+    },
+    {
+      "questions": [
+        {
+          "text": "Chromosomes loosen, the spindle breaks down and nuclear envelopes reform. Which stage?",
+          "order": 1
+        }
+      ],
+      "answer": "Telophase."
+    },
+    {
+      "questions": [
+        {
+          "text": "When does cytokinesis typically begin relative to mitosis?",
+          "order": 1
+        }
+      ],
+      "answer": "Near the end of mitosis."
+    },
+    {
+      "questions": [
+        {
+          "text": "What pinches an animal cell in two during cytokinesis?",
+          "order": 1
+        }
+      ],
+      "answer": "A cleavage furrow."
+    },
+    {
+      "questions": [
+        {
+          "text": "What grows outward between two plant daughter nuclei during cytokinesis?",
+          "order": 1
+        }
+      ],
+      "answer": "A cell plate that forms the new dividing wall."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does one normal human body cell produce after mitosis and cytokinesis?",
+          "order": 1
+        }
+      ],
+      "answer": "Two genetically matching cells with 46 chromosomes each."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do small cells exchange materials more efficiently?",
+          "order": 1
+        }
+      ],
+      "answer": "They have more membrane surface per unit of volume."
+    },
+    {
+      "questions": [
+        {
+          "text": "If a cube's side doubles, how do surface area and volume change?",
+          "order": 1
+        }
+      ],
+      "answer": "Area quadruples. Volume increases eightfold. Their ratio halves."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do cells in different tissues have different replacement rates?",
+          "order": 1
+        }
+      ],
+      "answer": "Tissues experience different amounts of wear and damage."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which lining renews in roughly five days in the notes' examples?",
+          "order": 1
+        }
+      ],
+      "answer": "The intestinal lining."
+    },
+    {
+      "questions": [
+        {
+          "text": "In the notes' turnover examples, which renews faster, skin or liver?",
+          "order": 1
+        }
+      ],
+      "answer": "Skin, about two weeks versus a year for liver."
+    },
+    {
+      "questions": [
+        {
+          "text": "How are mature human red blood cells replaced after roughly four months?",
+          "order": 1
+        }
+      ],
+      "answer": "Bone marrow makes new ones. Mature cells cannot divide."
+    },
+    {
+      "questions": [
+        {
+          "text": "What molecules regulate when the cell cycle starts and stops?",
+          "order": 1
+        }
+      ],
+      "answer": "Regulatory proteins."
+    },
+    {
+      "questions": [
+        {
+          "text": "Give two external signals that influence cell division.",
+          "order": 1
+        }
+      ],
+      "answer": "Hormones and nutrient availability."
+    },
+    {
+      "questions": [
+        {
+          "text": "What internal signal can pause the cell cycle for repairs?",
+          "order": 1
+        }
+      ],
+      "answer": "DNA damage."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a cell-cycle checkpoint?",
+          "order": 1
+        }
+      ],
+      "answer": "A decision point that permits or pauses progression."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does the G1 checkpoint assess?",
+          "order": 1
+        }
+      ],
+      "answer": "Growth conditions, cell size and DNA damage."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does the G2 checkpoint verify?",
+          "order": 1
+        }
+      ],
+      "answer": "DNA replication is complete and damage is repaired."
+    },
+    {
+      "questions": [
+        {
+          "text": "What must the spindle checkpoint confirm before anaphase?",
+          "order": 1
+        }
+      ],
+      "answer": "Proper spindle attachment to all chromosomes."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is G0?",
+          "order": 1
+        }
+      ],
+      "answer": "A nondividing state in which cells still function."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is apoptosis?",
+          "order": 1
+        }
+      ],
+      "answer": "Programmed cell death."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to the nucleus during apoptosis?",
+          "order": 1
+        }
+      ],
+      "answer": "Enzymes dismantle the cell. The nucleus shrinks and fragments."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does apoptosis help form separate fingers and toes?",
+          "order": 1
+        }
+      ],
+      "answer": "It removes tissue between developing digits."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens when cells ignore stop signals and divide uncontrollably?",
+          "order": 1
+        }
+      ],
+      "answer": "Cancer can develop."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a tumor?",
+          "order": 1
+        }
+      ],
+      "answer": "An abnormal mass of cells."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a benign tumor differ from a malignant one?",
+          "order": 1
+        }
+      ],
+      "answer": "Benign stays localized. Malignant invades nearby tissue."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is metastasis?",
+          "order": 1
+        }
+      ],
+      "answer": "Cancer spreading to distant parts of the body."
+    },
+    {
+      "questions": [
+        {
+          "text": "How can a benign tumor still cause problems?",
+          "order": 1
+        }
+      ],
+      "answer": "It can press on nearby structures."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name three biological factors that can influence cancer risk.",
+          "order": 1
+        }
+      ],
+      "answer": "Age, inherited mutations and skin type."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which lifestyle or environmental factors in the notes influence cancer risk?",
+          "order": 1
+        }
+      ],
+      "answer": "Diet, physical activity and ultraviolet exposure."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a carcinogen? Give two examples.",
+          "order": 1
+        }
+      ],
+      "answer": "A cancer-causing agent, such as tobacco smoke or asbestos."
+    },
+    {
+      "questions": [
+        {
+          "text": "How can DNA damage lead to uncontrolled division?",
+          "order": 1
+        }
+      ],
+      "answer": "Mutations can disable genes that control the cell cycle."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which infection in the notes can contribute to cervical cancer?",
+          "order": 1
+        }
+      ],
+      "answer": "Persistent infection with high-risk HPV."
+    }
+  ]
+}
