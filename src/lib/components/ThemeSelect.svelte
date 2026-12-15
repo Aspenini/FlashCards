@@ -21,8 +21,7 @@
   class="theme-select"
   title="Choose theme"
   aria-label="Choose theme"
-  bind:value={ui.theme}
-  onchange={() => ui.setTheme(ui.theme)}
+  bind:value={() => ui.theme, (theme: ThemeName) => ui.setTheme(theme)}
 >
   {#each THEMES as theme}
     <option value={theme}>{labels[theme]}</option>

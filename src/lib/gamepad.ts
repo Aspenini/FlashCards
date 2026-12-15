@@ -147,7 +147,7 @@ export function updateGamepadNavigation(): void {
       ['createSetBtn', 'studyBtn', 'importSetBtn', 'printBtn', 'categorySelectMain'].forEach(push);
       break;
     case 'setup':
-      ['backToMainFromSetupBtn', 'categorySelectSetup', 'selectedSet', 'selectedRound', 'progressiveMode', 'startStudyBtn'].forEach(push);
+      ['backToMainFromSetupBtn', 'categorySelectSetup', 'selectedSet', 'selectedRound', 'progressiveMode', 'moderatorMode', 'startStudyBtn'].forEach(push);
       break;
     case 'results':
       ['studyAgainBtn', 'backToMainFromResultsBtn'].forEach(push);
@@ -281,6 +281,12 @@ function handleButton(btn: number): void {
 }
 
 function handleStudyBtn(btn: number): void {
+  if (study.moderator) {
+    if (btn === 0) document.getElementById('modNextBtn')?.click();
+    if (btn === 3) study.hint();
+    if (btn === 8) document.getElementById('saveMatchBtn')?.click();
+    return;
+  }
   const flipped = study.flipped;
   if (btn === 0) {
     const f = document.querySelector<HTMLElement>('.gamepad-focused');

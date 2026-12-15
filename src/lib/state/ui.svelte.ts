@@ -1,6 +1,8 @@
+import { getRecord, saveRecord } from '$lib/data/storage';
 import {
   DEFAULT_CATEGORY_FILTER,
   normalizeCategoryFilter,
+  THEMES,
   THEME_META_COLORS,
   type CategoryFilter,
   type ThemeName,
@@ -26,32 +28,43 @@ class UiStore {
   #toastSeq = 0;
   #confirmResolver: ((value: boolean) => void) | null = null;
 
-  applyTheme(theme?: ThemeName): void {
-    const resolved = (theme ||
-      (typeof localStorage !== 'undefined' && (localStorage.getItem('appTheme') as ThemeName)) ||
-      'dark') as ThemeName;
-    this.theme = resolved;
-    if (typeof document === 'undefined') return;
-    document.documentElement.setAttribute('data-theme', resolved);
-    const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-    if (meta && THEME_META_COLORS[resolved]) {
-      meta.setAttribute('content', THEME_META_COLORS[resolved]);
+  #preferences?: Promise<void>;
+  #themeChanged = false;
+  #categoryChanged = false;
+
+  loadPreferences(): Promise<void> {
+    return this.#preferences ??= this.#readPreferences();
+  }
+
+  async #readPreferences() {
+    try {
+      const [theme, category] = await Promise.all([
+        getRecord<ThemeName>('theme'),
+        getRecord<CategoryFilter>('category'),
+      ]);
+      if (!this.#themeChanged && theme && THEMES.includes(theme)) this.#applyTheme(theme);
+      if (!this.#categoryChanged) this.category = normalizeCategoryFilter(category);
+    } catch {
+      // Keep the defaults. The library reports IndexedDB availability on the home page.
     }
   }
 
-  setTheme(theme: ThemeName): void {
-    localStorage.setItem('appTheme', theme);
-    this.applyTheme(theme);
+  #applyTheme(theme: ThemeName) {
+    this.theme = theme;
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', THEME_META_COLORS[theme]);
   }
 
-  applyCategory(): void {
-    if (typeof localStorage === 'undefined') return;
-    this.category = normalizeCategoryFilter(localStorage.getItem('setCategory'));
+  setTheme(theme: ThemeName): void {
+    this.#themeChanged = true;
+    this.#applyTheme(theme);
+    void saveRecord('theme', theme).catch(() => this.showToast('Could not save theme.', 'warning'));
   }
 
   setCategory(category: CategoryFilter): void {
+    this.#categoryChanged = true;
     this.category = normalizeCategoryFilter(category);
-    localStorage.setItem('setCategory', this.category);
+    void saveRecord('category', this.category).catch(() => this.showToast('Could not save category.', 'warning'));
   }
 
   showToast(message: string, type: ToastType = 'info', duration = 3500): void {

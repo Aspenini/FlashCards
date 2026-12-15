@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
@@ -35,14 +35,12 @@
     <link rel="icon" type="image/x-icon" href="%sveltekit.assets%/img/sandy-bowling-approved.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" />
 
     <script>
       (function () {
         var isStandalone = window.matchMedia('(display-mode: standalone)').matches || !!navigator.standalone;
         if (isStandalone) document.documentElement.classList.add('standalone');
-        var theme = localStorage.getItem('appTheme') || 'dark';
-        document.documentElement.setAttribute('data-theme', theme);
       })();
     </script>
     %sveltekit.head%

@@ -1,7 +1,7 @@
 import { normalizeSetCategory, type FlashCardSet } from '../types';
 
 /**
- * Bundled sets are ~830 KB of JSON. Loading them lazily keeps them out of the
+ * Loading bundled JSON lazily keeps the sets out of the
  * initial bundle, so the app is interactive before they arrive and each set is
  * cached as its own chunk.
  */

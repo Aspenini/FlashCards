@@ -25,9 +25,11 @@ jobs:
           bun-version: latest
 
       - run: bun install --frozen-lockfile
+      - run: bun run check
       - run: bun test
       - run: bun run build
-      - run: ls -lR dist
+      - run: bunx playwright install --with-deps chromium
+      - run: bun run test:e2e
 
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -5,6 +5,8 @@ import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 const config = {
   preprocess: vitePreprocess(),
   kit: {
+    // The offline shell is also served for nested, non-prerendered URLs.
+    paths: { relative: false },
     adapter: adapter({
       pages: 'dist',
       assets: 'dist',

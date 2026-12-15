@@ -85,23 +85,19 @@ export function validateImportedSet(raw: unknown): ValidationResult {
     setData.subject = obj.subject.trim();
   }
   setData.category = normalizeSetCategory(obj.category);
+  if (typeof obj.grade === 'string' && obj.grade.trim()) setData.grade = obj.grade.trim();
   if (typeof obj.color === 'string' && /^#[0-9A-Fa-f]{6}$/.test(obj.color)) {
     setData.color = obj.color;
   }
   if (Array.isArray(obj.rounds) && obj.rounds.length > 0) {
     const rounds: FlashCardRound[] = [];
     for (const r of obj.rounds) {
-      if (
-        r &&
-        typeof r === 'object' &&
-        typeof (r as Record<string, unknown>).id === 'string' &&
-        typeof (r as Record<string, unknown>).number === 'number'
-      ) {
-        rounds.push({
-          id: (r as Record<string, unknown>).id as string,
-          number: (r as Record<string, unknown>).number as number,
-        });
-      }
+      if (!r || typeof r !== 'object') continue;
+      const { id, number, title } = r as Record<string, unknown>;
+      if (typeof id !== 'string' || typeof number !== 'number') continue;
+      const round: FlashCardRound = { id, number };
+      if (typeof title === 'string' && title.trim()) round.title = title.trim();
+      rounds.push(round);
     }
     if (rounds.length > 0) setData.rounds = rounds;
   }

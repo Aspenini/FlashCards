@@ -10,6 +10,7 @@ describe('normalizeSetCategory', () => {
   it('keeps valid categories', () => {
     expect(normalizeSetCategory('academics')).toBe('academics');
     expect(normalizeSetCategory('literature')).toBe('literature');
+    expect(normalizeSetCategory('high-school')).toBe('high-school');
   });
 
   it('defaults missing or invalid values to academics', () => {
@@ -24,10 +25,11 @@ describe('normalizeSetCategory', () => {
 });
 
 describe('normalizeCategoryFilter', () => {
-  it('keeps all, academics, and literature', () => {
+  it('keeps all and every supported category', () => {
     expect(normalizeCategoryFilter('all')).toBe('all');
     expect(normalizeCategoryFilter('academics')).toBe('academics');
     expect(normalizeCategoryFilter('literature')).toBe('literature');
+    expect(normalizeCategoryFilter('high-school')).toBe('high-school');
   });
 
   it('defaults missing or invalid values to all', () => {

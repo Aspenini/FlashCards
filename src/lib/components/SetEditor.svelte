@@ -1,245 +1,82 @@
 <script lang="ts">
+  import { onMount, tick } from 'svelte';
   import { goto } from '$app/navigation';
-  import { processImageFile } from '$lib/domain/image';
   import { parseYearInput, uid } from '$lib/domain/utils';
+  import { getRecord, saveRecord } from '$lib/data/storage';
   import { setsStore } from '$lib/state/sets.svelte';
   import { ui } from '$lib/state/ui.svelte';
-  import CategorySelect from '$lib/components/CategorySelect.svelte';
-  import {
-    DEFAULT_SET_CATEGORY,
-    normalizeSetCategory,
-    type FlashCard,
-    type FlashCardQuestion,
-    type FlashCardRound,
-    type FlashCardSet,
-    type SetCategory,
-  } from '$lib/types';
+  import { normalizeSetCategory, type FlashCard, type FlashCardSet } from '$lib/types';
+  import { createDraft, emptyCard, missingField, type Draft } from './editor/model';
+  import Metadata from './editor/Metadata.svelte';
+  import Rounds from './editor/Rounds.svelte';
+  import Card from './editor/Card.svelte';
 
-  interface EditorQuestion {
-    id: string;
-    text: string;
-    order: number;
-  }
-  interface EditorCard {
-    id: string;
-    questions: EditorQuestion[];
-    answer: string;
-    hint: string;
-    doNotAccept: string;
-    image: string;
-    roundId: string;
-  }
+  let { existing = null }: { existing?: FlashCardSet | null } = $props();
+  const draftId = $derived(existing?.id ?? 'new');
+  let draft = $state<Draft>();
+  let busy = $state(false);
+  let uploading = $state(0);
+  let validate = $state(false);
+  let status = $state('');
+  let baseline = '';
+  let revision = 0;
 
-  interface Props {
-    existing?: FlashCardSet | null;
-  }
-  let { existing = null }: Props = $props();
-
-  let name = $state('');
-  let year = $state('');
-  let creator = $state('');
-  let subject = $state('');
-  let category = $state<SetCategory>(DEFAULT_SET_CATEGORY);
-  let color = $state('#6b7280');
-  let colorText = $state('');
-  let roundsEnabled = $state(false);
-  let rounds = $state<FlashCardRound[]>([]);
-  let cards = $state<EditorCard[]>([]);
-  let draggedId = $state<string | null>(null);
-  let dragOverId = $state<string | null>(null);
-
-  $effect(() => {
-    if (existing) loadFrom(existing);
-    else reset();
+  onMount(async () => {
+    await ui.loadPreferences();
+    const initial = createDraft(existing, ui.category);
+    try {
+      const saved = await getRecord<Draft>('draft:' + draftId);
+      if (saved) status = 'Draft restored';
+      draft = saved ?? initial;
+    } catch {
+      draft = initial;
+      status = 'Draft storage unavailable';
+    }
+    baseline = JSON.stringify(draft);
   });
 
-  function emptyCard(): EditorCard {
-    return {
-      id: uid('card'),
-      questions: [{ id: uid('q'), text: '', order: 1 }],
-      answer: '',
-      hint: '',
-      doNotAccept: '',
-      image: '',
-      roundId: '',
-    };
-  }
-
-  function reset() {
-    name = '';
-    year = '';
-    creator = '';
-    subject = '';
-    category = normalizeSetCategory(ui.category);
-    color = '#6b7280';
-    colorText = '';
-    roundsEnabled = false;
-    rounds = [];
-    cards = [];
-  }
-
-  function loadFrom(set: FlashCardSet) {
-    name = set.name;
-    year = set.year != null && set.year !== '' ? String(set.year) : '';
-    creator = set.creator || '';
-    subject = set.subject || '';
-    category = normalizeSetCategory(set.category);
-    const c = set.color && /^#[0-9A-Fa-f]{6}$/.test(String(set.color)) ? String(set.color) : '#6b7280';
-    color = c;
-    colorText = c;
-    if (set.rounds?.length) {
-      rounds = [...set.rounds].sort((a, b) => a.number - b.number);
-      roundsEnabled = true;
-    } else {
-      rounds = [];
-      roundsEnabled = false;
-    }
-    cards = set.cards.map((card) => {
-      let questions: FlashCardQuestion[] = (card.questions || [{ text: '', order: 1 }]).map((q, i) => {
-        if (typeof q === 'string') return { text: q as string, order: i + 1 };
-        return { text: q.text || '', order: q.order || i + 1 };
-      });
-      questions.sort((a, b) => a.order - b.order);
-      return {
-        id: uid('card'),
-        questions: questions.map((q) => ({ id: uid('q'), text: q.text, order: q.order })),
-        answer: card.answer,
-        hint: card.hints?.[0] || '',
-        doNotAccept: card.doNotAccept || '',
-        image: card.image || '',
-        roundId: card.roundId ?? '',
-      };
+  $effect(() => {
+    if (!draft || busy) return;
+    const json = JSON.stringify(draft);
+    if (json === baseline) return;
+    baseline = json;
+    const current = ++revision;
+    status = 'Saving draft…';
+    saveRecord('draft:' + draftId, JSON.parse(json)).then(() => {
+      if (current === revision) status = 'Draft saved';
+    }).catch(() => {
+      if (current === revision) status = 'Draft could not be saved. Check browser storage.';
     });
-  }
+  });
 
-  function toggleRounds() {
-    if (!roundsEnabled) {
-      const assigned = cards.some((c) => c.roundId);
-      if (assigned) {
-        ui.showToast('Cannot disable rounds. Remove round assignments from all cards first.', 'warning');
-        roundsEnabled = true;
-      }
-    }
-  }
-
-  function addRound() {
-    const existingNums = rounds.map((r) => r.number);
-    let suggested = 1;
-    while (existingNums.includes(suggested)) suggested++;
-    const input = prompt('Enter round number:', String(suggested));
-    if (input === null) return;
-    const num = parseInt(input, 10);
-    if (Number.isNaN(num) || num < 1) {
-      ui.showToast('Please enter a valid positive number', 'warning');
-      return;
-    }
-    if (existingNums.includes(num)) {
-      ui.showToast(`Round ${num} already exists.`, 'warning');
-      return;
-    }
-    rounds = [...rounds, { id: uid('round'), number: num }].sort((a, b) => a.number - b.number);
-  }
-
-  function editRound(round: FlashCardRound) {
-    const others = rounds.filter((r) => r.id !== round.id).map((r) => r.number);
-    const input = prompt(`Enter new number for Round ${round.number}:`, String(round.number));
-    if (input === null) return;
-    const num = parseInt(input, 10);
-    if (Number.isNaN(num) || num < 1) {
-      ui.showToast('Please enter a valid positive number', 'warning');
-      return;
-    }
-    if (others.includes(num)) {
-      ui.showToast(`Round ${num} already exists.`, 'warning');
-      return;
-    }
-    rounds = rounds.map((r) => (r.id === round.id ? { ...r, number: num } : r)).sort((a, b) => a.number - b.number);
-  }
-
-  function removeRound(id: string) {
-    if (rounds.length <= 1) {
-      ui.showToast('You must have at least one round', 'warning');
-      return;
-    }
-    rounds = rounds.filter((r) => r.id !== id);
-    cards = cards.map((c) => (c.roundId === id ? { ...c, roundId: '' } : c));
-  }
-
-  function addQuestion(card: EditorCard) {
-    const next = card.questions.length + 1;
-    card.questions = [...card.questions, { id: uid('q'), text: '', order: next }];
-    cards = cards;
-  }
-
-  function removeQuestion(card: EditorCard, qid: string) {
-    if (card.questions.length <= 1) {
-      ui.showToast('Each card must have at least one question', 'warning');
-      return;
-    }
-    card.questions = card.questions.filter((q) => q.id !== qid).map((q, i) => ({ ...q, order: i + 1 }));
-    cards = cards;
-  }
-
-  function onQuestionKey(e: KeyboardEvent, card: EditorCard, qi: number) {
-    if (e.key !== 'Enter' || e.shiftKey) return;
-    e.preventDefault();
-    if (qi < card.questions.length - 1) {
-      const next = (e.currentTarget as HTMLTextAreaElement)
-        .closest('.questions-list')
-        ?.querySelectorAll<HTMLTextAreaElement>('.card-question')[qi + 1];
-      next?.focus();
-    } else {
-      addQuestion(card);
-      queueMicrotask(() => {
-        const list = (e.target as HTMLElement).closest('.questions-list');
-        const tas = list?.querySelectorAll<HTMLTextAreaElement>('.card-question');
-        tas?.[tas.length - 1]?.focus();
-      });
-    }
-  }
-
-  function onDragStart(qid: string) {
-    draggedId = qid;
-  }
-
-  function onDrop(card: EditorCard, targetId: string) {
-    if (!draggedId || draggedId === targetId) {
-      draggedId = null;
-      dragOverId = null;
-      return;
-    }
-    const from = card.questions.findIndex((q) => q.id === draggedId);
-    const to = card.questions.findIndex((q) => q.id === targetId);
-    if (from < 0 || to < 0) {
-      draggedId = null;
-      dragOverId = null;
-      return;
-    }
-    const next = [...card.questions];
-    const [moved] = next.splice(from, 1);
-    next.splice(to, 0, moved);
-    card.questions = next.map((q, i) => ({ ...q, order: i + 1 }));
-    cards = cards;
-    draggedId = null;
-    dragOverId = null;
-  }
-
-  async function onImageFile(card: EditorCard, e: Event) {
-    const input = e.currentTarget as HTMLInputElement;
-    const file = input.files?.[0];
-    if (!file) return;
+  async function discard() {
+    if (!await ui.showConfirm('Discard this draft and return to the saved version?')) return;
+    busy = true;
     try {
-      const result = await processImageFile(file);
-      card.image = result.dataURI;
-      cards = cards;
-      if (result.message) ui.showToast(result.message, 'info');
-    } catch (err) {
-      ui.showToast(err instanceof Error ? err.message : 'Error loading image.', 'error');
-    }
-    input.value = '';
+      await saveRecord('draft:' + draftId, undefined);
+      revision++;
+      draft = createDraft(existing, ui.category);
+      baseline = JSON.stringify(draft);
+      validate = false;
+      status = '';
+    } catch {
+      ui.showToast('Could not discard draft', 'error');
+    } finally { busy = false; }
   }
 
-  function save() {
+  async function save() {
+    if (busy || !draft || uploading) return;
+    const { name, year, category, creator, subject, color, colorText, roundsEnabled, rounds, cards } = draft;
+    validate = true;
+    const pending = cards.find((card) => missingField(card));
+    if (pending) {
+      await tick();
+      document.getElementById(pending.id)?.querySelector<HTMLTextAreaElement>(
+        missingField(pending) === 'question' ? '.card-question' : '.card-answer',
+      )?.focus();
+      ui.showToast('Complete or remove the highlighted cards. Your draft stays open.', 'warning');
+      return;
+    }
     const trimmed = name.trim();
     if (!trimmed) {
       ui.showToast('Please enter a set name', 'warning');
@@ -259,9 +96,9 @@
         .filter((q) => q.text)
         .map((q, i) => ({ ...q, order: i + 1 }));
       const answer = c.answer.trim();
-      if (!questions.length || !answer) continue;
       const card: FlashCard = { questions, answer };
-      if (c.hint.trim()) card.hints = [c.hint.trim()];
+      const hints = [c.hint.trim(), ...c.otherHints].filter(Boolean);
+      if (hints.length) card.hints = hints;
       if (c.doNotAccept.trim()) card.doNotAccept = c.doNotAccept.trim();
       if (c.image.trim()) card.image = c.image.trim();
       if (roundsEnabled && c.roundId) card.roundId = c.roundId;
@@ -283,29 +120,24 @@
     if (creator.trim()) setData.creator = creator.trim();
     if (subject.trim()) setData.subject = subject.trim();
     setData.category = savedCategory;
+    if (savedCategory === 'high-school' && draft.grade?.trim()) setData.grade = draft.grade.trim();
     if (resolvedColor && resolvedColor !== '#6b7280') setData.color = resolvedColor;
     if (roundsEnabled && rounds.length) setData.rounds = [...rounds];
 
-    if (existing) {
-      if (existing.bundled) {
-        ui.showToast('Bundled sets cannot be edited. You can only edit sets you created.', 'warning');
-        return;
-      }
-      setsStore.update(existing.id, setData);
-    } else {
-      setsStore.add(setData);
-    }
-    ui.showToast('Set saved', 'success');
-    goto('/');
+    busy = true;
+    if (await setsStore.save(setData, draftId)) {
+      ui.showToast('Set saved', 'success');
+      await goto('/');
+    } else busy = false;
   }
 
   async function removeSet() {
-    if (!existing || existing.bundled) return;
-    if (await ui.showConfirm('Are you sure you want to delete this set?')) {
-      setsStore.remove(existing.id);
+    if (!existing || busy || !await ui.showConfirm('Delete this set and its draft?')) return;
+    busy = true;
+    if (await setsStore.remove(existing.id)) {
       ui.showToast('Set deleted', 'success');
-      goto('/');
-    }
+      await goto('/');
+    } else busy = false;
   }
 </script>
 
@@ -315,190 +147,141 @@
   <a href="/create" id="newSetBtn" class="btn btn-secondary btn-small">New set</a>
 </div>
 
-<div class="editor-grid">
-  <aside class="editor-meta">
-    <div class="form-group">
-      <label for="setName">Set Name</label>
-      <input type="text" id="setName" placeholder="Enter set name" maxlength="50" bind:value={name} />
-    </div>
-    <div class="form-group">
-      <label for="setCategory">Category</label>
-      <CategorySelect id="setCategory" class="select-input category-select" bind:value={category} />
-    </div>
-    <div class="form-group">
-      <label for="setYear">Year (optional)</label>
-      <input type="text" id="setYear" placeholder="e.g. 2024 or 2024-2025" maxlength="20" bind:value={year} />
-      <span class="hint">Single year or range like 2025-2026</span>
-    </div>
-    <div class="form-group">
-      <label for="setCreator">Creator (optional)</label>
-      <input type="text" id="setCreator" placeholder="e.g. Your name or organization" maxlength="80" bind:value={creator} />
-    </div>
-    <div class="form-group">
-      <label for="setSubject">Subject (optional)</label>
-      <input type="text" id="setSubject" placeholder="e.g. Science, History" maxlength="50" bind:value={subject} />
-    </div>
-    <div class="form-group">
-      <label for="setColor">Color (optional)</label>
-      <div class="color-input-row">
-        <input
-          type="color"
-          id="setColor"
-          title="Set card accent color"
-          bind:value={color}
-          oninput={() => {
-            colorText = color;
-          }}
-        />
-        <input
-          type="text"
-          id="setColorText"
-          placeholder="#6b7280"
-          maxlength="9"
-          class="color-text-input"
-          bind:value={colorText}
-          oninput={() => {
-            if (/^#[0-9A-Fa-f]{6}$/.test(colorText.trim())) color = colorText.trim();
-          }}
-        />
-      </div>
-      <span class="hint">Shown in the top-right corner of the set card on the homepage</span>
-    </div>
-    <div class="form-group">
-      <label class="checkbox-label">
-        <input type="checkbox" id="roundsEnabled" bind:checked={roundsEnabled} onchange={toggleRounds} />
-        <span>Enable Rounds (group cards into rounds)</span>
-      </label>
-    </div>
-
-    {#if roundsEnabled}
-      <div id="roundsSection" class="rounds-section">
-        <div class="rounds-header">
-          <h3>Rounds</h3>
-          <button id="addRoundBtn" class="btn btn-secondary btn-small" type="button" onclick={addRound}>+ Add Round</button>
+{#if draft}
+  <fieldset class="editor-grid" disabled={busy}>
+    <aside class="editor-meta">
+      <Metadata bind:draft />
+      <Rounds bind:draft />
+    </aside>
+    <div class="editor-cards">
+      <div class="cards-editor">
+        <div class="cards-header">
+          <h3>Cards</h3>
+          <div class="cards-header-actions">
+            <button id="addCardBtn" class="btn btn-small" type="button" onclick={() => (draft?.cards.push(emptyCard()))}>+ Add Card</button>
+          </div>
         </div>
-        <div id="roundsList" class="rounds-list">
-          {#each rounds as r (r.id)}
-            <div class="round-item">
-              <span>Round {r.number}</span>
-              <button class="btn btn-secondary btn-tiny" type="button" onclick={() => editRound(r)}>Edit</button>
-              <button class="btn btn-danger btn-tiny" type="button" onclick={() => removeRound(r.id)}>×</button>
-            </div>
+        <div id="cardsList" class="cards-list">
+
+          {#each draft.cards as card, i (card.id)}
+            <Card bind:card={draft.cards[i]} {i} {validate} bind:uploading
+              rounds={draft.roundsEnabled ? draft.rounds : []}
+              remove={() => draft?.cards.splice(i, 1)} />
           {/each}
         </div>
       </div>
-    {/if}
-  </aside>
-
-  <div class="editor-cards">
-    <div class="cards-editor">
-      <div class="cards-header">
-        <h3>Cards</h3>
-        <div class="cards-header-actions">
-          <button id="addCardBtn" class="btn btn-small" type="button" onclick={() => (cards = [...cards, emptyCard()])}>+ Add Card</button>
-        </div>
-      </div>
-      <div id="cardsList" class="cards-list">
-        {#each cards as card, i (card.id)}
-          <div class="card-item">
-            <div class="card-item-header">
-              <span class="card-item-number">Card {i + 1}</span>
-              <button class="btn btn-danger btn-small" type="button" onclick={() => (cards = cards.filter((c) => c.id !== card.id))}>Remove</button>
-            </div>
-            <div class="card-item-inputs">
-              {#if roundsEnabled && rounds.length}
-                <div class="card-round-select-wrapper">
-                  <label for="round-{card.id}">Round:</label>
-                  <select id="round-{card.id}" class="card-round-select" bind:value={card.roundId}>
-                    <option value="">No Round</option>
-                    {#each rounds as r}
-                      <option value={r.id}>Round {r.number}</option>
-                    {/each}
-                  </select>
-                </div>
-              {/if}
-              <div class="questions-section">
-                <div class="questions-header">
-                  <span>Questions (randomly selected during study)</span>
-                  <button class="btn btn-secondary btn-tiny" type="button" onclick={() => addQuestion(card)}>+ Add Question</button>
-                </div>
-                <div class="questions-list" role="list">
-                  {#each card.questions as q, qi (q.id)}
-                    <div
-                      class="question-item"
-                      role="listitem"
-                      class:dragging={draggedId === q.id}
-                      class:question-placeholder={dragOverId === q.id && draggedId !== q.id}
-                      ondragover={(e) => {
-                        e.preventDefault();
-                        dragOverId = q.id;
-                      }}
-                      ondrop={(e) => {
-                        e.preventDefault();
-                        onDrop(card, q.id);
-                      }}
-                    >
-                      <div
-                        class="question-drag-handle"
-                        role="button"
-                        tabindex="0"
-                        aria-label="Drag to reorder"
-                        draggable="true"
-                        ondragstart={() => onDragStart(q.id)}
-                        ondragend={() => {
-                          draggedId = null;
-                          dragOverId = null;
-                        }}
-                      >
-                        ⋮⋮
-                      </div>
-                      <div class="question-input-wrapper">
-                        <textarea
-                          placeholder="Question {qi + 1}"
-                          class="card-question"
-                          bind:value={q.text}
-                          onkeydown={(e) => onQuestionKey(e, card, qi)}
-                        ></textarea>
-                      </div>
-                      {#if qi > 0}
-                        <button class="btn btn-danger btn-tiny" type="button" onclick={() => removeQuestion(card, q.id)}>×</button>
-                      {/if}
-                    </div>
-                  {/each}
-                </div>
-              </div>
-              <textarea placeholder="Answer" class="card-answer" bind:value={card.answer}></textarea>
-              <div class="answer-syntax-hint">
-                <small>Tip: Use (option1/option2) for interchangeable words, [optional] for optional prefixes or suffixes</small>
-                <small>Examples: Conservation of (mass/matter), [Law of] Conservation of (mass/matter)</small>
-              </div>
-              <div class="hints-section">
-                <label for="hint-{card.id}">Hint (optional, always visible)</label>
-                <input id="hint-{card.id}" type="text" placeholder="Hint (e.g., multi-word answer)" class="card-hint" maxlength="100" bind:value={card.hint} />
-              </div>
-              <div class="hints-section">
-                <label for="dna-{card.id}">DO NOT ACCEPT (optional, always visible)</label>
-                <input id="dna-{card.id}" type="text" placeholder="DO NOT ACCEPT (e.g., incorrect answer variation)" class="card-do-not-accept" maxlength="100" bind:value={card.doNotAccept} />
-              </div>
-              <div class="hints-section">
-                <label for="img-{card.id}">Image (optional – SVG, JPG, PNG, or WebP)</label>
-                <div class="image-input-wrapper">
-                  <textarea id="img-{card.id}" placeholder="Paste SVG code or base64 data URI here, or use file upload below" class="card-image-svg" rows="4" bind:value={card.image}></textarea>
-                  <input type="file" accept=".svg,.jpg,.jpeg,.png,.webp,image/svg+xml,image/jpeg,image/png,image/webp" class="card-image-file" onchange={(e) => onImageFile(card, e)} />
-                  <button type="button" class="btn btn-secondary btn-tiny card-image-clear" onclick={() => (card.image = '')}>Clear Image</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        {/each}
+      <div class="editor-actions">
+        <button id="saveSetBtn" class="btn btn-primary" type="button" disabled={!!uploading} onclick={save}>Save Set</button>
+        {#if status}
+          <button type="button" class="btn btn-secondary" onclick={discard}>Discard draft</button>
+          <span role="status">{status}</span>
+        {/if}
+        {#if existing && !existing.bundled}
+          <button id="deleteSetBtn" class="btn btn-danger" type="button" onclick={removeSet}>Delete Set</button>
+        {/if}
       </div>
     </div>
 
-    <div class="editor-actions">
-      <button id="saveSetBtn" class="btn btn-primary" type="button" onclick={save}>Save Set</button>
-      {#if existing && !existing.bundled}
-        <button id="deleteSetBtn" class="btn btn-danger" type="button" onclick={removeSet}>Delete Set</button>
-      {/if}
-    </div>
-  </div>
-</div>
+  </fieldset>
+{:else}
+  <p>Loading editor…</p>
+{/if}
+
+<style>
+  fieldset { border: 0; padding: 0; min-width: 0; }
+  .editor-actions { align-items: center; }
+  [role="status"] { color: var(--text-muted); font-size: .875rem; }
+/* Wide screens split the editor: a sticky metadata rail beside the card list. */
+.editor-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+    gap: clamp(24px, 2.6vw, 48px);
+    align-items: start;
+}
+
+.editor-meta {
+    position: sticky;
+    top: var(--gutter-y);
+    max-height: calc(100vh - var(--gutter-y) * 2);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+}
+
+.editor-meta :global(.form-group),
+.editor-meta :global(.rounds-section) {
+    max-width: none;
+}
+
+.editor-cards {
+    min-width: 0;
+}
+
+.cards-editor {
+    margin-bottom: 28px;
+}
+
+@media (max-width: 1023px) {
+    .editor-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .editor-meta {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        max-width: var(--content-wide);
+    }
+}
+
+.cards-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.cards-header h3 {
+    margin: 0;
+}
+
+.cards-header {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.cards-header-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.cards-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(440px, 1fr));
+    align-content: start;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+@media (max-width: 620px) {
+    .cards-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.editor-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+.editor-actions .btn {
+    padding: 12px 24px;
+}
+
+  @media (max-width: 600px) { .editor-actions .btn { flex: 1; } }
+</style>

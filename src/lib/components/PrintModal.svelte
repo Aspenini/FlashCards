@@ -3,6 +3,7 @@
   import { generatePrintPdf } from '$lib/domain/print';
   import { setsStore } from '$lib/state/sets.svelte';
   import { ui } from '$lib/state/ui.svelte';
+  import { roundLabel } from '$lib/types';
 
   let setId = $state('');
   let roundId = $state('');
@@ -31,7 +32,7 @@
     }
     generating = true;
     try {
-      await generatePrintPdf(selected, roundId);
+      await generatePrintPdf(selected, rounds.some((r) => r.id === roundId) ? roundId : '');
       close();
     } catch (e) {
       ui.showToast(e instanceof Error ? e.message : 'Failed to generate PDF', 'error');
@@ -60,13 +61,12 @@
             id="printCategorySelect"
             class="select-input category-select"
             allowAll
-            bind:value={ui.category}
-            onchange={() => ui.setCategory(ui.category)}
+            bind:value={() => ui.category, (category) => ui.setCategory(category)}
           />
         </div>
         <div class="form-group">
           <label for="printSetSelect">Set</label>
-          <select id="printSetSelect" class="select-input" bind:value={setId}>
+          <select id="printSetSelect" class="select-input" bind:value={setId} onchange={() => (roundId = '')}>
             <option value="">Select a set...</option>
             {#each categorySets as set}
               <option value={set.id}>{set.name} ({set.cards.length} cards)</option>
@@ -79,7 +79,7 @@
             <select id="printRoundSelect" class="select-input" bind:value={roundId}>
               <option value="">All Rounds</option>
               {#each rounds as r}
-                <option value={r.id}>Round {r.number}</option>
+                <option value={r.id}>{roundLabel(r)}</option>
               {/each}
             </select>
           </div>

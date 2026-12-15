@@ -96,6 +96,14 @@ describe('validateImportedSet', () => {
     }
   });
 
+  it('preserves grade and named rounds in high school sets', () => {
+    const rounds = [{ id: 'transport', number: 2, title: 'Cell Transport' }];
+    const metadata = { category: 'high-school', grade: '9th', rounds };
+    const result = validateImportedSet({ ...validSet, ...metadata });
+    expect(result.valid).toBe(true);
+    if (result.valid) expect(result.data).toMatchObject(metadata);
+  });
+
   it('defaults missing or invalid category to academics', () => {
     const missing = validateImportedSet(validSet);
     expect(missing.valid).toBe(true);

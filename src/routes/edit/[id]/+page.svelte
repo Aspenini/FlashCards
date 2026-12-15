@@ -26,14 +26,14 @@
     <button
       class="btn btn-primary"
       type="button"
-      onclick={() => {
-        const copy = setsStore.copyBundled(existing.id);
+      onclick={async () => {
+        const copy = await setsStore.copyBundled(existing.id);
         if (!copy) ui.showToast('Could not copy set', 'error');
       }}
     >
       Copy to My Sets
     </button>
   {:else}
-    <SetEditor {existing} />
+    {#key id}<SetEditor {existing} />{/key}
   {/if}
 </div>

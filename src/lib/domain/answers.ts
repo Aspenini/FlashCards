@@ -1,114 +1,61 @@
-/**
- * Answer variation expansion.
- *
- * Syntax:
- *   (option1/option2)  – interchangeable words
- *   [optional]          – optional prefix/suffix
- *
- * Examples:
- *   (GAMETE[S]/SEX CELLS)                   → GAMETE, GAMETES, SEX CELLS
- *   GOLGI [(APPARATUS/BODY/COMPLEX)]        → GOLGI, GOLGI APPARATUS, GOLGI BODY, GOLGI COMPLEX
- */
+// Parse groups at their own nesting level. Limit both depth and expansion
+// so an imported answer cannot generate an unbounded list in the UI.
+const MAX_FORMS = 256;
+const MAX_DEPTH = 24;
 
-function expandSquareBrackets(text: string): string[] {
-  const bracketPattern = /\[([^\]]*)\]/;
-  const match = text.match(bracketPattern);
-  if (!match) return [text];
+export function expandAnswerVariations(answer: string): string[] {
+  if (!answer?.trim()) return [];
+  let cursor = 0;
 
-  const bracketContent = match[1];
-  const before = text.substring(0, match.index!);
-  const after = text.substring(match.index! + match[0].length);
-
-  const without = (before + after).trim();
-  const withIt = (before + bracketContent + after).trim();
-
-  const results: string[] = [...expandSquareBrackets(without)];
-  if (withIt && withIt !== without) {
-    results.push(...expandSquareBrackets(withIt));
-  }
-  return [...new Set(results)];
-}
-
-function expandInterchangeableParts(text: string): string[] {
-  const pattern = /\(([^)]+)\)/;
-  const match = text.match(pattern);
-  if (!match) return expandSquareBrackets(text);
-
-  const options = match[1]
-    .split('/')
-    .map((o) => o.trim())
-    .filter((o) => o.length > 0);
-  if (options.length === 0) return [text];
-
-  const before = text.substring(0, match.index!);
-  const after = text.substring(match.index! + match[0].length);
-  const results: string[] = [];
-
-  for (const option of options) {
-    for (const optVar of expandSquareBrackets(option)) {
-      results.push(...expandInterchangeableParts(before + optVar + after));
+  function group(end = '', depth = 0): string[] {
+    if (depth > MAX_DEPTH) throw new RangeError();
+    const options = new Set<string>();
+    let forms = [''];
+    let literal = '';
+    function finish() {
+      for (const prefix of forms) {
+        const value = prefix + literal;
+        options.add(end === ')' ? value.trim() : value);
+        if (options.size > MAX_FORMS) throw new RangeError();
+      }
+      forms = [''];
+      literal = '';
     }
-  }
-  return [...new Set(results)];
-}
 
-export function expandAnswerVariations(answerText: string): string[] {
-  if (!answerText?.trim()) return [];
-
-  const bracketMatches: { start: number; end: number; content: string }[] = [];
-
-  for (let i = answerText.length - 1; i >= 0; i--) {
-    if (answerText[i] !== ']') continue;
-
-    let depth = 0;
-    let start = -1;
-    for (let j = i - 1; j >= 0; j--) {
-      if (answerText[j] === ')') depth++;
-      else if (answerText[j] === '(') {
-        depth--;
-        if (depth < 0) break;
-      } else if (answerText[j] === '[' && depth === 0) {
-        start = j;
-        break;
+    while (cursor < answer.length) {
+      const ch = answer[cursor++];
+      if (ch === end) {
+        finish();
+        return [...options];
+      }
+      if (ch === ']' || ch === ')') throw new SyntaxError();
+      if (ch === '/' && end === ')') {
+        finish();
+      } else if (ch === '[' || ch === '(') {
+        const nested = group(ch === '[' ? ']' : ')', depth + 1);
+        if (ch === '[') nested.unshift('');
+        const combined = new Set<string>();
+        for (const prefix of forms) {
+          for (const suffix of nested) {
+            combined.add(prefix + literal + suffix);
+            if (combined.size > MAX_FORMS) throw new RangeError();
+          }
+        }
+        forms = [...combined];
+        literal = '';
+      } else {
+        literal += ch;
       }
     }
-    if (start === -1) continue;
-
-    const beforeStart = answerText.substring(0, start);
-    const openP = (beforeStart.match(/\(/g) || []).length;
-    const closeP = (beforeStart.match(/\)/g) || []).length;
-    if (openP === closeP) {
-      bracketMatches.push({
-        start,
-        end: i + 1,
-        content: answerText.substring(start + 1, i),
-      });
-    }
+    if (end) throw new SyntaxError();
+    finish();
+    return [...options];
   }
 
-  if (bracketMatches.length > 0) {
-    bracketMatches.sort((a, b) => b.start - a.start);
-
-    let variations = [answerText];
-    for (const m of bracketMatches) {
-      const next: string[] = [];
-      for (const v of variations) {
-        const without = (v.substring(0, m.start) + v.substring(m.end)).replace(/\s+/g, ' ').trim();
-        const withIt = (v.substring(0, m.start) + m.content + v.substring(m.end))
-          .replace(/\s+/g, ' ')
-          .trim();
-        if (without) next.push(without);
-        if (withIt) next.push(withIt);
-      }
-      variations = [...new Set(next)];
-    }
-
-    const final: string[] = [];
-    for (const v of variations) {
-      final.push(...expandInterchangeableParts(v));
-    }
-    return [...new Set(final.filter((v) => v?.trim()))];
+  try {
+    const forms = group().map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
+    return forms.length ? [...new Set(forms)] : [answer.trim()];
+  } catch {
+    return [answer.trim()];
   }
-
-  return expandInterchangeableParts(answerText);
 }

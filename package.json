@@ -1,27 +1,33 @@
 {
   "name": "flashcards",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-kit sync && tsc --noEmit",
-    "test": "bun test"
+    "check": "svelte-kit sync && node node_modules/ts-native/bin/tsc --noEmit && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "test": "bun test",
+    "test:e2e": "playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@sveltejs/adapter-static": "^3.0.10",
     "@sveltejs/kit": "^2.47.0",
     "@sveltejs/vite-plugin-svelte": "^6.2.0",
     "@types/bun": "^1.2.0",
+    "fake-indexeddb": "^6.2.9",
     "happy-dom": "^20.0.0",
     "svelte": "^5.39.0",
-    "typescript": "^7.0.2",
+    "svelte-check": "^4.8.0",
+    "ts-native": "npm:typescript@7.0.2",
+    "typescript": "^6",
     "vite": "^7.1.0"
   },
   "dependencies": {
     "dompurify": "^3.3.1",
+    "idb": "^8.0.4",
     "jspdf": "^3.0.3"
   }
 }

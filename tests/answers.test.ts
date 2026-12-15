@@ -63,3 +63,25 @@ describe('expandAnswerVariations', () => {
     expect(result).toContain('Law of Conservation of matter');
   });
 });
+
+it('parses nested groups at the correct level and handles malformed or excessive expansion literally', () => {
+  expect(expandAnswerVariations('BIOTIC [FACTOR[S]]')).toEqual(['BIOTIC', 'BIOTIC FACTOR', 'BIOTIC FACTORS']);
+  expect(expandAnswerVariations('(A/(B/C))')).toEqual(['A', 'B', 'C']);
+  expect(expandAnswerVariations('[Mr. ]Smith')).toEqual(['Smith', 'Mr. Smith']);
+  expect(expandAnswerVariations('[oops')).toEqual(['[oops']);
+  const large = '(a/b)'.repeat(15);
+  expect(expandAnswerVariations(large)).toEqual([large]);
+});
+
+it('checks every bundled set and answer for unresolved syntax', async () => {
+  const { validateImportedSet } = await import('../src/lib/domain/import-validation');
+  for (const path of new Bun.Glob('bundled/*.json').scanSync('.')) {
+    const parsed = validateImportedSet(await Bun.file(path).json());
+    expect(parsed.valid).toBeTrue();
+    if (parsed.valid) for (const card of parsed.data.cards) {
+      const forms = expandAnswerVariations(card.answer);
+      expect(forms.length).toBeGreaterThan(0);
+      for (const form of forms) expect(form).not.toMatch(/[\[\](){}]/);
+    }
+  }
+});

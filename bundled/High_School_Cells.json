@@ -1,0 +1,1481 @@
+{
+  "name": "Cells: Structure, Transport and Division",
+  "category": "high-school",
+  "grade": "9th",
+  "subject": "Honors Biology",
+  "color": "#0eb59c",
+  "rounds": [
+    {
+      "id": "cells",
+      "number": 1,
+      "title": "Cell Theory and Organelles"
+    },
+    {
+      "id": "transport",
+      "number": 2,
+      "title": "Cell Transport"
+    },
+    {
+      "id": "cycle",
+      "number": 3,
+      "title": "Cell Cycle and Cancer"
+    }
+  ],
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "What three statements make up cell theory?",
+          "order": 1
+        }
+      ],
+      "answer": "All living things consist of cells. The cell is the basic unit of life. Every new cell comes from an existing cell.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is a cell the smallest living unit even though it contains smaller parts?",
+          "order": 1
+        }
+      ],
+      "answer": "The cell as a whole can carry out life's processes. Its individual parts each do only some of the work.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do an amoeba and a dog illustrate two ways to be alive?",
+          "order": 1
+        }
+      ],
+      "answer": "An amoeba is unicellular, so one cell handles every life process. A dog is multicellular, with many cells sharing the work.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do cells build up to a multicellular organism?",
+          "order": 1
+        }
+      ],
+      "answer": "Cells form tissues. Tissues form organs. Organs work together in organ systems that make up the organism.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which four basic features do bacterial, plant and animal cells share?",
+          "order": 1
+        }
+      ],
+      "answer": "A plasma membrane, cytoplasm, genetic material in the form of DNA, and ribosomes for making proteins.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What structural difference separates a prokaryotic cell from a eukaryotic one?",
+          "order": 1
+        }
+      ],
+      "answer": "Prokaryotes lack a membrane-bound nucleus and other membrane-bound organelles. Eukaryotes have both.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "A single cell has a nucleus. Can it be a eukaryote even if it lives alone?",
+          "order": 1
+        }
+      ],
+      "answer": "Yes. Some protists and fungi are unicellular eukaryotes. Plants and animals are multicellular eukaryotes.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "A cell has ribosomes and DNA in its cytoplasm, no nucleus and a peptidoglycan wall. What is it?",
+          "order": 1
+        }
+      ],
+      "answer": "A bacterium, a unicellular prokaryote. Its DNA occupies a region called the nucleoid.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a bacterium divide compared with a typical animal body cell?",
+          "order": 1
+        }
+      ],
+      "answer": "A bacterium divides by binary fission. An animal cell divides its nucleus by mitosis and splits its cytoplasm by cytokinesis.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is an organelle? Give an example of two organelles working together.",
+          "order": 1
+        }
+      ],
+      "answer": "An organelle is a specialized cell structure. The rough ER prepares proteins and the Golgi apparatus sorts them for delivery.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which structure surrounds every cell, even one with a cell wall?",
+          "order": 1
+        }
+      ],
+      "answer": "The plasma membrane, also called the cell membrane. It controls exchange and helps cells receive signals.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a phospholipid's structure explain the arrangement of the bilayer?",
+          "order": 1
+        }
+      ],
+      "answer": "Polar, hydrophilic heads face water on each side. Nonpolar, hydrophobic tails point inward toward each other.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do scientists call a membrane a fluid mosaic?",
+          "order": 1
+        }
+      ],
+      "answer": "Many lipids and proteins move sideways in the layer. Different molecules form a changing patchwork.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What jobs do proteins and carbohydrates do at the membrane?",
+          "order": 1
+        }
+      ],
+      "answer": "Proteins transport substances and receive signals. Attached carbohydrates help protect the surface and identify cells.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What supports an animal cell without a rigid cell wall and helps move its organelles?",
+          "order": 1
+        }
+      ],
+      "answer": "The cytoskeleton, a network of threadlike protein fibers that maintains shape and provides tracks for movement.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What fills the space around organelles and provides a medium for chemical reactions?",
+          "order": 1
+        }
+      ],
+      "answer": "Cytoplasm. Its water-rich fluid, the cytosol, surrounds cell structures and dissolves many reacting substances.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does the nucleus help direct cell activities?",
+          "order": 1
+        }
+      ],
+      "answer": "It protects DNA, whose genes provide instructions for making proteins that carry out cell functions.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does DNA look in a working nucleus compared with a dividing nucleus?",
+          "order": 1
+        }
+      ],
+      "answer": "DNA and proteins form loose, threadlike chromatin between divisions. They condense into clearly visible chromosomes during division.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can materials cross the membrane around the nucleus?",
+          "order": 1
+        }
+      ],
+      "answer": "Nuclear pores in the nuclear envelope regulate traffic, such as RNA leaving and proteins entering.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What does the dark nucleolus inside a nucleus make?",
+          "order": 1
+        }
+      ],
+      "answer": "It makes ribosomal RNA, or rRNA, and assembles it with proteins into ribosome subunits.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What are ribosomes made of, and what process occurs on them?",
+          "order": 1
+        }
+      ],
+      "answer": "Ribosomes consist of rRNA and proteins. During translation they read a messenger RNA and join amino acids into a protein chain.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Where would you look for ribosomes making a cytoplasmic enzyme versus a secreted protein?",
+          "order": 1
+        }
+      ],
+      "answer": "Free ribosomes make many proteins used in the cytoplasm. Ribosomes on rough ER make proteins for secretion or membranes.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can you recognize the rough endoplasmic reticulum, and what does it do?",
+          "order": 1
+        }
+      ],
+      "answer": "Look for folded membranes near the nucleus covered with ribosomes. The rough ER helps fold new proteins and sends them out in vesicles.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "A membrane network lacks ribosomes and stores calcium ions. What else does it make?",
+          "order": 1
+        }
+      ],
+      "answer": "The smooth ER makes lipids, including membrane lipids. It connects to the rough ER and stores Ca2+.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What carries a protein from the rough ER to the Golgi apparatus?",
+          "order": 1
+        }
+      ],
+      "answer": "A transport vesicle, a small membrane sac that buds from one compartment and fuses with another.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which organelle looks like a stack of flattened sacs with small bubbles nearby?",
+          "order": 1
+        }
+      ],
+      "answer": "The Golgi apparatus. It receives cargo from the ER, modifies and sorts it, then packages it for delivery.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Trace the route of a protein that a cell releases outside.",
+          "order": 1
+        }
+      ],
+      "answer": "A ribosome on rough ER makes it. A vesicle takes it to the Golgi. A secretory vesicle then fuses with the plasma membrane and releases it.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What would happen to a secreted protein if the Golgi stopped working?",
+          "order": 1
+        }
+      ],
+      "answer": "Ribosomes could still make the protein, but the cell might fail to modify, sort or ship it to the right destination.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which enzyme-filled sacs digest worn-out organelles, food and engulfed bacteria in an animal cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Lysosomes. Their enzymes break materials into reusable parts. Plant lytic vacuoles perform similar digestive work.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do plant and animal vacuoles usually differ?",
+          "order": 1
+        }
+      ],
+      "answer": "Animal cells can have several small storage sacs. A mature plant cell usually has one large central vacuole that stores water, nutrients and wastes.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does a plant cell become firmer when its central vacuole fills with water?",
+          "order": 1
+        }
+      ],
+      "answer": "The expanding vacuole presses the cell contents against the wall. This outward turgor pressure supports the plant.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What are centrioles, and how are they related to a centrosome?",
+          "order": 1
+        }
+      ],
+      "answer": "Centrioles are cylinders of microtubules. A typical animal centrosome contains a pair of them and organizes spindle fibers for cell division.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do motile cilia differ from flagella?",
+          "order": 1
+        }
+      ],
+      "answer": "Cilia are short, numerous projections that can sweep fluid over a cell. Flagella are longer and usually fewer, propelling cells such as sperm.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do microvilli differ from motile cilia?",
+          "order": 1
+        }
+      ],
+      "answer": "Microvilli are short, nonbeating projections that increase surface area for absorption. Motile cilia beat to move material.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Do only animal cells use flagella?",
+          "order": 1
+        }
+      ],
+      "answer": "No. Some protists and bacteria also swim with flagella. A bacterial flagellum has a different structure from a eukaryotic one.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What identifies a mitochondrion in a cell diagram?",
+          "order": 1
+        }
+      ],
+      "answer": "An oval organelle with an inner membrane folded into cristae. The fluid inside the inner membrane is the matrix.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do muscle cells need many mitochondria?",
+          "order": 1
+        }
+      ],
+      "answer": "Muscle contraction requires ATP. Mitochondria carry out much of aerobic respiration, transferring energy from food to ATP.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Write the overall equation for aerobic cellular respiration.",
+          "order": 1
+        }
+      ],
+      "answer": "C6H12O6 + 6 O2 yields 6 CO2 + 6 H2O and energy. Cells capture some of this energy in ATP and release some as heat.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can you tell grana from stroma in a chloroplast?",
+          "order": 1
+        }
+      ],
+      "answer": "Grana are stacks of membrane discs called thylakoids. Stroma is the fluid surrounding the stacks.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What energy change takes place during photosynthesis, and where does it happen in a leaf cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Chloroplasts convert light energy into chemical energy stored in sugars.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Write the overall equation for photosynthesis.",
+          "order": 1
+        }
+      ],
+      "answer": "6 CO2 + 6 H2O plus light energy yields C6H12O6 + 6 O2. Carbon dioxide and water supply the atoms for sugar and oxygen.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do green plant cells need mitochondria if they have chloroplasts?",
+          "order": 1
+        }
+      ],
+      "answer": "Chloroplasts make sugars using light. Mitochondria use fuel from sugars to produce ATP for cellular work, even in darkness.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "What does a cell wall do, and what makes up the walls of plants, fungi and most bacteria?",
+          "order": 1
+        }
+      ],
+      "answer": "It protects the cell and supports its shape. Plants use cellulose, fungi use chitin and most bacteria use peptidoglycan.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which structures belong in the overlap of a typical plant and animal cell Venn diagram?",
+          "order": 1
+        }
+      ],
+      "answer": "Both have a membrane, cytoplasm, nucleus, ribosomes, ER, Golgi, cytoskeleton, mitochondria and storage compartments.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which features distinguish a typical green leaf cell from a typical animal cell?",
+          "order": 1
+        }
+      ],
+      "answer": "A leaf cell has a cellulose wall, chloroplasts and a large central vacuole. Animal diagrams usually show centrioles, lysosomes and smaller vacuoles.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "A cell has a nucleus and a chitin wall but no chloroplasts. Which group fits best?",
+          "order": 1
+        }
+      ],
+      "answer": "Fungi. The nucleus identifies a eukaryote, and the wall material distinguishes it from a plant or bacterium.",
+      "roundId": "cells"
+    },
+    {
+      "questions": [
+        {
+          "text": "Identify A, B and C in the animal cell. Which one makes ribosome parts?",
+          "order": 1
+        }
+      ],
+      "answer": "A is the plasma membrane, B is the nucleus and C is the nucleolus. The nucleolus assembles ribosome subunits.",
+      "roundId": "cells",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Animal cell with A on the outer edge, B on a large round compartment and C on its dark center\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><ellipse cx=\"195\" cy=\"121\" rx=\"139\" ry=\"99\" fill=\"#ffe5d3\" stroke=\"#b74846\" stroke-width=\"5\"/><circle cx=\"208\" cy=\"112\" r=\"54\" fill=\"#ddccff\" stroke=\"#7351bd\" stroke-width=\"4\"/><circle cx=\"217\" cy=\"119\" r=\"19\" fill=\"#8052bc\" stroke=\"none\" stroke-width=\"2\"/><ellipse cx=\"108\" cy=\"135\" rx=\"32\" ry=\"14\" fill=\"#ffcd90\" stroke=\"#b74722\" stroke-width=\"3\"/><path d=\"M85 135l7 -6 7 12 7 -12 7 12 7 -12 8 7\" stroke=\"#b74722\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"244\" cy=\"185\" rx=\"32\" ry=\"14\" fill=\"#ffcd90\" stroke=\"#b74722\" stroke-width=\"3\"/><path d=\"M221 185l7 -6 7 12 7 -12 7 12 7 -12 8 7\" stroke=\"#b74722\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M113 71q18 -18 44 -14\" stroke=\"#048a83\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M113 80q18 -18 44 -14\" stroke=\"#048a83\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M113 89q18 -18 44 -14\" stroke=\"#048a83\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M36 53L84 61\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"84\" cy=\"61\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"53\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"36\" y=\"60\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">A</text><path d=\"M316 35L230 80\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"230\" cy=\"80\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"316\" cy=\"35\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"316\" y=\"42\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">B</text><path d=\"M348 147L217 119\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"217\" cy=\"119\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"348\" cy=\"147\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"348\" y=\"154\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">C</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Identify A, B and C in the leaf cell. Which one stores most of its water?",
+          "order": 1
+        }
+      ],
+      "answer": "A is the cell wall, B is a chloroplast and C is the central vacuole. The vacuole stores most of the water.",
+      "roundId": "cells",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Leaf cell with A on the outer border, B on a green oval with stacks and C on a large fluid sac\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><rect x=\"58\" y=\"32\" width=\"285\" height=\"174\" rx=\"28\" fill=\"#def5ce\" stroke=\"#477936\" stroke-width=\"10\"/><rect x=\"66\" y=\"40\" width=\"269\" height=\"158\" rx=\"22\" fill=\"none\" stroke=\"#088276\" stroke-width=\"3\"/><rect x=\"150\" y=\"61\" width=\"168\" height=\"119\" rx=\"38\" fill=\"#ace8f7\" stroke=\"#29849f\" stroke-width=\"3\"/><circle cx=\"109\" cy=\"110\" r=\"30\" fill=\"#dac9ff\" stroke=\"#7951bc\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"106\" r=\"9\" fill=\"#7851bc\" stroke=\"none\" stroke-width=\"2\"/><ellipse cx=\"111\" cy=\"169\" rx=\"32\" ry=\"14\" fill=\"#ffcd90\" stroke=\"#b74722\" stroke-width=\"3\"/><path d=\"M88 169l7 -6 7 12 7 -12 7 12 7 -12 8 7\" stroke=\"#b74722\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"119\" cy=\"60\" rx=\"30\" ry=\"14\" fill=\"#88d981\" stroke=\"#19774b\" stroke-width=\"3\"/><path d=\"M98 55h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M98 60h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M98 65h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M115 55h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M115 60h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M115 65h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M132 55h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M132 60h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M132 65h8\" stroke=\"#116039\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M29 156L58 153\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"58\" cy=\"153\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"29\" cy=\"156\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"29\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">A</text><path d=\"M177 21L126 58\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"126\" cy=\"58\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"177\" cy=\"21\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"177\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">B</text><path d=\"M368 125L245 118\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"245\" cy=\"118\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"368\" cy=\"125\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"368\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">C</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Identify A, B and C along this protein's delivery route.",
+          "order": 1
+        }
+      ],
+      "answer": "A is rough ER, B is a transport vesicle and C is the Golgi apparatus. The dots on A are ribosomes.",
+      "roundId": "cells",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Folded membranes with dots, a small traveling sac, then a stack of smooth curved sacs\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M38 86q26 -17 81 -6l0 13q-47 -10 -81 6Z\" stroke=\"#21799c\" stroke-width=\"3\" fill=\"#9cdef1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"53\" cy=\"71\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"71\" cy=\"71\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"89\" cy=\"71\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"107\" cy=\"71\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M38 118q26 -17 81 -6l0 13q-47 -10 -81 6Z\" stroke=\"#21799c\" stroke-width=\"3\" fill=\"#9cdef1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"53\" cy=\"103\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"71\" cy=\"103\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"89\" cy=\"103\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"107\" cy=\"103\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M38 150q26 -17 81 -6l0 13q-47 -10 -81 6Z\" stroke=\"#21799c\" stroke-width=\"3\" fill=\"#9cdef1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"53\" cy=\"135\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"71\" cy=\"135\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"89\" cy=\"135\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"107\" cy=\"135\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"122\" r=\"19\" fill=\"#edc8fa\" stroke=\"#8e41ae\" stroke-width=\"3\"/><path d=\"M276 75q37 23 85 -1q12 4 0 12q-48 21 -85 1q-10 -6 0 -12Z\" stroke=\"#b55c2d\" stroke-width=\"3\" fill=\"#ffce98\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M276 99q37 23 85 -1q12 4 0 12q-48 21 -85 1q-10 -6 0 -12Z\" stroke=\"#b55c2d\" stroke-width=\"3\" fill=\"#ffce98\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M276 123q37 23 85 -1q12 4 0 12q-48 21 -85 1q-10 -6 0 -12Z\" stroke=\"#b55c2d\" stroke-width=\"3\" fill=\"#ffce98\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M276 147q37 23 85 -1q12 4 0 12q-48 21 -85 1q-10 -6 0 -12Z\" stroke=\"#b55c2d\" stroke-width=\"3\" fill=\"#ffce98\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M132 123h35l-8 -8m8 8 -8 8\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M227 123h35l-8 -8m8 8 -8 8\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M79 211L89 151\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"89\" cy=\"151\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"211\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"79\" y=\"218\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">A</text><path d=\"M201 47L198 121\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"198\" cy=\"121\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"201\" cy=\"47\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"201\" y=\"54\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">B</text><path d=\"M321 211L325 153\" stroke=\"#172b45\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"325\" cy=\"153\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"321\" cy=\"211\" r=\"17\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"321\" y=\"218\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">C</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is homeostasis, and why is it a dynamic equilibrium?",
+          "order": 1
+        }
+      ],
+      "answer": "Homeostasis keeps internal conditions within a usable range. Conditions such as temperature, pH and blood sugar vary as the body constantly adjusts them.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the stimulus and what is the response when a hot runner starts sweating?",
+          "order": 1
+        }
+      ],
+      "answer": "The rise in body temperature is the stimulus, a change in conditions. Sweating is the response that helps cool the body.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What makes a control system a feedback loop?",
+          "order": 1
+        }
+      ],
+      "answer": "The output of the system changes its future input. That change can amplify a response or pull conditions back toward a set point.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What distinguishes positive from negative feedback?",
+          "order": 1
+        }
+      ],
+      "answer": "Positive feedback intensifies the initial change. Negative feedback counteracts it, stabilizing conditions around a set point.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is childbirth an example of positive feedback?",
+          "order": 1
+        }
+      ],
+      "answer": "Contractions increase pressure on the cervix. Pressure triggers more hormone release, which strengthens contractions until delivery ends the loop.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can one ripe fruit speed up ripening in neighboring fruit?",
+          "order": 1
+        }
+      ],
+      "answer": "Ripe fruit releases ethylene. Nearby fruit responds by ripening and releasing more ethylene, amplifying the signal.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why are shivering when cold and sweating when hot both negative feedback?",
+          "order": 1
+        }
+      ],
+      "answer": "Both reverse a temperature change. Shivering generates heat and evaporation of sweat removes heat, bringing temperature back toward the set point.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What do thermoregulation and osmoregulation control?",
+          "order": 1
+        }
+      ],
+      "answer": "Thermoregulation controls temperature. Osmoregulation balances water and dissolved substances. Both often use negative feedback.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "After a meal, blood glucose rises and insulin helps cells take up glucose. What kind of feedback is this?",
+          "order": 1
+        }
+      ],
+      "answer": "Negative feedback. The response lowers the elevated blood glucose toward its normal range.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does selective permeability help a cell maintain homeostasis?",
+          "order": 1
+        }
+      ],
+      "answer": "The membrane lets some substances cross more easily than others. Controlling nutrient entry, waste removal and water balance keeps internal conditions stable.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which substances cross the lipid bilayer easily, and which usually need help?",
+          "order": 1
+        }
+      ],
+      "answer": "Small nonpolar molecules like O2 and CO2 cross easily. Ions and large polar molecules like glucose need proteins. Water can cross slowly or use water channels.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "In lemonade made from water and dissolved powder, identify the solute, solvent and solution.",
+          "order": 1
+        }
+      ],
+      "answer": "The powder is the solute that dissolves. Water is the solvent doing the dissolving. The uniform mixture is the solution.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What do brackets mean in [glucose], and what is a concentration gradient?",
+          "order": 1
+        }
+      ],
+      "answer": "Brackets indicate concentration, the amount of solute per volume. A gradient is a difference in concentration between locations.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which has the higher concentration, 4 g of sugar in 100 mL of solution or 6 g in 300 mL?",
+          "order": 1
+        }
+      ],
+      "answer": "The first. It has 4 g per 100 mL, while the second has only 2 g per 100 mL.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can you distinguish passive transport from active transport?",
+          "order": 1
+        }
+      ],
+      "answer": "Passive movement goes down a gradient without added cellular energy. Active transport uses energy to move substances uphill or to move cargo in vesicles.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Name three types of passive transport and the feature they share.",
+          "order": 1
+        }
+      ],
+      "answer": "Simple diffusion, facilitated diffusion and osmosis. Each produces net movement down a gradient without the cell spending ATP.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Oxygen is more concentrated outside a cell than inside. How does it enter?",
+          "order": 1
+        }
+      ],
+      "answer": "By simple diffusion directly through the lipid bilayer. Net movement is from higher to lower oxygen concentration.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to the motion of molecules when diffusion reaches equilibrium?",
+          "order": 1
+        }
+      ],
+      "answer": "Molecules still move randomly in both directions. Equal rates of crossing mean there is no net change in concentration.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does simple diffusion help cells exchange the gases used and made in respiration?",
+          "order": 1
+        }
+      ],
+      "answer": "Cells consume oxygen and produce carbon dioxide. These gradients favor oxygen entry and carbon dioxide exit.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Glucose moves from high to low concentration through a membrane protein. Which process is this?",
+          "order": 1
+        }
+      ],
+      "answer": "Facilitated diffusion. The protein helps glucose cross the hydrophobic interior without spending ATP.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do channel and carrier proteins differ?",
+          "order": 1
+        }
+      ],
+      "answer": "A channel forms a selective passage. A carrier binds its cargo and changes shape to move it across the membrane.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Calcium ions move through an open channel down their electrochemical gradient. Is this active transport?",
+          "order": 1
+        }
+      ],
+      "answer": "No. It is facilitated diffusion. Using a protein alone does not mean the cell spends energy on the movement.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is osmosis?",
+          "order": 1
+        }
+      ],
+      "answer": "The net movement of water across a selectively permeable membrane. With equal pressure, water moves toward the side with more solute that cannot cross.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does water move toward the saltier side when only water can cross?",
+          "order": 1
+        }
+      ],
+      "answer": "The saltier side has a lower proportion of available water. More water moves toward that side than returns.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What does it mean for an outside solution to be hypertonic to a cell?",
+          "order": 1
+        }
+      ],
+      "answer": "It has more nonpenetrating solute than the cytoplasm. Water leaves the cell overall, so an animal cell shrivels.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to an animal cell in a hypotonic solution?",
+          "order": 1
+        }
+      ],
+      "answer": "The outside has less nonpenetrating solute and more available water. Water enters, so the cell swells and may burst.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Does water stop crossing the membrane in an isotonic solution?",
+          "order": 1
+        }
+      ],
+      "answer": "No. Equal effective solute concentrations cause equal water flow in both directions. Cell volume stays about the same.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Only water crosses. A cell contains 20% salt and its surroundings contain 10% salt. Predict the outcome.",
+          "order": 1
+        }
+      ],
+      "answer": "The surroundings are hypotonic. Outside water is 90% versus 80% inside, so water enters and the cell swells.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Only water crosses. A cell contains 5% salt and its surroundings contain 15% salt. Predict the outcome.",
+          "order": 1
+        }
+      ],
+      "answer": "The surroundings are hypertonic. Water moves out from 95% water inside toward 85% outside, and the cell shrinks.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "A cell and its surroundings both contain 10% salt and 90% water. Predict net water flow.",
+          "order": 1
+        }
+      ],
+      "answer": "The solution is isotonic. Water moves both ways equally, so there is no net flow and cell size stays steady.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "The dots are trapped solute particles. If only water crosses the dashed membrane, which way does it move overall?",
+          "order": 1
+        }
+      ],
+      "answer": "To the right. That side has more trapped solute per equal volume, so water moves toward it by osmosis.",
+      "roundId": "transport",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Equal volumes separated by a water-permeable membrane with three solute particles on the left and nine on the right\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><rect x=\"26\" y=\"45\" width=\"348\" height=\"160\" fill=\"#c8effc\" stroke=\"#15789e\" stroke-width=\"4\"/><path d=\"M200 38V213\" stroke=\"#183451\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><circle cx=\"69\" cy=\"98\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"159\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"151\" cy=\"82\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"247\" cy=\"81\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"121\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"339\" cy=\"171\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"350\" cy=\"87\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"235\" cy=\"139\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"161\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"291\" cy=\"76\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"338\" cy=\"123\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"251\" cy=\"179\" r=\"10\" fill=\"#8a38af\" stroke=\"none\" stroke-width=\"2\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can osmosis affect blood pressure?",
+          "order": 1
+        }
+      ],
+      "answer": "Water moving into or out of the bloodstream changes blood volume. Changes in volume can change blood pressure.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a molecular pump move a substance against its gradient?",
+          "order": 1
+        }
+      ],
+      "answer": "A membrane protein uses energy, often from ATP, to change shape and move cargo toward the side where it is already more concentrated.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why spend ATP on membrane pumps?",
+          "order": 1
+        }
+      ],
+      "answer": "They let cells accumulate needed substances, expel others and maintain ion differences that passive movement would gradually erase.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which ions help nerves and muscles work, and why are pumps needed?",
+          "order": 1
+        }
+      ],
+      "answer": "Sodium Na+, potassium K+, calcium Ca2+ and chloride Cl- are examples. Pumps maintain gradients that allow electrical signals and muscle contraction.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "A cell moves sodium uphill and later lets it flow downhill through a channel. Name both processes.",
+          "order": 1
+        }
+      ],
+      "answer": "The uphill step is active pumping. The downhill step is passive facilitated diffusion.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does endocytosis bring large cargo into a cell?",
+          "order": 1
+        }
+      ],
+      "answer": "The plasma membrane wraps around material and pinches off inside as a vesicle. The cell uses energy for this process.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does exocytosis release a nerve signal?",
+          "order": 1
+        }
+      ],
+      "answer": "A vesicle containing neurotransmitters fuses with the plasma membrane and releases its contents outside the nerve cell. This requires energy.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "A white blood cell surrounds and digests a bacterium. What type of transport occurred?",
+          "order": 1
+        }
+      ],
+      "answer": "Phagocytosis, a form of endocytosis called cell eating. A vesicle encloses the solid particle for digestion.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which form of endocytosis is called cell drinking, and why?",
+          "order": 1
+        }
+      ],
+      "answer": "Pinocytosis. The cell takes in droplets of extracellular fluid and dissolved substances in small vesicles.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can you tell endocytosis from exocytosis on a diagram?",
+          "order": 1
+        }
+      ],
+      "answer": "A pocket pinching inward brings material in by endocytosis. An internal sac fusing with the surface releases material by exocytosis.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can vesicle transport be active even if the cargo is moving from high to low concentration?",
+          "order": 1
+        }
+      ],
+      "answer": "Forming, moving and fusing vesicles requires cellular energy regardless of the cargo's concentration gradient.",
+      "roundId": "transport"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can a single fertilized egg give rise to an entire body?",
+          "order": 1
+        }
+      ],
+      "answer": "Fertilization forms a zygote. Repeated mitotic divisions increase cell number, and differentiation gives cells specialized structures and jobs.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does fertilization restore the human chromosome count?",
+          "order": 1
+        }
+      ],
+      "answer": "A sperm and an egg each supply 23 chromosomes. Their union gives the zygote 46, with one set from each biological parent.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Put these early stages in order: blastocyst, zygote, morula, two-cell stage.",
+          "order": 1
+        }
+      ],
+      "answer": "Zygote, two-cell stage, morula, blastocyst. Early divisions produce a solid ball of cells, then a hollow structure that can implant in the uterine lining.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is cleavage, and what cell counts come after the zygote in the early development diagram?",
+          "order": 1
+        }
+      ],
+      "answer": "Cleavage is a series of early mitotic divisions. The zygote divides into 2, then 4, then 8 cells, increasing cell number with little change in overall size.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does the early embryo move and change in the timeline from the notes?",
+          "order": 1
+        }
+      ],
+      "answer": "After fertilization in the uterine tube, cleavage begins around 30 hours. The diagram shows a morula around 72 hours, a blastocyst around day 4 and implantation beginning around day 6.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the difference between a blastula and a gastrula?",
+          "order": 1
+        }
+      ],
+      "answer": "A blastula is an early hollow ball of cells. In mammals this stage is called a blastocyst. During gastrulation, cells rearrange into three distinct germ layers.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Match skin and nerve cells, muscle and blood cells, and the linings of the stomach and lungs to their germ layers.",
+          "order": 1
+        }
+      ],
+      "answer": "Ectoderm forms the epidermis and nervous tissue. Mesoderm gives rise to muscle, blood and bone. Endoderm produces the gut and airway linings and much of the pancreas.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What changes during cell differentiation if cells have the same DNA?",
+          "order": 1
+        }
+      ],
+      "answer": "Different genes become active. Cells make different proteins, giving them specialized shapes and functions, such as a neuron's long extensions.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a stem cell?",
+          "order": 1
+        }
+      ],
+      "answer": "A cell that can make more stem cells and can differentiate into one or more specialized cell types.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do embryonic and adult stem cells differ in what they can become?",
+          "order": 1
+        }
+      ],
+      "answer": "Embryonic stem cells can become nearly any body cell. Adult stem cells usually produce a narrower range of cells for tissue maintenance and repair.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What kinds of specialized cells can arise from different stem cell populations in bone marrow?",
+          "order": 1
+        }
+      ],
+      "answer": "Blood-forming stem cells supply blood cells. Other marrow stem cells can give rise to bone, cartilage, fat and other connective tissues.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens during gastrulation after implantation?",
+          "order": 1
+        }
+      ],
+      "answer": "The embryo develops three germ layers called ectoderm, mesoderm and endoderm. These layers give rise to different tissues.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Give an example of a tissue that develops from each of the three germ layers.",
+          "order": 1
+        }
+      ],
+      "answer": "Ectoderm gives rise to nervous tissue and outer skin. Mesoderm forms muscle and bone. Endoderm forms the lining of much of the digestive tract.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is organogenesis, and when does it occur?",
+          "order": 1
+        }
+      ],
+      "answer": "It is the formation of organs and organ systems from developing tissues after gastrulation.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Use a stomach muscle cell to explain the levels of organization in a human.",
+          "order": 1
+        }
+      ],
+      "answer": "Muscle cells form muscle tissue. Several tissues form the stomach, an organ. The stomach works with other organs in the digestive system of a person.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What two needs does the body meet by dividing its cells?",
+          "order": 1
+        }
+      ],
+      "answer": "Growth increases cell number. Repair and replacement supply new cells when old ones wear out or become damaged.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the eukaryotic cell cycle?",
+          "order": 1
+        }
+      ],
+      "answer": "A repeating sequence of cell growth, DNA copying and division. Its major parts are interphase, mitosis and cytokinesis.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which part of the cell cycle takes up most of a typical dividing cell's time?",
+          "order": 1
+        }
+      ],
+      "answer": "Interphase. The cell grows, carries out normal activities, replicates DNA and prepares to divide.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens in G1, S and G2, in that order?",
+          "order": 1
+        }
+      ],
+      "answer": "Gap 1 brings growth and protein production. Synthesis copies DNA. Gap 2 brings more growth and production of proteins needed for division.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How are a chromosome and a gene related?",
+          "order": 1
+        }
+      ],
+      "answer": "A chromosome is a long DNA molecule packaged with proteins. It contains many genes and regulatory regions. A gene provides instructions for a functional product such as a protein.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What are homologous chromosomes?",
+          "order": 1
+        }
+      ],
+      "answer": "A pair with matching genes at corresponding positions, usually one inherited from each parent. Their versions of a gene can differ.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do homologous chromosomes differ from sister chromatids?",
+          "order": 1
+        }
+      ],
+      "answer": "Homologs are corresponding parental chromosomes. Sister chromatids are the two nearly identical DNA copies of one chromosome after replication.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What does each half of an X-shaped chromosome represent?",
+          "order": 1
+        }
+      ],
+      "answer": "One sister chromatid. Each contains a complete DNA copy, and the two sisters remain joined near the centromere.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Where are the centromere and telomeres on a condensed chromosome?",
+          "order": 1
+        }
+      ],
+      "answer": "The centromere is the pinched region where the sisters are linked. Telomeres protect the ends of each linear DNA molecule.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "A human body cell starts G1 with 46 chromosomes. What does it have after S phase?",
+          "order": 1
+        }
+      ],
+      "answer": "It still has 46 chromosomes, now made of 92 chromatids. DNA quantity doubles, but the joined sisters are counted as one chromosome each.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "A cell starts with two homologous chromosomes. After DNA replication, how many homologs and chromatids are there?",
+          "order": 1
+        }
+      ],
+      "answer": "Two homologs and four chromatids. Each original chromosome now consists of two sisters.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do mitosis and cytokinesis divide different parts of a cell?",
+          "order": 1
+        }
+      ],
+      "answer": "Mitosis separates duplicated chromosomes into two nuclei. Cytokinesis divides the cytoplasm to form two cells.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What does PMAT stand for, in order?",
+          "order": 1
+        }
+      ],
+      "answer": "Prophase, metaphase, anaphase and telophase. Think of chromosomes packing, meeting in the middle, moving apart and forming two nuclei.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to chromosomes, the nucleus and the spindle as prophase proceeds?",
+          "order": 1
+        }
+      ],
+      "answer": "Chromatin condenses into visible chromosomes. The spindle forms, and the nuclear envelope breaks down as the cell prepares to align the chromosomes.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Where do spindle fibers attach, and what do they do in metaphase?",
+          "order": 1
+        }
+      ],
+      "answer": "They attach to proteins at the centromere regions and align duplicated chromosomes across the middle of the cell.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What marks the start of anaphase?",
+          "order": 1
+        }
+      ],
+      "answer": "Sister chromatids separate. Each becomes an individual chromosome and moves toward an opposite pole of the cell.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What changes during telophase?",
+          "order": 1
+        }
+      ],
+      "answer": "Chromosomes loosen into chromatin, nuclear envelopes reform around the two sets, and the spindle breaks down. Cytokinesis is usually underway.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Identify the mitotic stage in the diagram. What will happen to the paired copies next?",
+          "order": 1
+        }
+      ],
+      "answer": "Metaphase. Duplicated chromosomes line up at the center. Their sister chromatids will separate in anaphase.",
+      "roundId": "cycle",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Spindle fibers from opposite poles attach to three X-shaped chromosomes lined up in the middle\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><ellipse cx=\"200\" cy=\"120\" rx=\"171\" ry=\"107\" fill=\"#e3eeff\" stroke=\"#30609c\" stroke-width=\"4\"/><path d=\"M53 120Q105 62 200 62Q295 62 347 120\" stroke=\"#4689ae\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M187 43l26 38m0 -38l-26 38\" stroke=\"#8341af\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"62\" r=\"5\" fill=\"#fbb345\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M53 120Q105 120 200 120Q295 120 347 120\" stroke=\"#4689ae\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M187 101l26 38m0 -38l-26 38\" stroke=\"#8341af\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"120\" r=\"5\" fill=\"#fbb345\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M53 120Q105 178 200 178Q295 178 347 120\" stroke=\"#4689ae\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M187 159l26 38m0 -38l-26 38\" stroke=\"#8341af\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"178\" r=\"5\" fill=\"#fbb345\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"53\" cy=\"120\" r=\"9\" fill=\"#c34945\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"347\" cy=\"120\" r=\"9\" fill=\"#c34945\" stroke=\"none\" stroke-width=\"2\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Two groups of chromosomes are moving apart, with no new nuclear envelopes yet. Which stage is this?",
+          "order": 1
+        }
+      ],
+      "answer": "Anaphase. In telophase, the two groups have reached the poles and nuclear envelopes are forming.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can you tell plant and animal cytokinesis apart in a picture?",
+          "order": 1
+        }
+      ],
+      "answer": "An animal cell pinches inward at a cleavage furrow. A plant cell builds a cell plate outward from the middle, forming new membranes and a dividing wall.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What should a human body cell with 46 chromosomes produce after normal mitosis and cytokinesis?",
+          "order": 1
+        }
+      ],
+      "answer": "Two genetically matching daughter cells, each with 46 chromosomes, assuming no copying errors.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do cells divide instead of simply growing larger forever?",
+          "order": 1
+        }
+      ],
+      "answer": "Volume increases faster than surface area. Small cells have more membrane area per unit of volume, so nutrients enter and wastes leave more efficiently.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "If a cube-shaped cell doubles each side length, how do area, volume and their ratio change?",
+          "order": 1
+        }
+      ],
+      "answer": "Surface area increases fourfold and volume eightfold. The surface-area-to-volume ratio falls to half its original value.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does the intestine need replacement cells more often than the liver?",
+          "order": 1
+        }
+      ],
+      "answer": "The intestinal lining faces constant wear. The notes give rough turnover examples of 5 days for intestinal lining, 2 weeks for skin and about a year for liver cells.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Do mature human red blood cells divide every four months?",
+          "order": 1
+        }
+      ],
+      "answer": "No. They lack nuclei. They last roughly four months and are replaced by cells produced in bone marrow.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What tells a cell when to start or stop dividing?",
+          "order": 1
+        }
+      ],
+      "answer": "Regulatory proteins respond to internal and external chemical signals. They allow or pause specific steps of the cell cycle.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "Classify hormones, nutrients and damage to a cell's DNA as external or internal signals.",
+          "order": 1
+        }
+      ],
+      "answer": "Hormones and available nutrients are external signals. DNA damage within the cell is an internal signal that can pause division.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a cell-cycle checkpoint?",
+          "order": 1
+        }
+      ],
+      "answer": "A decision point where regulatory proteins check conditions before letting the cell proceed. A stop signal can allow time for repairs.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What do the G1, G2 and spindle checkpoints help verify?",
+          "order": 1
+        }
+      ],
+      "answer": "G1 checks growth conditions and DNA damage. G2 checks DNA copying. The spindle checkpoint checks chromosome attachment before sisters separate.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is G0, and why might a cell enter it?",
+          "order": 1
+        }
+      ],
+      "answer": "G0 is a nondividing state. Many animal cells continue their normal work there when they lack signals to divide.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is apoptosis, and what happens to the nucleus?",
+          "order": 1
+        }
+      ],
+      "answer": "Apoptosis is programmed cell death. Signals activate enzymes that dismantle the cell, and its nucleus shrinks and fragments.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How does apoptosis help separate developing fingers and toes?",
+          "order": 1
+        }
+      ],
+      "answer": "Cells in the tissue between developing digits undergo programmed death, removing webbing and leaving separate digits.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can failed cell-cycle regulation lead to cancer?",
+          "order": 1
+        }
+      ],
+      "answer": "Cells may ignore stop signals or escape programmed death. Their descendants keep dividing when normal cells would stop, sometimes forming a tumor.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a tumor, and are all tumors cancerous?",
+          "order": 1
+        }
+      ],
+      "answer": "A tumor is an abnormal mass of cells. A benign tumor stays localized. A malignant tumor is cancerous and can invade nearby tissues.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is metastasis?",
+          "order": 1
+        }
+      ],
+      "answer": "Cancer cells leave the original tumor, travel to other parts of the body and establish new tumors there.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "A tumor grows in one place without invading nearby tissue. How does this compare with a malignant tumor?",
+          "order": 1
+        }
+      ],
+      "answer": "That pattern is typical of a benign tumor. Malignant cells invade surrounding tissue and can spread. Even a benign mass can press on nearby structures.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What biological and lifestyle factors can affect cancer risk?",
+          "order": 1
+        }
+      ],
+      "answer": "Age, inherited mutations and skin type can affect susceptibility. Diet, physical activity and exposure to ultraviolet radiation can also influence risk.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a carcinogen? Give two examples and explain the connection to cell division.",
+          "order": 1
+        }
+      ],
+      "answer": "A carcinogen is an agent that can cause cancer. Tobacco smoke and asbestos are examples. Damage to DNA can disrupt genes controlling cell division.",
+      "roundId": "cycle"
+    },
+    {
+      "questions": [
+        {
+          "text": "How can an infection contribute to cancer? Give the example in the notes.",
+          "order": 1
+        }
+      ],
+      "answer": "Persistent infection with certain types of human papillomavirus, or HPV, can interfere with cell-cycle controls and contribute to cervical cancer.",
+      "roundId": "cycle"
+    }
+  ]
+}

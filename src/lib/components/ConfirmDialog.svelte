@@ -29,3 +29,46 @@
     </div>
   </div>
 {/if}
+
+<style>
+/* Confirm dialog */
+.confirm-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: var(--scrim);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    animation: fadeIn 0.18s var(--ease) both;
+}
+
+.confirm-dialog {
+    width: 100%;
+    max-width: 380px;
+    padding: 26px 24px 20px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    animation: popIn 0.22s var(--ease-out) both;
+}
+
+.confirm-message {
+    margin-bottom: 22px;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    color: var(--text-primary);
+    text-wrap: pretty;
+}
+
+.confirm-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+</style>

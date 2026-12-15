@@ -14,6 +14,7 @@
     const parts: string[] = [];
     parts.push(`${set.cards.length} card${set.cards.length !== 1 ? 's' : ''}`);
     parts.push(SET_CATEGORY_LABELS[normalizeSetCategory(set.category)]);
+    if (set.grade) parts.push(set.grade + ' Grade');
     if (set.rounds?.length) parts.push(`${set.rounds.length} round${set.rounds.length !== 1 ? 's' : ''}`);
     const yr = formatYearDisplay(set.year);
     if (yr) parts.push(yr);
@@ -26,8 +27,7 @@
 
   async function remove() {
     if (await ui.showConfirm('Are you sure you want to delete this set?')) {
-      setsStore.remove(set.id);
-      ui.showToast('Set deleted', 'success');
+      if (await setsStore.remove(set.id)) ui.showToast('Set deleted', 'success');
     }
   }
 </script>

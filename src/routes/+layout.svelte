@@ -1,6 +1,7 @@
 <script lang="ts">
   import '../app.css';
   import { onMount } from 'svelte';
+  import { page } from '$app/state';
   import { afterNavigate } from '$app/navigation';
   import BottomNav from '$lib/components/BottomNav.svelte';
   import ConfirmDialog from '$lib/components/ConfirmDialog.svelte';
@@ -16,16 +17,10 @@
   onMount(() => {
     cleanReloadQueryFromUrl();
     ui.standalone = isStandalone();
-    ui.applyTheme();
-    ui.applyCategory();
-    setsStore.load().catch(() => {});
-    const stop = setupGamepadSupport();
-
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js', { scope: './' }).catch(() => {});
-    }
-
-    return stop;
+    void ui.loadPreferences();
+    if (page.url.pathname.startsWith('/audience')) return;
+    void setsStore.load();
+    return setupGamepadSupport();
   });
 
   afterNavigate(() => {
@@ -39,7 +34,7 @@
   {@render children()}
 </div>
 
-<BottomNav />
+{#if !page.url.pathname.startsWith('/audience')}<BottomNav />{/if}
 <PrintModal />
 <ToastHost />
 <ConfirmDialog />

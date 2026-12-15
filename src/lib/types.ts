@@ -15,17 +15,23 @@ export interface FlashCard {
 export interface FlashCardRound {
   id: string;
   number: number;
+  title?: string;
 }
 
-export const SET_CATEGORIES = ['academics', 'literature'] as const;
+export function roundLabel(round: FlashCardRound): string {
+  return 'Round ' + round.number + (round.title ? ' – ' + round.title : '');
+}
+
+export const SET_CATEGORIES = ['academics', 'literature', 'high-school'] as const;
 export type SetCategory = (typeof SET_CATEGORIES)[number];
 export const DEFAULT_SET_CATEGORY: SetCategory = 'academics';
 export const SET_CATEGORY_LABELS: Record<SetCategory, string> = {
   academics: 'Academics',
   literature: 'Literature',
+  'high-school': 'High School',
 };
 
-export const CATEGORY_FILTERS = ['all', 'academics', 'literature'] as const;
+export const CATEGORY_FILTERS = ['all', ...SET_CATEGORIES] as const;
 export type CategoryFilter = (typeof CATEGORY_FILTERS)[number];
 export const DEFAULT_CATEGORY_FILTER: CategoryFilter = 'all';
 export const CATEGORY_FILTER_LABELS: Record<CategoryFilter, string> = {
@@ -34,13 +40,11 @@ export const CATEGORY_FILTER_LABELS: Record<CategoryFilter, string> = {
 };
 
 export function normalizeSetCategory(value: unknown): SetCategory {
-  return value === 'literature' || value === 'academics' ? value : DEFAULT_SET_CATEGORY;
+  return SET_CATEGORIES.find((category) => category === value) ?? DEFAULT_SET_CATEGORY;
 }
 
 export function normalizeCategoryFilter(value: unknown): CategoryFilter {
-  return value === 'all' || value === 'literature' || value === 'academics'
-    ? value
-    : DEFAULT_CATEGORY_FILTER;
+  return CATEGORY_FILTERS.find((category) => category === value) ?? DEFAULT_CATEGORY_FILTER;
 }
 
 export interface FlashCardSet {
@@ -50,6 +54,7 @@ export interface FlashCardSet {
   year?: number | string | null;
   creator?: string | null;
   subject?: string | null;
+  grade?: string;
   category?: SetCategory;
   color?: string | null;
   rounds?: FlashCardRound[];
@@ -59,7 +64,11 @@ export interface FlashCardSet {
 
 export interface CardResult {
   card: FlashCard;
-  result: 'correct' | 'wrong';
+  result: 'correct' | 'wrong' | 'awarded' | 'unanswered' | 'skipped';
+  round?: string;
+  kind?: 'Toss-up' | 'Bonus';
+  recipient?: string;
+  scores?: ScoreEvent[];
   question: string;
 }
 
@@ -75,11 +84,26 @@ export interface Player {
   score: number;
 }
 
+export interface ScoreEvent {
+  name: string;
+  points: number;
+  reason: 'Toss-up' | 'Bonus' | 'Penalty' | 'Correction';
+}
+
+export interface Rules {
+  teams: boolean;
+  seconds: number;
+  tossup: number;
+  bonus: number;
+  penalty: number;
+}
+
 export interface StudySetupState {
   setId: string;
   roundId: string;
   progressive: boolean;
   moderator: boolean;
+  rules?: Rules;
 }
 
 export interface GamepadState {
@@ -107,7 +131,7 @@ export const THEME_META_COLORS: Record<ThemeName, string> = {
   sunset: '#170e1e',
 };
 
-export const APP_VERSION = 'v2.1.0';
+export const APP_VERSION = 'v3.0.0';
 
 declare global {
   interface Window {

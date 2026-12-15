@@ -1,20 +1,20 @@
+import { defaultRules, outcome, standings, winner, validRules, type AudienceView } from '$lib/domain/competition';
+import { getRecord, saveRecord } from '$lib/data/storage';
 import { expandAnswerVariations } from '$lib/domain/answers';
-import { shuffle } from '$lib/domain/utils';
-import { tryGamepadVibration } from '$lib/domain/utils';
+import { shuffle, tryGamepadVibration } from '$lib/domain/utils';
 import type {
   FlashCard,
   FlashCardQuestion,
-  Player,
+  ScoreEvent,
   StudyResults,
   StudySetupState,
 } from '$lib/types';
 import { setsStore } from './sets.svelte';
+import { roundLabel } from '$lib/types';
 
 /** Card transition timings — keep in sync with the card-stage animations in app.css. */
 const EXIT_MS = 260;
 const ENTER_MS = 340;
-const MOD_EXIT_MS = 190;
-const MOD_ENTER_MS = 260;
 
 function normalizeQuestions(card: FlashCard): FlashCardQuestion[] {
   const raw = Array.isArray(card.questions) && card.questions.length ? card.questions : [{ text: '', order: 1 }];
@@ -32,7 +32,28 @@ class StudyStore {
   results = $state<StudyResults>({ correct: 0, wrong: 0, points: 0, cards: [] });
   progressive = $state(false);
   moderator = $state(false);
-  players = $state<Player[]>([]);
+
+  names = $state<string[]>([]);
+  scores = $state<ScoreEvent[]>([]);
+  bonusFor = $state('');
+  rounds = $state<Record<string, string>>({});
+  setName = $state('');
+  remainingMs = $state(0);
+  deadline = $state(0);
+  saveStatus = $state('');
+  #revision = 0;
+
+  get rules() { return this.lastSetup.rules ?? defaultRules; }
+  get kind() { return this.bonusFor ? 'Bonus' : 'Toss-up'; }
+  get round() { return this.rounds[this.current?.roundId ?? ''] ?? 'Unassigned'; }
+  get recipient() { return winner(this.scores); }
+  get players() {
+    return standings(this.names, [...this.results.cards.flatMap((c) => c.scores ?? []), ...this.scores]);
+  }
+  get canBonus() {
+    const next = this.cards[this.index + 1];
+    return !this.bonusFor && !!this.recipient && !!next && this.current?.roundId === next.roundId;
+  }
   shownQuestions = $state<FlashCardQuestion[]>([]);
   currentQuestions = $state<FlashCardQuestion[]>([]);
   questionsForIndex = $state(-1);
@@ -91,16 +112,31 @@ class StudyStore {
     const set = setsStore.byId(setup.setId);
     if (!set) return 'Please select a set';
 
+    if (setup.moderator && !validRules(setup.rules ?? defaultRules)) return 'Check timer and scoring values';
     let cards = [...set.cards];
     if (setup.roundId) {
       cards = cards.filter((c) => c.roundId === setup.roundId);
       if (cards.length === 0) return 'No cards found in the selected round';
     }
 
+    this.rounds = Object.fromEntries((set.rounds ?? []).map((r) => [r.id, roundLabel(r)]));
+    this.setName = set.name;
+    this.scores = [];
+    this.bonusFor = '';
+    this.newPlayerName = '';
+    if (setup.rules?.teams !== this.lastSetup.rules?.teams) this.names = [];
     this.rememberSetup(setup);
     this.progressive = setup.progressive;
     this.moderator = setup.moderator;
     this.cards = shuffle(cards);
+
+    if (setup.moderator && set.rounds?.length) {
+      const order = new Map(set.rounds.map((r) => [r.id, r.number]));
+      const rank = (card: FlashCard) => order.get(card.roundId ?? '') ?? Infinity;
+      this.cards.sort((a, b) => rank(a) - rank(b));
+    }
+    this.resetTimer();
+    this.transitioning = false;
     this.index = 0;
     this.questionIndex = setup.progressive ? 1 : 0;
     this.shownQuestions = [];
@@ -110,9 +146,7 @@ class StudyStore {
     this.flipped = false;
     this.animating = 'none';
     this.reviewIndex = null;
-    if (setup.moderator) {
-      this.players = this.players.map((p) => ({ ...p, score: 0 }));
-    }
+
     this.prepareCard();
     return null;
   }
@@ -150,6 +184,8 @@ class StudyStore {
   }
 
   mark(isCorrect: boolean): void {
+
+    if (this.moderator) return;
     if (this.transitioning) return;
     const card = this.current;
     if (!card) return;
@@ -167,27 +203,113 @@ class StudyStore {
     this.advance();
   }
 
-  moderatorNext(): void {
-    if (this.transitioning) return;
+  moderatorNext(skip = false, bonus = false) {
     const card = this.current;
-    if (!card) return;
+    if (!card || !this.moderator || (bonus && !this.canBonus) || (skip && this.scores.length)) return;
     this.reviewIndex = null;
-    this.results = {
-      ...this.results,
-      correct: this.results.correct + 1,
-      cards: [...this.results.cards, { card, result: 'correct', question: this.questionText }],
-    };
-    this.advance(true);
+    const recipient = this.recipient;
+    this.results.cards.push({
+      card, question: this.questionText, result: outcome(this.scores, skip),
+      round: Object.keys(this.rounds).length ? this.round : 'All cards',
+      kind: this.kind, recipient, scores: this.scores,
+    });
+    this.index++;
+    this.bonusFor = bonus ? recipient! : '';
+    this.scores = [];
+    this.resetTimer();
+    this.questionIndex = this.progressive ? 1 : 0;
+    this.prepareCard();
   }
 
-  private advance(moderator = false): void {
+  resetTimer() {
+    this.deadline = 0;
+    this.remainingMs = this.rules.seconds * 1000;
+  }
+
+  timeLeft(now = Date.now()) {
+    return this.deadline ? Math.max(0, this.deadline - now) : this.remainingMs;
+  }
+
+  pauseTimer() {
+    this.remainingMs = this.timeLeft();
+    this.deadline = 0;
+  }
+
+  score(name: string, reason: ScoreEvent['reason'], correction = 0) {
+    if (!this.moderator || !this.current || !this.names.includes(name)) return;
+    let points: number;
+    if (reason === 'Correction') {
+      if (!Number.isSafeInteger(correction) || !correction || Math.abs(correction) > 10000) return;
+      points = correction;
+    } else {
+      if (this.recipient || (this.bonusFor && name !== this.bonusFor)) return;
+      if (reason === 'Penalty') {
+        if (!this.rules.penalty) return;
+        points = -this.rules.penalty;
+      } else {
+        if (reason !== this.kind) return;
+        points = this.bonusFor ? this.rules.bonus : this.rules.tossup;
+        this.pauseTimer();
+      }
+    }
+    this.scores.push({ name, points, reason });
+  }
+
+  audience(seconds: number | null): AudienceView {
+    return {
+      heading: this.done ? 'Final standings' : [this.rounds[this.current?.roundId ?? ''],
+        'Card ' + (this.index + 1) + ' of ' + this.cards.length,
+        this.bonusFor ? 'Bonus for ' + this.bonusFor : 'Toss-up'].filter(Boolean).join(' · '),
+      question: this.done ? '' : this.questionText,
+      image: this.current?.image, players: this.players, seconds: this.done ? null : seconds,
+      teams: this.rules.teams,
+    };
+  }
+
+  snapshot() {
+    return $state.snapshot({
+      cards: this.cards, index: this.index, questionIndex: this.questionIndex,
+      results: this.results, lastSetup: this.lastSetup, names: this.names,
+      scores: this.scores, bonusFor: this.bonusFor, rounds: this.rounds, setName: this.setName,
+      remainingMs: this.remainingMs, deadline: this.deadline, shownQuestions: this.shownQuestions,
+    });
+  }
+
+  async checkpoint(data: Match | undefined) {
+    const revision = ++this.#revision;
+    this.saveStatus = 'Saving…';
+    try {
+      await saveRecord('competition', data);
+      if (revision === this.#revision) this.saveStatus = 'Saved on this device';
+      return true;
+    } catch {
+      if (revision === this.#revision) this.saveStatus = 'Save failed. Check browser storage.';
+      return false;
+    }
+  }
+
+  resume(data: Match) {
+    Object.assign(this, data);
+    this.moderator = true;
+    this.progressive = data.lastSetup.progressive;
+    this.transitioning = false;
+    this.animating = 'none';
+    this.questionsForIndex = -1;
+    this.reviewIndex = null;
+    this.newPlayerName = '';
+    this.pauseTimer();
+    this.prepareCard();
+    this.shownQuestions = data.shownQuestions;
+  }
+
+  private advance(): void {
     if (this.transitioning) return;
+    const session = this.cards;
     this.transitioning = true;
     this.animating = 'out';
-    const exit = moderator ? MOD_EXIT_MS : EXIT_MS;
-    const enter = moderator ? MOD_ENTER_MS : ENTER_MS;
 
     setTimeout(() => {
+      if (session !== this.cards) return;
       this.index += 1;
       this.questionIndex = this.progressive ? 1 : 0;
       this.shownQuestions = [];
@@ -199,35 +321,36 @@ class StudyStore {
         this.prepareCard();
         this.animating = 'in';
         setTimeout(() => {
+          if (session !== this.cards) return;
           this.animating = 'none';
           this.transitioning = false;
-        }, enter);
+        }, ENTER_MS);
       } else {
         this.flipped = false;
         this.animating = 'none';
         this.transitioning = false;
       }
-    }, exit);
+    }, EXIT_MS);
   }
 
   addPlayer(name: string): string | null {
     const trimmed = name.trim();
-    if (!trimmed) return 'Enter a player name';
-    if (this.players.some((p) => p.name.toLowerCase() === trimmed.toLowerCase())) {
-      return 'Player already added';
+    if (!trimmed) return 'Enter a name';
+    if (this.names.some((p) => p.toLowerCase() === trimmed.toLowerCase())) {
+      return 'Name already added';
     }
-    this.players = [...this.players, { name: trimmed, score: 0 }];
+    this.names.push(trimmed);
     this.newPlayerName = '';
     return null;
   }
 
-  removePlayer(idx: number): void {
-    this.players = this.players.filter((_, i) => i !== idx);
+  canRemove(name: string) {
+    return !this.scores.some((e) => e.name === name) &&
+      !this.results.cards.some((c) => c.scores?.some((e) => e.name === name));
   }
 
-  award(idx: number): void {
-    if (idx < 0 || idx >= this.players.length) return;
-    this.players = this.players.map((p, i) => (i === idx ? { ...p, score: p.score + 1 } : p));
+  removePlayer(name: string) {
+    if (this.canRemove(name)) this.names = this.names.filter((n) => n !== name);
   }
 
   openReview(idx: number): void {
@@ -241,3 +364,9 @@ class StudyStore {
 }
 
 export const study = new StudyStore();
+
+export type Match = ReturnType<StudyStore['snapshot']>;
+export async function savedMatch() {
+  const data = await getRecord<Match>('competition');
+  if (data?.lastSetup?.moderator && data.cards?.[data.index] && Array.isArray(data.names)) return data;
+}
