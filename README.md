@@ -17,6 +17,11 @@ bun run dev      # dev server
 bun run build    # production build → dist/
 bun run check    # native TypeScript and Svelte diagnostics
 bun test         # unit tests and bundled content validation
+```
+
+The GitHub Pages workflow runs the checks, unit tests and production build. To run the optional browser tests locally after building, use the following commands.
+
+```bash
 bunx playwright install chromium
 bun run test:e2e # production browser tests, run after bun run build
 ```

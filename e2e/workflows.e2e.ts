@@ -137,17 +137,51 @@ test('competition clock, audience, penalties, correction, bonus, resume and roun
   await expect(button(page, 'Resume competition')).toHaveCount(0);
 });
 
-test('changing the selected set clears a hidden print round and generates the PDF', async ({ page, context }) => {
+async function expectPrintedCards(page: Page, count: number) {
+  // Chromium's headless shell opens a blank tab for PDFs. Inspect the actual
+  // document passed to window.open while still exercising the real popup.
+  const opened = await page.evaluateHandle(() => {
+    const request = { url: '' };
+    const open = window.open;
+    window.open = (...args) => {
+      window.open = open;
+      request.url = String(args[0]);
+      return open.apply(window, args);
+    };
+    return request;
+  });
+  await Promise.all([
+    page.waitForEvent('popup'),
+    button(page, 'Generate PDF').click(),
+  ]);
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  const { url } = await opened.jsonValue();
+  await opened.dispose();
+  expect(url).toMatch(/^blob:/);
+  const pdf = await page.evaluate(async (url) => {
+    const blob = await (await fetch(url)).blob();
+    const content = await blob.text();
+    return {
+      type: blob.type,
+      header: content.slice(0, 5),
+      complete: content.trimEnd().endsWith('%%EOF'),
+      labels: content.match(/Card \d+ of \d+/g),
+    };
+  }, url);
+  expect(pdf.type).toBe('application/pdf');
+  expect(pdf.header).toBe('%PDF-');
+  expect(pdf.complete).toBe(true);
+  expect(pdf.labels).toEqual(Array.from({ length: count }, (_, i) => `Card ${i + 1} of ${count}`));
+}
+
+test('changing the selected set clears a hidden print round and generates the PDF', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('#bundledSetsList .set-item')).toHaveCount(10);
   await button(page, 'Print').click();
   await page.locator('#printSetSelect').selectOption({label:'Quick Recall Practice Set Middle Grades (92 cards)'});
   await page.locator('#printRoundSelect').selectOption({label:'Round 9'});
   await page.locator('#printSetSelect').selectOption({label:'Jane Eyre (54 cards)'});
-  const popup = context.waitForEvent('page');
-  await button(page, 'Generate PDF').click();
-  await expect(page.getByRole('dialog')).toHaveCount(0);
-  await expect(await popup).toHaveURL(/^blob:/);
+  await expectPrintedCards(page, 54);
 });
 
 test('a first visit caches all bundled sets and unvisited pages for offline study', async ({ page, context }) => {
@@ -188,7 +222,7 @@ test('High School filters both ninth-grade sets and supports study by lesson', a
   await expect(page.locator('#answerText')).not.toBeEmpty();
 });
 
-test('High School copies retain grade and named rounds for editing and printing', async ({ page, context }) => {
+test('High School copies retain grade and named rounds for editing and printing', async ({ page }) => {
   await page.goto('/');
   await page.locator('#categorySelectMain').selectOption('high-school');
   await page.locator('#bundledSetsList .set-item').filter({ hasText: 'Foundations of Biology' }).getByText('Copy').click();
@@ -202,9 +236,7 @@ test('High School copies retain grade and named rounds for editing and printing'
   await button(page, 'Print').click();
   await page.locator('#printSetSelect').selectOption({ label: 'Foundations of Biology (1) (155 cards)' });
   await page.locator('#printRoundSelect').selectOption({ label: 'Round 3 – Macromolecules' });
-  const popup = context.waitForEvent('page');
-  await button(page, 'Generate PDF').click();
-  await expect(await popup).toHaveURL(/^blob:/);
+  await expectPrintedCards(page, 49);
 });
 
 test('theme and category preferences persist in IndexedDB across reloads and direct visits', async ({ page }) => {
