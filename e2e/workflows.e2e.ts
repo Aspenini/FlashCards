@@ -203,27 +203,28 @@ test('a first visit caches all bundled sets and unvisited pages for offline stud
   await expect(page.locator('#setName')).toHaveValue('Practice');
 });
 
-test('Biology offers six standalone ninth-grade sets, searchable by slideshow title', async ({ page }) => {
+test('Biology offers standalone ninth-grade sets, searchable by slideshow title', async ({ page }) => {
   await page.goto('/');
   await page.locator('#categorySelectMain').selectOption({ label: 'Biology' });
   const sets = page.locator('#bundledSetsList .set-item');
   const titles = [
     'Nature of Science', 'Chemistry of Life', 'Macromolecules',
     'Cell Theory and Organelles', 'Cell Transport', 'Cell Cycle and Cancer',
+    'Enzymes and Biochemical Reactions',
   ];
   await expect(sets.locator('.set-name')).toHaveText(titles);
   await expect(sets.locator('.set-meta')).toHaveText(titles.map(() => /Biology.*9th Grade/));
-  await page.getByLabel('Search sets').fill('macromolecules');
+  await page.getByLabel('Search sets').fill('enzymes');
   await expect(sets).toHaveCount(1);
-  await expect(sets).toContainText('Macromolecules');
+  await expect(sets).toContainText('Enzymes and Biochemical Reactions');
   await page.reload();
   await expect(page.locator('#categorySelectMain')).toHaveValue('biology');
   await page.locator('#studyBtn').click();
   await expect(page.locator('#selectedSet option')).toHaveCount(titles.length + 1);
-  await page.locator('#selectedSet').selectOption({ label: 'Cell Transport (51 cards)' });
+  await page.locator('#selectedSet').selectOption({ label: 'Enzymes and Biochemical Reactions (60 cards)' });
   await expect(page.locator('#selectedRound')).toHaveCount(0);
   await button(page, 'Start Studying').click();
-  await expect(page.locator('#progressText')).toHaveText('Card 1 of 51');
+  await expect(page.locator('#progressText')).toHaveText('Card 1 of 60');
   await button(page, 'Flip Card').click();
   await expect(page.locator('#answerText')).not.toBeEmpty();
 });

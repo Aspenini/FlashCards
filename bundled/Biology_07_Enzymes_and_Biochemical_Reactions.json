@@ -1,0 +1,554 @@
+{
+  "name": "Enzymes and Biochemical Reactions",
+  "category": "biology",
+  "grade": "9th",
+  "color": "#e88236",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "What is metabolism?",
+          "order": 1
+        }
+      ],
+      "answer": "All chemical reactions in an organism's cells."
+    },
+    {
+      "questions": [
+        {
+          "text": "What two jobs does metabolism do for cells?",
+          "order": 1
+        }
+      ],
+      "answer": "Supplies energy and builds essential molecules."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to chemical bonds during a reaction?",
+          "order": 1
+        }
+      ],
+      "answer": "Old bonds break and new bonds form."
+    },
+    {
+      "questions": [
+        {
+          "text": "Does breaking a chemical bond absorb or release energy?",
+          "order": 1
+        }
+      ],
+      "answer": "It absorbs energy."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens to energy when a new chemical bond forms?",
+          "order": 1
+        }
+      ],
+      "answer": "Energy is released."
+    },
+    {
+      "questions": [
+        {
+          "text": "When does a reaction release energy overall?",
+          "order": 1
+        }
+      ],
+      "answer": "Bond formation releases more energy than bond breaking requires."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which law says energy can change forms but cannot disappear?",
+          "order": 1
+        }
+      ],
+      "answer": "The law of conservation of energy."
+    },
+    {
+      "questions": [
+        {
+          "text": "Name two forms in which a reaction can release energy.",
+          "order": 1
+        }
+      ],
+      "answer": "Heat and light."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which metabolic process breaks large molecules into smaller ones?",
+          "order": 1
+        }
+      ],
+      "answer": "Catabolism."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which metabolic process builds larger molecules from smaller ones?",
+          "order": 1
+        }
+      ],
+      "answer": "Anabolism."
+    },
+    {
+      "questions": [
+        {
+          "text": "What term describes a reaction that releases free energy overall?",
+          "order": 1
+        }
+      ],
+      "answer": "Exergonic."
+    },
+    {
+      "questions": [
+        {
+          "text": "What term describes a reaction that requires a net input of free energy?",
+          "order": 1
+        }
+      ],
+      "answer": "Endergonic."
+    },
+    {
+      "questions": [
+        {
+          "text": "A cell links amino acids to build a protein. Is this anabolic or catabolic?",
+          "order": 1
+        }
+      ],
+      "answer": "Anabolic. Building the chain requires energy."
+    },
+    {
+      "questions": [
+        {
+          "text": "Glucose breakdown releases free energy. Which two terms describe it?",
+          "order": 1
+        }
+      ],
+      "answer": "Catabolic and exergonic."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the starting substances in a chemical reaction called?",
+          "order": 1
+        }
+      ],
+      "answer": "Reactants."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the substances formed by a chemical reaction called?",
+          "order": 1
+        }
+      ],
+      "answer": "Products."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is activation energy?",
+          "order": 1
+        }
+      ],
+      "answer": "The minimum energy needed to start a reaction."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can an energy-releasing reaction still need an initial push?",
+          "order": 1
+        }
+      ],
+      "answer": "It must overcome the activation energy barrier."
+    },
+    {
+      "questions": [
+        {
+          "text": "What energy does the vertical arrow measure on this graph?",
+          "order": 1
+        }
+      ],
+      "answer": "Activation energy, from reactants to the peak.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Energy diagram with a vertical arrow from the reactant energy level to the peak.\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M44 19 V199 H380\" stroke=\"#183451\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"209\" y=\"226\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Reaction progress</text><g transform=\"translate(24 109) rotate(-90)\"><text x=\"0\" y=\"0\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Energy</text></g><path d=\"M50 115 H99 C147 115 158 34 210 34 S268 166 327 166 H373\" stroke=\"#06766e\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"94\" y=\"139\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Reactants</text><text x=\"337\" y=\"188\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Products</text><path d=\"M98 115H223M134 34H210\" stroke=\"#5f7184\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"5 6\"/><path d=\"M210 40V109M202 49L210 40L218 49M202 100L210 109L218 100\" stroke=\"#6443b7\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Which type of reaction absorbs heat from its surroundings?",
+          "order": 1
+        }
+      ],
+      "answer": "Endothermic."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which type of reaction releases heat to its surroundings?",
+          "order": 1
+        }
+      ],
+      "answer": "Exothermic."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which curve is endothermic, A or B? How can you tell?",
+          "order": 1
+        }
+      ],
+      "answer": "A. Its products have more energy than its reactants.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Two energy profiles. Curve A ends higher than it starts. Curve B ends lower.\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M44 19 V199 H380\" stroke=\"#183451\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"209\" y=\"226\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Reaction progress</text><g transform=\"translate(24 109) rotate(-90)\"><text x=\"0\" y=\"0\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Energy</text></g><path d=\"M52 163 H103 C144 163 151 41 201 41 S267 97 313 97 H349\" stroke=\"#06766e\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 107 H104 C153 107 152 78 199 78 S253 168 315 168 H349\" stroke=\"#b74420\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><text x=\"367\" y=\"104\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#06766e\">A</text><text x=\"367\" y=\"175\" font-family=\"Arial,sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#b74420\">B</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "How do product and reactant energies compare in an exothermic reaction?",
+          "order": 1
+        }
+      ],
+      "answer": "The products have less energy."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why do the notes classify photosynthesis as endothermic?",
+          "order": 1
+        }
+      ],
+      "answer": "It absorbs light energy and stores it in sugar."
+    },
+    {
+      "questions": [
+        {
+          "text": "Complete photosynthesis. With light, what do 6CO2 + 6H2O produce?",
+          "order": 1
+        }
+      ],
+      "answer": "C6H12O6 + 6O2."
+    },
+    {
+      "questions": [
+        {
+          "text": "Complete aerobic respiration. What molecules do C6H12O6 + 6O2 yield?",
+          "order": 1
+        }
+      ],
+      "answer": "6CO2 + 6H2O."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why is cellular respiration exothermic?",
+          "order": 1
+        }
+      ],
+      "answer": "It releases heat as glucose breaks down."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which molecule captures usable energy during cellular respiration?",
+          "order": 1
+        }
+      ],
+      "answer": "ATP."
+    },
+    {
+      "questions": [
+        {
+          "text": "How do the overall equations for photosynthesis and respiration relate?",
+          "order": 1
+        }
+      ],
+      "answer": "Each process uses the other's products as reactants."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a biological catalyst called?",
+          "order": 1
+        }
+      ],
+      "answer": "An enzyme."
+    },
+    {
+      "questions": [
+        {
+          "text": "What do enzymes do for metabolism?",
+          "order": 1
+        }
+      ],
+      "answer": "Control how fast biochemical reactions occur."
+    },
+    {
+      "questions": [
+        {
+          "text": "What type of macromolecule are most enzymes?",
+          "order": 1
+        }
+      ],
+      "answer": "Proteins."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a catalyst?",
+          "order": 1
+        }
+      ],
+      "answer": "A substance that speeds reactions without being consumed."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does an enzyme speed up a reaction?",
+          "order": 1
+        }
+      ],
+      "answer": "It lowers the activation energy."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which curve shows the reaction with an enzyme? Why?",
+          "order": 1
+        }
+      ],
+      "answer": "B. Its activation energy is lower.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Two paths have the same reactants and products. Curve A has a higher peak than curve B.\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M44 19 V199 H380\" stroke=\"#183451\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"209\" y=\"226\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Reaction progress</text><g transform=\"translate(24 109) rotate(-90)\"><text x=\"0\" y=\"0\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Energy</text></g><path d=\"M50 115 H99 C147 115 158 34 210 34 S268 166 327 166 H373\" stroke=\"#b74420\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 115 H99 C148 115 159 89 210 89 S268 166 327 166 H373\" stroke=\"#06766e\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"8 6\"/><text x=\"210\" y=\"25\" font-family=\"Arial,sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#b74420\">A</text><text x=\"210\" y=\"80\" font-family=\"Arial,sans-serif\" font-size=\"21\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#06766e\">B</text><text x=\"94\" y=\"139\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Reactants</text><text x=\"337\" y=\"188\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Products</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Does an enzyme change the overall energy difference between reactants and products?",
+          "order": 1
+        }
+      ],
+      "answer": "No. It lowers only the activation barrier."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the reactant an enzyme acts on called?",
+          "order": 1
+        }
+      ],
+      "answer": "A substrate."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where does a substrate bind to an enzyme?",
+          "order": 1
+        }
+      ],
+      "answer": "The active site."
+    },
+    {
+      "questions": [
+        {
+          "text": "Identify A, B and C in the binding diagram.",
+          "order": 1
+        }
+      ],
+      "answer": "Substrate, active site, enzyme.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"A points to an orange triangle above a blue shape. B points to a matching pocket. C points to the blue shape.\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M72 114 Q60 72 141 94 L165 106 L200 157 L235 106 Q290 75 321 113 C355 166 282 215 196 212 Q83 213 72 114Z\" stroke=\"#165989\" stroke-width=\"4\" fill=\"#97d9f5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M166 25H234L200 74Z\" stroke=\"#b74420\" stroke-width=\"4\" fill=\"#ffb36f\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200 86V112M193 105L200 112L207 105\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M101 39L179 39\" stroke=\"#183451\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"179\" cy=\"39\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"101\" cy=\"39\" r=\"16\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"101\" y=\"46\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">A</text><path d=\"M314 46L223 124\" stroke=\"#183451\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"223\" cy=\"124\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"314\" cy=\"46\" r=\"16\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"314\" y=\"53\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">B</text><path d=\"M43 192L120 162\" stroke=\"#183451\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"162\" r=\"4\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"43\" cy=\"192\" r=\"16\" fill=\"#183451\" stroke=\"none\" stroke-width=\"2\"/><text x=\"43\" y=\"199\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"white\">C</text></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can an enzyme bind only certain substrates?",
+          "order": 1
+        }
+      ],
+      "answer": "Its active site matches their shape and chemistry."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is induced fit?",
+          "order": 1
+        }
+      ],
+      "answer": "The enzyme adjusts its shape as the substrate binds."
+    },
+    {
+      "questions": [
+        {
+          "text": "What forms when a substrate binds to its enzyme?",
+          "order": 1
+        }
+      ],
+      "answer": "An enzyme-substrate complex."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the enzyme-product complex?",
+          "order": 1
+        }
+      ],
+      "answer": "The enzyme with newly formed products still attached."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happens after the enzyme releases its products?",
+          "order": 1
+        }
+      ],
+      "answer": "The enzyme can bind another substrate."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happened to the substrate's bond in this reaction?",
+          "order": 1
+        }
+      ],
+      "answer": "It broke, forming two products.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Two connected pieces fit into a pocket, then leave separately.\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M13 127h22v30h60v-30h22c0 85 -104 85 -104 0Z\" stroke=\"#165989\" stroke-width=\"3\" fill=\"#96d6f6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"65\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Before</text><path d=\"M148 127h22v30h60v-30h22c0 85 -104 85 -104 0Z\" stroke=\"#165989\" stroke-width=\"3\" fill=\"#96d6f6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Bound</text><path d=\"M283 127h22v30h60v-30h22c0 85 -104 85 -104 0Z\" stroke=\"#165989\" stroke-width=\"3\" fill=\"#96d6f6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"335\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">After</text><path d=\"M65 59h-29v29h29Z\" stroke=\"#b74420\" stroke-width=\"2\" fill=\"#ffb05e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M65 59h29v29h-29Z\" stroke=\"#6443b7\" stroke-width=\"2\" fill=\"#c6b3fd\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 73h18\" stroke=\"#183451\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200 127h-29v29h29Z\" stroke=\"#b74420\" stroke-width=\"2\" fill=\"#ffb05e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200 127h29v29h-29Z\" stroke=\"#6443b7\" stroke-width=\"2\" fill=\"#c6b3fd\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M191 141h18\" stroke=\"#183451\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M326 59h-29v29h29Z\" stroke=\"#b74420\" stroke-width=\"2\" fill=\"#ffb05e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M344 59h29v29h-29Z\" stroke=\"#6443b7\" stroke-width=\"2\" fill=\"#c6b3fd\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M65 98v18l-6 -6m6 6 6 -6M335 116V98l-6 6m6 -6 6 6\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M121 115h23l-7 -7m7 7 -7 7\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M256 115h23l-7 -7m7 7 -7 7\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "How did the enzyme turn these two substrates into one product?",
+          "order": 1
+        }
+      ],
+      "answer": "It helped form a bond between them.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Two separate pieces fit into one pocket, then leave connected.\"><rect width=\"400\" height=\"240\" rx=\"14\" fill=\"#f6f9fe\"/><path d=\"M13 127h22v30h60v-30h22c0 85 -104 85 -104 0Z\" stroke=\"#165989\" stroke-width=\"3\" fill=\"#96d6f6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"65\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Before</text><path d=\"M148 127h22v30h60v-30h22c0 85 -104 85 -104 0Z\" stroke=\"#165989\" stroke-width=\"3\" fill=\"#96d6f6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">Bound</text><path d=\"M283 127h22v30h60v-30h22c0 85 -104 85 -104 0Z\" stroke=\"#165989\" stroke-width=\"3\" fill=\"#96d6f6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"335\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#183451\">After</text><path d=\"M56 59h-29v29h29Z\" stroke=\"#b74420\" stroke-width=\"2\" fill=\"#ffb05e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 59h29v29h-29Z\" stroke=\"#6443b7\" stroke-width=\"2\" fill=\"#c6b3fd\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200 127h-29v29h29Z\" stroke=\"#b74420\" stroke-width=\"2\" fill=\"#ffb05e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200 127h29v29h-29Z\" stroke=\"#6443b7\" stroke-width=\"2\" fill=\"#c6b3fd\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M191 141h18\" stroke=\"#183451\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M335 59h-29v29h29Z\" stroke=\"#b74420\" stroke-width=\"2\" fill=\"#ffb05e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M335 59h29v29h-29Z\" stroke=\"#6443b7\" stroke-width=\"2\" fill=\"#c6b3fd\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M326 73h18\" stroke=\"#183451\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M65 98v18l-6 -6m6 6 6 -6M335 116V98l-6 6m6 -6 6 6\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M121 115h23l-7 -7m7 7 -7 7\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M256 115h23l-7 -7m7 7 -7 7\" stroke=\"#183451\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "questions": [
+        {
+          "text": "What is enzyme denaturation?",
+          "order": 1
+        }
+      ],
+      "answer": "Loss of normal shape and biological activity."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why might a substrate stop fitting after an enzyme denatures?",
+          "order": 1
+        }
+      ],
+      "answer": "The active site has changed shape."
+    },
+    {
+      "questions": [
+        {
+          "text": "Besides extreme heat or pH, what changes can disrupt enzyme structure?",
+          "order": 1
+        }
+      ],
+      "answer": "Changes in ionic strength or protein solubility."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is renaturation, and is it always possible?",
+          "order": 1
+        }
+      ],
+      "answer": "Restoring the original shape. Only some enzymes recover."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does warming usually speed up reactions below an enzyme's optimum temperature?",
+          "order": 1
+        }
+      ],
+      "answer": "Molecules move faster and collide more often."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can reaction rate drop sharply above the optimum temperature?",
+          "order": 1
+        }
+      ],
+      "answer": "Excess heat can denature the enzyme."
+    },
+    {
+      "questions": [
+        {
+          "text": "What does pH measure?",
+          "order": 1
+        }
+      ],
+      "answer": "How acidic or basic a solution is."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is an enzyme's optimum pH?",
+          "order": 1
+        }
+      ],
+      "answer": "The pH at which it works fastest."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can a change in pH slow an enzyme's reaction?",
+          "order": 1
+        }
+      ],
+      "answer": "It can alter the active site's charge or shape."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why does higher substrate concentration increase the rate when active sites are free?",
+          "order": 1
+        }
+      ],
+      "answer": "Substrates collide with enzymes more often."
+    },
+    {
+      "questions": [
+        {
+          "text": "Why can the rate level off even as substrate concentration rises?",
+          "order": 1
+        }
+      ],
+      "answer": "All active sites are occupied. The enzymes are saturated."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which five factors in the notes affect reaction rate?",
+          "order": 1
+        }
+      ],
+      "answer": "Temperature, pH, substrate concentration, catalysts and competitive inhibitors."
+    },
+    {
+      "questions": [
+        {
+          "text": "What competes with a substrate for the enzyme's active site?",
+          "order": 1
+        }
+      ],
+      "answer": "A competitive inhibitor."
+    },
+    {
+      "questions": [
+        {
+          "text": "How does a competitive inhibitor slow a reaction?",
+          "order": 1
+        }
+      ],
+      "answer": "It blocks substrate binding, so fewer products form."
+    }
+  ]
+}
