@@ -1,0 +1,502 @@
+{
+  "name": "Social Studies Final Exam",
+  "category": "social studies",
+  "grade": "9th",
+  "cards": [
+    {
+      "questions": [
+        {
+          "text": "Who was forcibly brought to America and enslaved during the transatlantic slave trade?",
+          "order": 1
+        }
+      ],
+      "answer": "Africans."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a constitutional amendment?",
+          "order": 1
+        }
+      ],
+      "answer": "A change or addition to the Constitution."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which branch of government interprets laws?",
+          "order": 1
+        }
+      ],
+      "answer": "Judicial branch."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which branch of government enforces laws?",
+          "order": 1
+        }
+      ],
+      "answer": "Executive branch."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which branch of government makes laws?",
+          "order": 1
+        }
+      ],
+      "answer": "Legislative branch."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who makes federal laws?",
+          "order": 1
+        }
+      ],
+      "answer": "Congress (the Senate and House of Representatives)."
+    },
+    {
+      "questions": [
+        {
+          "text": "What happened on December 7, 1941?",
+          "order": 1
+        }
+      ],
+      "answer": "Japan attacked Pearl Harbor."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is it called when the president formally rejects a bill?",
+          "order": 1
+        }
+      ],
+      "answer": "A veto."
+    },
+    {
+      "questions": [
+        {
+          "text": "How often do presidential elections take place?",
+          "order": 1
+        }
+      ],
+      "answer": "Every four years."
+    },
+    {
+      "questions": [
+        {
+          "text": "When is presidential Election Day?",
+          "order": 1
+        }
+      ],
+      "answer": "The Tuesday after the first Monday in November."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a primary election?",
+          "order": 1
+        }
+      ],
+      "answer": "An election to choose a political party's nominee."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is a general election?",
+          "order": 1
+        }
+      ],
+      "answer": "An election to determine who will hold office."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the maximum number of years a person can serve as president under the 22nd Amendment?",
+          "order": 1
+        }
+      ],
+      "answer": "10 years."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many times can a person be elected U.S. president?",
+          "order": 1
+        }
+      ],
+      "answer": "Twice."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is Clay County's Kentucky state senator?",
+          "order": 1
+        }
+      ],
+      "answer": "Robert Stivers (District 25)."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is Clay County's Kentucky state representative?",
+          "order": 1
+        }
+      ],
+      "answer": "Derek Lewis (District 90)."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who represents Clay County in the U.S. House of Representatives?",
+          "order": 1
+        }
+      ],
+      "answer": "Hal Rogers (5th Congressional District)."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who are Kentucky's U.S. senators as of December 2026?",
+          "order": 1
+        }
+      ],
+      "answer": "Mitch McConnell and Rand Paul."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which state is called the Lone Star State?",
+          "order": 1
+        }
+      ],
+      "answer": "Texas."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which state is called the Bluegrass State?",
+          "order": 1
+        }
+      ],
+      "answer": "Kentucky."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which city is called the Mile High City?",
+          "order": 1
+        }
+      ],
+      "answer": "Denver, Colorado."
+    },
+    {
+      "questions": [
+        {
+          "text": "What was the first U.S. capital under the Constitution?",
+          "order": 1
+        }
+      ],
+      "answer": "New York City."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who pardoned Richard Nixon?",
+          "order": 1
+        }
+      ],
+      "answer": "Gerald Ford."
+    },
+    {
+      "questions": [
+        {
+          "text": "Where is the lowest point in North America?",
+          "order": 1
+        }
+      ],
+      "answer": "Badwater Basin in Death Valley, California."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which president served the longest?",
+          "order": 1
+        }
+      ],
+      "answer": "Franklin D. Roosevelt (about 12 years)."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which president served the shortest term?",
+          "order": 1
+        }
+      ],
+      "answer": "William Henry Harrison (31 days)."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who was the youngest person to become U.S. president?",
+          "order": 1
+        }
+      ],
+      "answer": "Theodore Roosevelt (42)."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who was the youngest person elected U.S. president?",
+          "order": 1
+        }
+      ],
+      "answer": "John F. Kennedy (43)."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many Electoral College votes does Kentucky have?",
+          "order": 1
+        }
+      ],
+      "answer": "8."
+    },
+    {
+      "questions": [
+        {
+          "text": "What were the Black Codes?",
+          "order": 1
+        }
+      ],
+      "answer": "Laws restricting the rights and freedoms of Black Americans after the Civil War."
+    },
+    {
+      "questions": [
+        {
+          "text": "What was Reconstruction?",
+          "order": 1
+        }
+      ],
+      "answer": "The period of rebuilding and reunification after the Civil War (1865–1877)."
+    },
+    {
+      "questions": [
+        {
+          "text": "What were Jim Crow laws?",
+          "order": 1
+        }
+      ],
+      "answer": "Laws enforcing racial segregation and discrimination."
+    },
+    {
+      "questions": [
+        {
+          "text": "What was the Cuban Missile Crisis?",
+          "order": 1
+        }
+      ],
+      "answer": "A 1962 confrontation between the U.S. and Soviet Union over Soviet missiles in Cuba."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is the commander-in-chief of the U.S. military?",
+          "order": 1
+        }
+      ],
+      "answer": "The president."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the highest court in the United States?",
+          "order": 1
+        }
+      ],
+      "answer": "The Supreme Court."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who was president during most of the Great Depression and World War II?",
+          "order": 1
+        }
+      ],
+      "answer": "Franklin D. Roosevelt (FDR)."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many Supreme Court justices are there?",
+          "order": 1
+        }
+      ],
+      "answer": "9."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the capital of the United States?",
+          "order": 1
+        }
+      ],
+      "answer": "Washington, D.C."
+    },
+    {
+      "questions": [
+        {
+          "text": "What is the capital of Kentucky?",
+          "order": 1
+        }
+      ],
+      "answer": "Frankfort."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who primarily wrote the Declaration of Independence?",
+          "order": 1
+        }
+      ],
+      "answer": "Thomas Jefferson."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is known as the Father of the Constitution?",
+          "order": 1
+        }
+      ],
+      "answer": "James Madison."
+    },
+    {
+      "questions": [
+        {
+          "text": "What territory did the United States buy from France in 1803?",
+          "order": 1
+        }
+      ],
+      "answer": "The Louisiana Territory (Louisiana Purchase)."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which five freedoms are protected by the First Amendment?",
+          "order": 1
+        }
+      ],
+      "answer": "Religion, speech, press, assembly and petition."
+    },
+    {
+      "questions": [
+        {
+          "text": "What are the first ten constitutional amendments called?",
+          "order": 1
+        }
+      ],
+      "answer": "The Bill of Rights."
+    },
+    {
+      "questions": [
+        {
+          "text": "What system is used to elect the U.S. president?",
+          "order": 1
+        }
+      ],
+      "answer": "The Electoral College."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who chooses the president if no candidate receives a majority of electoral votes?",
+          "order": 1
+        }
+      ],
+      "answer": "The House of Representatives."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which ocean borders the eastern United States?",
+          "order": 1
+        }
+      ],
+      "answer": "The Atlantic Ocean."
+    },
+    {
+      "questions": [
+        {
+          "text": "How many amendments does the U.S. Constitution have?",
+          "order": 1
+        }
+      ],
+      "answer": "27."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who is the Chief Justice of the U.S. Supreme Court?",
+          "order": 1
+        }
+      ],
+      "answer": "John Roberts."
+    },
+    {
+      "questions": [
+        {
+          "text": "What was the Great Depression?",
+          "order": 1
+        }
+      ],
+      "answer": "A severe economic downturn that began in 1929."
+    },
+    {
+      "questions": [
+        {
+          "text": "What was the XYZ Affair?",
+          "order": 1
+        }
+      ],
+      "answer": "A diplomatic dispute in which French agents demanded bribes from American diplomats."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which World War II general became president and established NASA?",
+          "order": 1
+        }
+      ],
+      "answer": "Dwight D. Eisenhower."
+    },
+    {
+      "questions": [
+        {
+          "text": "What was the Watergate scandal?",
+          "order": 1
+        }
+      ],
+      "answer": "A political scandal and cover-up that led to Richard Nixon's resignation."
+    },
+    {
+      "questions": [
+        {
+          "text": "Who was the dictator of Nazi Germany during World War II?",
+          "order": 1
+        }
+      ],
+      "answer": "Adolf Hitler."
+    },
+    {
+      "questions": [
+        {
+          "text": "Which president was nicknamed Old Hickory?",
+          "order": 1
+        }
+      ],
+      "answer": "Andrew Jackson."
+    }
+  ]
+}
