@@ -203,6 +203,27 @@ test('a first visit caches all bundled sets and unvisited pages for offline stud
   await expect(page.locator('#setName')).toHaveValue('Practice');
 });
 
+test('Social Studies keeps the final exam available for printing and study after reload', async ({ page }) => {
+  const label = 'Social Studies Final Exam (55 cards)';
+  await page.goto('/');
+  await page.locator('#categorySelectMain').selectOption({ label: 'Social Studies' });
+  const exam = page.locator('.bundled-set').filter({ hasText: 'Social Studies Final Exam' });
+  await expect(exam.locator('.set-meta')).toHaveText(/55 cards.*Social Studies.*9th Grade/);
+  await page.reload();
+  await expect(page.locator('#categorySelectMain')).toHaveValue('social studies');
+  await button(page, 'Print').click();
+  await expect(page.locator('#printCategorySelect')).toHaveValue('social studies');
+  await page.locator('#printSetSelect').selectOption({ label });
+  await expectPrintedCards(page, 55);
+  await page.locator('#studyBtn').click();
+  await expect(page.locator('#categorySelectSetup')).toHaveValue('social studies');
+  await page.locator('#selectedSet').selectOption({ label });
+  await button(page, 'Start Studying').click();
+  await expect(page.locator('#progressText')).toHaveText('Card 1 of 55');
+  await button(page, 'Flip Card').click();
+  await expect(page.locator('#answerText')).not.toBeEmpty();
+});
+
 test('Biology offers standalone ninth-grade sets, searchable by slideshow title', async ({ page }) => {
   await page.goto('/');
   await page.locator('#categorySelectMain').selectOption({ label: 'Biology' });

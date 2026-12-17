@@ -11,7 +11,7 @@
   <label for="setCategory">Category</label>
   <CategorySelect id="setCategory" class="select-input category-select" bind:value={draft.category} />
 </div>
-{#if draft.category === 'biology' || draft.grade}
+{#if draft.category === 'biology' || draft.category === 'social studies' || draft.grade}
   <div class="form-group">
     <label for="setGrade">Grade (optional)</label>
     <input type="text" id="setGrade" placeholder="e.g. 9th" maxlength="12" bind:value={draft.grade} />
